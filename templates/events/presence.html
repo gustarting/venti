@@ -1,0 +1,9 @@
+<div class="active-visitors" data-active-visitors
+     data-endpoint="{% url 'presence' %}" data-refresh-ms="{{ presence_refresh_ms }}"
+     data-csrf-token="{{ csrf_token }}" data-csrf-cookie="{{ presence_csrf_cookie_name }}"
+     role="status" aria-live="polite" aria-atomic="true" hidden>
+  {% include 'events/icon.html' with name='eye' %}
+  <span class="active-visitors__count" data-presence-count>—</span>
+  <span data-presence-label>Conectando</span>
+  <span class="active-visitors__description">en todo Venti</span>
+</div>

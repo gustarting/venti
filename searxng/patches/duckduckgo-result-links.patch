@@ -1,0 +1,42 @@
+--- a/searx/engines/duckduckgo.py
++++ b/searx/engines/duckduckgo.py
+@@ -176,7 +176,7 @@
+ from searx import locales
+ from searx.enginelib import EngineCache
+ from searx.enginelib.traits import EngineTraits
+-from searx.exceptions import SearxEngineCaptchaException
++from searx.exceptions import SearxEngineCaptchaException, SearxEngineResponseException
+ from searx.external_bang import EXTERNAL_BANGS, get_node  # type: ignore
+ from searx.result_types import EngineResults
+ from searx.utils import (
+@@ -490,17 +490,27 @@
+             params=resp.search_params,
+         )
+ 
+-    # just select "web-result" and ignore results of class "result--ad result--ad--small"
++    # A malformed result must not discard all the valid results on the page.
++    malformed = 0
++    valid = 0
+     for div_result in eval_xpath(doc, '//div[@id="links"]/div[contains(@class, "web-result")]'):
+-        _title = eval_xpath(div_result, ".//h2/a")
++        _title = eval_xpath(div_result, ".//h2/a[@href]")
++        if not _title:
++            _title = eval_xpath(div_result, './/a[contains(@class, "result__a")][@href]')
++        if not _title or not _title[0].get("href"):
++            malformed += 1
++            continue
+         _content = eval_xpath_getindex(div_result, './/a[contains(@class, "result__snippet")]', 0, [])
+         res.add(
+             res.types.MainResult(
+                 title=extract_text(_title) or "",
+-                url=eval_xpath(div_result, ".//h2/a/@href")[0],
++                url=_title[0].get("href"),
+                 content=extract_text(_content) or "",
+             )
+         )
++        valid += 1
++    if malformed and not valid:
++        raise SearxEngineResponseException("DuckDuckGo returned result blocks without links")
+ 
+     zero_click_info_xpath = '//div[@id="zero_click_abstract"]'
+     zero_click = extract_text(eval_xpath(doc, zero_click_info_xpath)).strip()  # type: ignore

@@ -1,0 +1,48 @@
+/* A shared presence indicator, including account and administration pages. */
+body { padding-bottom: 64px; }
+.active-visitors {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  box-sizing: border-box;
+  min-height: 36px;
+  max-width: calc(100vw - 32px);
+  padding: 7px 12px;
+  border: 1px solid var(--line, #413b4e);
+  border-radius: 8px;
+  background: var(--panel, #211f29);
+  color: var(--muted, #bbb3c8);
+  font-family: var(--font-body, "Segoe UI", sans-serif);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.active-visitors[hidden] { display: none; }
+.active-visitors .icon { flex: none; width: 17px; height: 17px; }
+.active-visitors.is-connected .icon { color: var(--success, #a6d4ba); }
+.active-visitors__count {
+  color: var(--text, #f2f0f5);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.active-visitors__description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 360px) {
+  .active-visitors { right: max(12px, env(safe-area-inset-right)); }
+}
+@media print {
+  body { padding-bottom: 0; }
+  .active-visitors { display: none; }
+}

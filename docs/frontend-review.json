@@ -1,0 +1,70 @@
+{
+  "errors": [],
+  "checks": {
+    "cards_per_page": 24,
+    "images": 11,
+    "no_initial_filters_expanded": true,
+    "search": true,
+    "search_anchor": true,
+    "remove_search": true,
+    "free_filter": true,
+    "combined_filters": true,
+    "group_Semana": true,
+    "group_Día": true,
+    "group_Mes": true,
+    "pagination": true,
+    "empty_state": true,
+    "detail_image": true,
+    "ics": true,
+    "/comunidades/": true,
+    "/login/": true,
+    "/crear-cuenta/": true,
+    "image_fallback": true,
+    "mobile_filters_open": true,
+    "mobile_no_auto_submit": true,
+    "mobile_pending_feedback": true,
+    "mobile_filters_apply": true,
+    "mobile_detail_no_overflow": true,
+    "narrow_filters_open": true,
+    "narrow_no_auto_submit": true,
+    "narrow_pending_feedback": true,
+    "narrow_filters_apply": true,
+    "narrow_detail_no_overflow": true,
+    "tablet_filters_open": true,
+    "tablet_no_auto_submit": true,
+    "tablet_pending_feedback": true,
+    "tablet_filters_apply": true,
+    "tablet_detail_no_overflow": true,
+    "search_without_js": true,
+    "filters_without_js": true
+  },
+  "desktop": {
+    "lcp": 680,
+    "cls": 0,
+    "ttfb": 212,
+    "dom": 1214,
+    "overflow": false,
+    "htmlBytes": 67567
+  },
+  "mobile": {
+    "lcp": 128,
+    "cls": 0,
+    "ttfb": 70.90000000223517,
+    "overflow": false,
+    "inputSize": "16px"
+  },
+  "narrow": {
+    "lcp": 124,
+    "cls": 0,
+    "ttfb": 57.79999999701977,
+    "overflow": false,
+    "inputSize": "16px"
+  },
+  "tablet": {
+    "lcp": 152,
+    "cls": 0,
+    "ttfb": 65.40000000223517,
+    "overflow": false,
+    "inputSize": "16px"
+  }
+}

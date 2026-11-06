@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-29T23:13:06.239153+00:00",
+  "title": "Design System: Venti",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "bg",
+        "tonalRamp": [
+          "oklch(15% 0.0030 292.96)",
+          "oklch(26% 0.0065 292.96)",
+          "oklch(38% 0.0095 292.96)",
+          "oklch(49% 0.0119 292.96)",
+          "oklch(61% 0.0119 292.96)",
+          "oklch(72% 0.0101 292.96)",
+          "oklch(84% 0.0065 292.96)",
+          "oklch(95% 0.0024 292.96)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "panel",
+        "tonalRamp": [
+          "oklch(15% 0.0047 294.13)",
+          "oklch(26% 0.0104 294.13)",
+          "oklch(38% 0.0152 294.13)",
+          "oklch(49% 0.0190 294.13)",
+          "oklch(61% 0.0190 294.13)",
+          "oklch(72% 0.0161 294.13)",
+          "oklch(84% 0.0104 294.13)",
+          "oklch(95% 0.0038 294.13)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "raised",
+        "tonalRamp": [
+          "oklch(15% 0.0072 296.10)",
+          "oklch(26% 0.0159 296.10)",
+          "oklch(38% 0.0231 296.10)",
+          "oklch(49% 0.0289 296.10)",
+          "oklch(61% 0.0289 296.10)",
+          "oklch(72% 0.0246 296.10)",
+          "oklch(84% 0.0159 296.10)",
+          "oklch(95% 0.0058 296.10)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "line",
+        "tonalRamp": [
+          "oklch(15% 0.0083 299.22)",
+          "oklch(26% 0.0182 299.22)",
+          "oklch(38% 0.0265 299.22)",
+          "oklch(49% 0.0331 299.22)",
+          "oklch(61% 0.0331 299.22)",
+          "oklch(72% 0.0281 299.22)",
+          "oklch(84% 0.0182 299.22)",
+          "oklch(95% 0.0066 299.22)"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "control-line",
+        "tonalRamp": [
+          "oklch(15% 0.0099 303.38)",
+          "oklch(26% 0.0217 303.38)",
+          "oklch(38% 0.0315 303.38)",
+          "oklch(49% 0.0394 303.38)",
+          "oklch(61% 0.0394 303.38)",
+          "oklch(72% 0.0335 303.38)",
+          "oklch(84% 0.0217 303.38)",
+          "oklch(95% 0.0079 303.38)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "text",
+        "tonalRamp": [
+          "oklch(15% 0.0017 304.24)",
+          "oklch(26% 0.0038 304.24)",
+          "oklch(38% 0.0056 304.24)",
+          "oklch(49% 0.0070 304.24)",
+          "oklch(61% 0.0070 304.24)",
+          "oklch(72% 0.0059 304.24)",
+          "oklch(84% 0.0038 304.24)",
+          "oklch(95% 0.0014 304.24)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "muted",
+        "tonalRamp": [
+          "oklch(15% 0.0077 302.95)",
+          "oklch(26% 0.0169 302.95)",
+          "oklch(38% 0.0245 302.95)",
+          "oklch(49% 0.0307 302.95)",
+          "oklch(61% 0.0307 302.95)",
+          "oklch(72% 0.0261 302.95)",
+          "oklch(84% 0.0169 302.95)",
+          "oklch(95% 0.0061 302.95)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "accent",
+        "tonalRamp": [
+          "oklch(15% 0.0249 120.60)",
+          "oklch(26% 0.0547 120.60)",
+          "oklch(38% 0.0796 120.60)",
+          "oklch(49% 0.0995 120.60)",
+          "oklch(61% 0.0995 120.60)",
+          "oklch(72% 0.0846 120.60)",
+          "oklch(84% 0.0547 120.60)",
+          "oklch(95% 0.0199 120.60)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "accent-hover",
+        "tonalRamp": [
+          "oklch(15% 0.0190 119.87)",
+          "oklch(26% 0.0418 119.87)",
+          "oklch(38% 0.0608 119.87)",
+          "oklch(49% 0.0760 119.87)",
+          "oklch(61% 0.0760 119.87)",
+          "oklch(72% 0.0646 119.87)",
+          "oklch(84% 0.0418 119.87)",
+          "oklch(95% 0.0152 119.87)"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "on-accent",
+        "tonalRamp": [
+          "oklch(15% 0.0098 125.17)",
+          "oklch(26% 0.0216 125.17)",
+          "oklch(38% 0.0314 125.17)",
+          "oklch(49% 0.0393 125.17)",
+          "oklch(61% 0.0393 125.17)",
+          "oklch(72% 0.0334 125.17)",
+          "oklch(84% 0.0216 125.17)",
+          "oklch(95% 0.0079 125.17)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "accent-soft",
+        "tonalRamp": [
+          "oklch(15% 0.0077 128.48)",
+          "oklch(26% 0.0170 128.48)",
+          "oklch(38% 0.0247 128.48)",
+          "oklch(49% 0.0309 128.48)",
+          "oklch(61% 0.0309 128.48)",
+          "oklch(72% 0.0262 128.48)",
+          "oklch(84% 0.0170 128.48)",
+          "oklch(95% 0.0062 128.48)"
+        ]
+      },
+      "poster": {
+        "role": "neutral",
+        "displayName": "poster",
+        "tonalRamp": [
+          "oklch(15% 0.0087 301.21)",
+          "oklch(26% 0.0192 301.21)",
+          "oklch(38% 0.0280 301.21)",
+          "oklch(49% 0.0350 301.21)",
+          "oklch(61% 0.0350 301.21)",
+          "oklch(72% 0.0297 301.21)",
+          "oklch(84% 0.0192 301.21)",
+          "oklch(95% 0.0070 301.21)"
+        ]
+      },
+      "poster-text": {
+        "role": "neutral",
+        "displayName": "poster-text",
+        "tonalRamp": [
+          "oklch(15% 0.0079 306.17)",
+          "oklch(26% 0.0174 306.17)",
+          "oklch(38% 0.0253 306.17)",
+          "oklch(49% 0.0316 306.17)",
+          "oklch(61% 0.0316 306.17)",
+          "oklch(72% 0.0268 306.17)",
+          "oklch(84% 0.0174 306.17)",
+          "oklch(95% 0.0063 306.17)"
+        ]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "warning",
+        "tonalRamp": [
+          "oklch(15% 0.0185 79.38)",
+          "oklch(26% 0.0407 79.38)",
+          "oklch(38% 0.0592 79.38)",
+          "oklch(49% 0.0740 79.38)",
+          "oklch(61% 0.0740 79.38)",
+          "oklch(72% 0.0629 79.38)",
+          "oklch(84% 0.0407 79.38)",
+          "oklch(95% 0.0148 79.38)"
+        ]
+      },
+      "warning-bg": {
+        "role": "tertiary",
+        "displayName": "warning-bg",
+        "tonalRamp": [
+          "oklch(15% 0.0056 81.07)",
+          "oklch(26% 0.0124 81.07)",
+          "oklch(38% 0.0180 81.07)",
+          "oklch(49% 0.0225 81.07)",
+          "oklch(61% 0.0225 81.07)",
+          "oklch(72% 0.0191 81.07)",
+          "oklch(84% 0.0124 81.07)",
+          "oklch(95% 0.0045 81.07)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "danger",
+        "tonalRamp": [
+          "oklch(15% 0.0182 28.25)",
+          "oklch(26% 0.0400 28.25)",
+          "oklch(38% 0.0582 28.25)",
+          "oklch(49% 0.0727 28.25)",
+          "oklch(61% 0.0727 28.25)",
+          "oklch(72% 0.0618 28.25)",
+          "oklch(84% 0.0400 28.25)",
+          "oklch(95% 0.0145 28.25)"
+        ]
+      },
+      "danger-bg": {
+        "role": "tertiary",
+        "displayName": "danger-bg",
+        "tonalRamp": [
+          "oklch(15% 0.0070 22.17)",
+          "oklch(26% 0.0155 22.17)",
+          "oklch(38% 0.0226 22.17)",
+          "oklch(49% 0.0282 22.17)",
+          "oklch(61% 0.0282 22.17)",
+          "oklch(72% 0.0240 22.17)",
+          "oklch(84% 0.0155 22.17)",
+          "oklch(95% 0.0056 22.17)"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0179 302.20)",
+          "oklch(26% 0.0395 302.20)",
+          "oklch(38% 0.0574 302.20)",
+          "oklch(49% 0.0718 302.20)",
+          "oklch(61% 0.0718 302.20)",
+          "oklch(72% 0.0610 302.20)",
+          "oklch(84% 0.0395 302.20)",
+          "oklch(95% 0.0144 302.20)"
+        ]
+      },
+      "secondary-hover": {
+        "role": "secondary",
+        "displayName": "secondary-hover",
+        "tonalRamp": [
+          "oklch(15% 0.0124 303.55)",
+          "oklch(26% 0.0273 303.55)",
+          "oklch(38% 0.0397 303.55)",
+          "oklch(49% 0.0496 303.55)",
+          "oklch(61% 0.0496 303.55)",
+          "oklch(72% 0.0422 303.55)",
+          "oklch(84% 0.0273 303.55)",
+          "oklch(95% 0.0099 303.55)"
+        ]
+      },
+      "secondary-soft": {
+        "role": "secondary",
+        "displayName": "secondary-soft",
+        "tonalRamp": [
+          "oklch(15% 0.0108 299.23)",
+          "oklch(26% 0.0238 299.23)",
+          "oklch(38% 0.0346 299.23)",
+          "oklch(49% 0.0433 299.23)",
+          "oklch(61% 0.0433 299.23)",
+          "oklch(72% 0.0368 299.23)",
+          "oklch(84% 0.0238 299.23)",
+          "oklch(95% 0.0087 299.23)"
+        ]
+      },
+      "secondary-line": {
+        "role": "secondary",
+        "displayName": "secondary-line",
+        "tonalRamp": [
+          "oklch(15% 0.0181 303.88)",
+          "oklch(26% 0.0398 303.88)",
+          "oklch(38% 0.0579 303.88)",
+          "oklch(49% 0.0723 303.88)",
+          "oklch(61% 0.0723 303.88)",
+          "oklch(72% 0.0615 303.88)",
+          "oklch(84% 0.0398 303.88)",
+          "oklch(95% 0.0145 303.88)"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "success",
+        "tonalRamp": [
+          "oklch(15% 0.0151 159.98)",
+          "oklch(26% 0.0332 159.98)",
+          "oklch(38% 0.0483 159.98)",
+          "oklch(49% 0.0603 159.98)",
+          "oklch(61% 0.0603 159.98)",
+          "oklch(72% 0.0513 159.98)",
+          "oklch(84% 0.0332 159.98)",
+          "oklch(95% 0.0121 159.98)"
+        ]
+      },
+      "success-bg": {
+        "role": "tertiary",
+        "displayName": "success-bg",
+        "tonalRamp": [
+          "oklch(15% 0.0081 166.87)",
+          "oklch(26% 0.0178 166.87)",
+          "oklch(38% 0.0258 166.87)",
+          "oklch(49% 0.0323 166.87)",
+          "oklch(61% 0.0323 166.87)",
+          "oklch(72% 0.0274 166.87)",
+          "oklch(84% 0.0178 166.87)",
+          "oklch(95% 0.0065 166.87)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "headline",
+        "purpose": "Título de detalle; variantes responsivas en DESIGN.md."
+      },
+      "hero": {
+        "displayName": "hero",
+        "purpose": "Introducción compacta de la agenda."
+      },
+      "section": {
+        "displayName": "section",
+        "purpose": "Títulos generales de segundo nivel."
+      },
+      "card-title": {
+        "displayName": "card-title",
+        "purpose": "Título de evento."
+      },
+      "body": {
+        "displayName": "body",
+        "purpose": "Lectura y campos."
+      },
+      "button": {
+        "displayName": "button",
+        "purpose": "Acciones compartidas."
+      },
+      "body-sm": {
+        "displayName": "body-sm",
+        "purpose": "Texto secundario."
+      },
+      "help": {
+        "displayName": "help",
+        "purpose": "Ayuda de formularios."
+      },
+      "caption": {
+        "displayName": "caption",
+        "purpose": "Metadatos compactos."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "control-state",
+        "value": "160ms ease",
+        "purpose": "Color, fondo y borde de controles."
+      },
+      {
+        "name": "press",
+        "value": "120ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Desplazamiento 1 px; eliminado con movimiento reducido."
+      },
+      {
+        "name": "event-entrance",
+        "value": "440ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Opacidad .6→1 y translateY 12→0 px, una sola vez."
+      },
+      {
+        "name": "event-stagger",
+        "value": "0ms / 70ms / 140ms",
+        "purpose": "Tarjetas visibles, grupos DOM de hasta tres; umbral .08."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "120ms ease",
+        "purpose": "Solo color de botones; entradas omitidas y animaciones activas canceladas."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1450px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1100px"
+      },
+      {
+        "name": "two-column-max",
+        "value": "900px"
+      },
+      {
+        "name": "mobile-navigation-max",
+        "value": "700px"
+      },
+      {
+        "name": "one-column-max",
+        "value": "560px"
+      },
+      {
+        "name": "narrow-max",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primary",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción compartida con estados de puntero, foco y presión.",
+      "html": "<button class=\"ds-button ds-primary\">Buscar eventos</button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border: 1px solid transparent; border-radius: 10px; background: var(--accent, #d1e59a); color: var(--on-accent, #242c16); font-weight: 650; font-size: 1rem; line-height: 1.4; text-align: center; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(.16, 1, .3, 1)); }\n.ds-button:hover:not(:disabled) { background: var(--accent-hover, #e0efb6); }\n.ds-button:active:not(:disabled) { transform: translateY(1px); }\n.ds-button { font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); }\n.ds-button:disabled { opacity: .55; cursor: not-allowed; }\n.ds-button:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: background-color 120ms ease, color 120ms ease; } .ds-button:active:not(:disabled) { transform: none; } }"
+    },
+    {
+      "name": "Botón secondary",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acción compartida con estados de puntero, foco y presión.",
+      "html": "<button class=\"ds-button ds-secondary\">Crear cuenta</button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border: 1px solid transparent; border-radius: 10px; background: var(--accent, #d1e59a); color: var(--on-accent, #242c16); font-weight: 650; font-size: 1rem; line-height: 1.4; text-align: center; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(.16, 1, .3, 1)); }\n.ds-button:hover:not(:disabled) { background: var(--accent-hover, #e0efb6); }\n.ds-button:active:not(:disabled) { transform: translateY(1px); }\n.ds-button { font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); }\n.ds-button:disabled { opacity: .55; cursor: not-allowed; }\n.ds-button:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: background-color 120ms ease, color 120ms ease; } .ds-button:active:not(:disabled) { transform: none; } }.ds-button.ds-secondary { background: var(--secondary-soft, #352d45); color: var(--secondary, #d0bdef); border-color: var(--secondary-line, #9783b2); }\n.ds-button.ds-secondary:hover:not(:disabled) { background: var(--secondary, #d0bdef); color: var(--bg, #17161c); border-color: var(--secondary, #d0bdef); }"
+    },
+    {
+      "name": "Botón subtle",
+      "kind": "button",
+      "refersTo": "button-subtle",
+      "description": "Acción compartida con estados de puntero, foco y presión.",
+      "html": "<button class=\"ds-button ds-subtle\">Cancelar</button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border: 1px solid transparent; border-radius: 10px; background: var(--accent, #d1e59a); color: var(--on-accent, #242c16); font-weight: 650; font-size: 1rem; line-height: 1.4; text-align: center; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(.16, 1, .3, 1)); }\n.ds-button:hover:not(:disabled) { background: var(--accent-hover, #e0efb6); }\n.ds-button:active:not(:disabled) { transform: translateY(1px); }\n.ds-button { font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); }\n.ds-button:disabled { opacity: .55; cursor: not-allowed; }\n.ds-button:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: background-color 120ms ease, color 120ms ease; } .ds-button:active:not(:disabled) { transform: none; } }.ds-button.ds-subtle { background: transparent; color: var(--muted, #bbb3c8); border-color: var(--control-line, #80768f); }\n.ds-button.ds-subtle:hover:not(:disabled) { background: var(--raised, #302c3c); color: var(--text, #f2f0f5); border-color: var(--secondary, #d0bdef); }"
+    },
+    {
+      "name": "Botón danger",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Acción compartida con estados de puntero, foco y presión.",
+      "html": "<button class=\"ds-button ds-danger\">Eliminar recordatorio</button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border: 1px solid transparent; border-radius: 10px; background: var(--accent, #d1e59a); color: var(--on-accent, #242c16); font-weight: 650; font-size: 1rem; line-height: 1.4; text-align: center; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out, cubic-bezier(.16, 1, .3, 1)); }\n.ds-button:hover:not(:disabled) { background: var(--accent-hover, #e0efb6); }\n.ds-button:active:not(:disabled) { transform: translateY(1px); }\n.ds-button { font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); }\n.ds-button:disabled { opacity: .55; cursor: not-allowed; }\n.ds-button:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-button { transition: background-color 120ms ease, color 120ms ease; } .ds-button:active:not(:disabled) { transform: none; } }.ds-button.ds-danger { background: var(--danger-bg, #412e2d); color: var(--danger, #f1b4ab); border-color: var(--danger, #f1b4ab); }\n.ds-button.ds-danger:hover:not(:disabled) { background: var(--danger, #f1b4ab); color: var(--danger-bg, #412e2d); }"
+    },
+    {
+      "name": "Botón de icono",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Control compacto para guardar un evento.",
+      "html": "<button class=\"ds-icon-button\" aria-label=\"Guardar evento\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M6 3h12v18l-6-4-6 4z\"/></svg></button>",
+      "css": ".ds-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: 0 0 40px; padding: 0; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--muted, #bbb3c8); }\n.ds-icon-button:hover { background: var(--secondary-soft, #352d45); color: var(--secondary, #d0bdef); border-color: var(--secondary-line, #9783b2); }\n.ds-icon-button:active { background: var(--raised, #302c3c); } .ds-icon-button:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }"
+    },
+    {
+      "name": "Campo de búsqueda",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo legible con etiqueta y estados de borde.",
+      "html": "<label class=\"ds-field\">Buscar eventos<input class=\"ds-input\" placeholder=\"Tema, comunidad o evento\"></label>",
+      "css": ".ds-field { display: grid; gap: 8px; color: var(--text, #f2f0f5); font: 600 .9375rem/1.5 var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); } .ds-input { color: var(--text, #f2f0f5); background: var(--bg, #17161c); border: 1px solid var(--control-line, #80768f); border-radius: 8px; padding: 11px 12px; min-width: 0; font: 400 1rem/1.5 var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); caret-color: var(--accent, #d1e59a); } .ds-input::placeholder { color: var(--muted, #bbb3c8); opacity: 1; } .ds-input:hover { border-color: var(--secondary, #d0bdef); } .ds-input:focus { border-color: var(--accent, #d1e59a); } .ds-input:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }"
+    },
+    {
+      "name": "Navegación",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Enlaces de escritorio; la aplicación añade el menú móvil accesible.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navegación principal\"><a href=\"#explorar\" aria-current=\"page\">Explorar eventos</a><a href=\"#comunidades\">Comunidades</a><a href=\"#agenda\">Mi agenda</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 24px; background: var(--bg, #17161c); border-bottom: 1px solid var(--line, #413b4e); font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); } .ds-nav a { display: flex; align-items: center; min-height: 30px; padding-top: 2px; color: var(--muted, #bbb3c8); border-bottom: 2px solid transparent; font-size: .875rem; font-weight: 500; text-decoration: none; } .ds-nav a:hover { color: var(--text, #f2f0f5); } .ds-nav a[aria-current] { color: var(--text, #f2f0f5); border-bottom-color: var(--accent, #d1e59a); } .ds-nav a:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; } @media (pointer: coarse) { .ds-nav a { min-height: 44px; } } @media (max-width: 700px) { .ds-nav { flex-direction: column; gap: 4px; } .ds-nav a { min-height: 44px; padding: 8px 12px; border: 0; border-radius: 8px; font-size: 1rem; } .ds-nav a[aria-current] { background: var(--accent-soft, #303827); color: var(--accent, #d1e59a); } }"
+    },
+    {
+      "name": "Etiqueta temática",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Metadato de evento con enlace opcional.",
+      "html": "<a class=\"ds-tag\" href=\"#tema\">Inteligencia artificial</a>",
+      "css": ".ds-tag { font-size: .8125rem; color: var(--muted, #bbb3c8); background: var(--raised, #302c3c); border-radius: 4px; padding: 4px 8px; line-height: 1.5; }\na.ds-tag:hover { color: var(--text, #f2f0f5); text-decoration: underline; } .ds-tag { display: inline-block; font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); text-decoration: none; } .ds-tag:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }"
+    },
+    {
+      "name": "Tarjeta de evento",
+      "kind": "card",
+      "refersTo": "event-card",
+      "description": "Muestra estructural sin inventar un evento ni una imagen.",
+      "html": "<article class=\"ds-event-card\"><div class=\"ds-event-media\"><div class=\"ds-media-fallback\">Fecha y tipo del evento</div></div><div class=\"ds-card-content\"><h2><a href=\"#evento\">Título del evento</a></h2><p class=\"ds-organizer\">Organizador</p><div class=\"ds-card-footer\"><span class=\"ds-price\">Precio publicado</span><a class=\"ds-card-link\" href=\"#evento\">Ver evento</a></div></div></article>",
+      "css": ".ds-event-card { position: relative; display: flex; flex-direction: column; min-width: 0; background: var(--panel, #211f29); border: 1px solid var(--line, #413b4e); border-radius: var(--radius, 14px); transition: border-color 160ms ease; }\n.ds-event-card:hover, .ds-event-card:focus-within { border-color: var(--secondary-line, #9783b2); }\n.ds-event-media { aspect-ratio: 16 / 9; position: relative; display: block; border-radius: 13px 13px 0 0; overflow: hidden; background: var(--poster, #312a3d); }\n.ds-media-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 25px; color: var(--poster-text, #e1d7ed); }\n.ds-card-content { padding: 8px 18px 16px; display: flex; flex: 1; flex-direction: column; }\n.ds-organizer { font-size: .9375rem; margin-block: 8px 4px; line-height: 1.4; overflow-wrap: anywhere; }\n.ds-card-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line, #413b4e); }\n.ds-price { font-size: .9375rem; font-variant-numeric: tabular-nums; font-weight: 550; }\n.ds-card-link { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid var(--secondary-line, #9783b2); border-radius: 8px; background: var(--secondary-soft, #352d45); color: var(--secondary, #d0bdef); font-size: .875rem; font-weight: 600; min-height: 36px; }\n.ds-event-card:hover .ds-card-link, .ds-card-link:focus-visible { background: var(--secondary, #d0bdef); border-color: var(--secondary, #d0bdef); color: var(--bg, #17161c); } .ds-event-card { max-width: 380px; color: var(--text, #f2f0f5); font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); } .ds-event-card h2 { font: 600 1rem/1.45 var(--font-heading, \"Sora\", \"Segoe UI\", sans-serif); letter-spacing: -.01em; } .ds-event-card a { text-decoration: none; } .ds-event-card h2 a { color: inherit; } .ds-event-card h2 a:hover { color: var(--accent, #d1e59a); } .ds-event-card a:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; } .ds-organizer { color: var(--muted, #bbb3c8); }"
+    },
+    {
+      "name": "Filtro rápido",
+      "kind": "chip",
+      "refersTo": "quick-filter",
+      "description": "Cápsula de filtro; selección explícita en citrón.",
+      "html": "<a class=\"ds-quick-filter ds-selected\" href=\"#gratis\" aria-current=\"true\">Gratis</a>",
+      "css": ".ds-quick-filter { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-size: .8125rem; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--control-line, #80768f); min-height: 42px; color: var(--muted, #bbb3c8); }\n.ds-quick-filter:hover { color: var(--text, #f2f0f5); background: var(--raised, #302c3c); }\n.ds-quick-filter.ds-selected { color: var(--accent, #d1e59a); background: var(--accent-soft, #303827); border-color: var(--accent, #d1e59a); } .ds-quick-filter { font-family: var(--font-body, \"Source Sans 3\", \"Segoe UI\", sans-serif); text-decoration: none; } .ds-quick-filter:focus-visible { outline: 2px solid var(--accent, #d1e59a); outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Programa de conferencias compacto",
+    "overview": "Venti conserva la preferencia confirmada por una apariencia oscura con menos neón. La tinta ciruela y el blanco suave sostienen la lectura; el citrón señala acciones principales, la lavanda articula controles secundarios y el menta comunica estados confirmados o gratuitos.\n\nLa agenda prioriza encontrar un evento y leer sus condiciones. Las imágenes pertenecen a sus organizadores; cuando faltan, la fecha y el tipo ocupan el espacio reservado. La tipografía propia, la navegación compacta y los estados visibles forman un sistema compartido entre agenda, detalle, fuentes y cuenta.",
+    "keyCharacteristics": [
+      "Superficies oscuras y planas, con separación tonal y bordes visibles.",
+      "Sora para títulos; Source Sans 3 para lectura y controles.",
+      "Acciones consistentes y mejora progresiva accesible."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Color Rule",
+        "body": "El citrón identifica acciones y foco; la lavanda distingue acciones secundarias; el menta comunica estados confirmados o gratuitos.",
+        "section": "colors"
+      },
+      {
+        "name": "The Visible Content Rule",
+        "body": "Las tarjetas son visibles por defecto; sin JavaScript, sin las API de animación, con movimiento reducido o al recibir foco, el contenido permanece inmediatamente accesible.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do conservar las imágenes y la evidencia reales de cada organizador.",
+      "Do mantener búsqueda, navegación y contenido accesibles sin JavaScript.",
+      "Do conservar foco visible, etiquetas, contraste y campos de 16 px en móvil.",
+      "Do usar los mismos tokens y estados en agenda, detalle, fuentes y cuenta."
+    ],
+    "donts": [
+      "Don't cargar fuentes ni scripts remotos en tiempo de ejecución.",
+      "Don't ocultar tarjetas mientras esperan una animación.",
+      "Don't ejecutar entradas con movimiento reducido ni animar una tarjeta que recibe foco.",
+      "Don't inventar carteles, fechas ni estados para completar una composición."
+    ]
+  }
+}

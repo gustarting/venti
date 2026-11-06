@@ -1,0 +1,15 @@
+.venv
+.runtime
+.env
+.env.*
+private
+dist
+dist.zip
+.wrangler
+node_modules
+__pycache__
+staticfiles
+.git
+.agents
+.codex
+.aws

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Lima por defecto, todas las modalidades y 24 tarjetas por página",
+    "Buscar Callao encuentra eventos agrupados en Lima",
+    "Todo el Perú y paginación conservan la selección explícita",
+    "Filtros virtual, presencial e híbrido",
+    "Ficha DSRP accesible y hora de Perú correcta",
+    "Fuentes y discrepancias pendientes visibles",
+    "Sin desbordamiento horizontal a 390 y 320 px"
+  ],
+  "page_errors": [],
+  "default_count": "79 eventos para descubrir desde 25 de octubre",
+  "html_bytes": 88935,
+  "callao_count": "3 eventos encontrados desde 25 de octubre",
+  "national_count": "97 eventos para descubrir desde 25 de octubre"
+}

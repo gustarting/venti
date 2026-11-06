@@ -1,0 +1,153 @@
+{
+  "desktop": {
+    "lcp": 476,
+    "cls": 0,
+    "ttfb": 235.60000000149012,
+    "htmlTransferred": 8334,
+    "htmlDecoded": 84544,
+    "overflow": false,
+    "contrastMinimum": 6.530793891136094,
+    "contrastFailures": [],
+    "icons": {
+      "fill": "none",
+      "stroke": "rgb(237, 241, 237)"
+    },
+    "images": [
+      {
+        "src": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=480,height=480/uploads/el/7295808e-12fd-4f2c-b0a4-48bd8dd67ee5.webp",
+        "loaded": true
+      }
+    ],
+    "assets": [
+      {
+        "url": "app.css",
+        "bytes": 31569
+      },
+      {
+        "url": "app.js",
+        "bytes": 1922
+      },
+      {
+        "url": "icons.svg#arrow",
+        "bytes": 1743
+      },
+      {
+        "url": "892cb5be9c06050f9308-480.webp",
+        "bytes": 11916
+      },
+      {
+        "url": "bd4fb091114af17287da-480.webp",
+        "bytes": 15128
+      },
+      {
+        "url": "0e81a7e23cef4e9a92b9-480.webp",
+        "bytes": 12928
+      }
+    ],
+    "gzip": true
+  },
+  "sources_contrast": [],
+  "mobile": {
+    "lcp": 308,
+    "cls": 0,
+    "ttfb": 82.30000000447035,
+    "htmlTransferred": 8332,
+    "htmlDecoded": 84544,
+    "overflow": false,
+    "contrastMinimum": 6.530793891136094,
+    "contrastFailures": [],
+    "icons": {
+      "fill": "none",
+      "stroke": "rgb(237, 241, 237)"
+    },
+    "images": [],
+    "assets": [
+      {
+        "url": "app.css",
+        "bytes": 31569
+      },
+      {
+        "url": "app.js",
+        "bytes": 1922
+      },
+      {
+        "url": "icons.svg#arrow",
+        "bytes": 1743
+      }
+    ],
+    "gzip": true
+  },
+  "narrow": {
+    "lcp": 284,
+    "cls": 0,
+    "ttfb": 82,
+    "htmlTransferred": 8279,
+    "htmlDecoded": 84544,
+    "overflow": false,
+    "contrastMinimum": 6.530793891136094,
+    "contrastFailures": [],
+    "icons": {
+      "fill": "none",
+      "stroke": "rgb(237, 241, 237)"
+    },
+    "images": [],
+    "assets": [
+      {
+        "url": "app.css",
+        "bytes": 31569
+      },
+      {
+        "url": "app.js",
+        "bytes": 1922
+      },
+      {
+        "url": "icons.svg#arrow",
+        "bytes": 1743
+      }
+    ],
+    "gzip": true
+  },
+  "tablet": {
+    "lcp": 292,
+    "cls": 0,
+    "ttfb": 75.29999999701977,
+    "htmlTransferred": 8300,
+    "htmlDecoded": 84544,
+    "overflow": false,
+    "contrastMinimum": 6.530793891136094,
+    "contrastFailures": [],
+    "icons": {
+      "fill": "none",
+      "stroke": "rgb(237, 241, 237)"
+    },
+    "images": [
+      {
+        "src": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=480,height=480/uploads/el/7295808e-12fd-4f2c-b0a4-48bd8dd67ee5.webp",
+        "loaded": true
+      }
+    ],
+    "assets": [
+      {
+        "url": "app.css",
+        "bytes": 31569
+      },
+      {
+        "url": "app.js",
+        "bytes": 1922
+      },
+      {
+        "url": "icons.svg#arrow",
+        "bytes": 1743
+      },
+      {
+        "url": "892cb5be9c06050f9308-480.webp",
+        "bytes": 11916
+      },
+      {
+        "url": "bd4fb091114af17287da-480.webp",
+        "bytes": 15128
+      }
+    ],
+    "gzip": true
+  }
+}

@@ -1,0 +1,3 @@
+# This private instance is accessed directly by Django, without a reverse proxy.
+[botdetection]
+trusted_proxies = []

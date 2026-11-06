@@ -1,0 +1,1 @@
+{% if event.is_multiday %}<span class="pill event-date-range" title="Del {{ event.start_date|date:'j \d\e F Y' }} al {{ event.end_date|date:'j \d\e F Y' }}">{{ event.date_range_label }}</span>{% endif %}

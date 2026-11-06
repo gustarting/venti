@@ -1,0 +1,83 @@
+{
+  "verified_at": "2026-10-11T07:13:47.444619+00:00",
+  "database": "PostgreSQL 16",
+  "topics": 24,
+  "communities": 198,
+  "sources": 208,
+  "sources_with_attempt": 192,
+  "events_future": 91,
+  "events_with_evidence": 91,
+  "events_paid": 12,
+  "events_priced_pen": 10,
+  "pending_findings": 28,
+  "search_queries_recorded": 48,
+  "max_published_date": "2027-07-15",
+  "tests_passed": 45,
+  "browser": {
+    "desktop_title": "Venti · Tu próxima conexión tech",
+    "cards_on_first_page": 36,
+    "desktop_no_overflow": true,
+    "group_Semana": true,
+    "group_Día": true,
+    "group_Mes": true,
+    "search_devfest": true,
+    "topic_filter": true,
+    "empty_state": true,
+    "partners_visible": true,
+    "detail": true,
+    "ics_download": true,
+    "signup": true,
+    "favorite": true,
+    "reminder": true,
+    "saved_page": true,
+    "logout": true,
+    "mobile_no_overflow": true,
+    "mobile_filters_collapsed": true,
+    "mobile_filters_expand": true,
+    "javascript_errors": []
+  },
+  "expanded_browser": {
+    "24_topics": true,
+    "all_future_label": true,
+    "hardware_topic": true,
+    "paid_pen_cards": true,
+    "course_filter": true,
+    "cusco_alias_selected": true,
+    "cusco_has_events": true,
+    "event_in_2027": true,
+    "robotics_competitions": true,
+    "14_city_coverage": true,
+    "pending_findings": true,
+    "mobile_sources_no_overflow": true,
+    "iquitos_pending_source": true,
+    "javascript_errors": []
+  },
+  "home_sql_queries": 16,
+  "source_states": [
+    {
+      "state": "blocked",
+      "count": 13
+    },
+    {
+      "state": "empty",
+      "count": 119
+    },
+    {
+      "state": "error",
+      "count": 10
+    },
+    {
+      "state": "ok",
+      "count": 49
+    },
+    {
+      "state": "pending",
+      "count": 17
+    }
+  ],
+  "limits": [
+    "No garantiza cobertura de toda internet ni acceso a publicaciones privadas.",
+    "Local: SMTP de consola; Celery/Redis/Beat no se iniciaron en esta sesión.",
+    "Sin ejecución de Docker durante esta sesión."
+  ]
+}

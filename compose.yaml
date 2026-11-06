@@ -1,0 +1,76 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: venti
+      POSTGRES_USER: venti
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U venti -d venti"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    restart: unless-stopped
+  redis:
+    image: redis:7-alpine
+    command: redis-server --appendonly yes
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  searxng:
+    image: searxng/searxng:latest
+    environment:
+      SEARXNG_SECRET: ${SEARXNG_SECRET:?Set SEARXNG_SECRET in .env}
+    ports: ["127.0.0.1:8888:8080"]
+    volumes:
+      - ./searxng/settings.yml:/etc/searxng/settings.yml:ro
+      - ./searxng/limiter.toml:/etc/searxng/limiter.toml:ro
+    restart: unless-stopped
+  web:
+    build: .
+    env_file: .env
+    environment: &app-env
+      DATABASE_URL: postgresql://venti:${POSTGRES_PASSWORD}@db:5432/venti
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+      SEARXNG_URL: http://searxng:8080
+      DISCOVERY_BROWSER_ENABLED: "1"
+      DISCOVERY_BROWSER_EXECUTABLE: ""
+      DISCOVERY_OCR_ENABLED: "1"
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/')"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  worker:
+    build: .
+    env_file: .env
+    environment: *app-env
+    command: celery -A config.celery worker --loglevel=info --concurrency=3
+    depends_on:
+      web: {condition: service_healthy}
+      searxng: {condition: service_started}
+    volumes: [discoverycache:/app/.runtime/paddle]
+    restart: unless-stopped
+  beat:
+    build: .
+    env_file: .env
+    environment: *app-env
+    command: celery -A config.celery beat --loglevel=info --schedule=/tmp/celerybeat-schedule
+    depends_on:
+      web: {condition: service_healthy}
+    restart: unless-stopped
+volumes:
+  pgdata:
+  redisdata:
+  discoverycache:

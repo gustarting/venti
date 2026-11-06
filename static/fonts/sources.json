@@ -1,0 +1,22 @@
+[
+  {
+    "file": "sora-latin-ext.woff2",
+    "origin": "https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwWa-xsaQ.woff2",
+    "bytes": 12156
+  },
+  {
+    "file": "sora-latin.woff2",
+    "origin": "https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwV6-x.woff2",
+    "bytes": 25284
+  },
+  {
+    "file": "source-sans-3-latin-ext.woff2",
+    "origin": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wEaZfrc.woff2",
+    "bytes": 60088
+  },
+  {
+    "file": "source-sans-3-latin.woff2",
+    "origin": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2",
+    "bytes": 28872
+  }
+]

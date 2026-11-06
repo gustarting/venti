@@ -1,0 +1,115 @@
+name: Preparar y publicar Venti
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: venti-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    name: Verificar y generar la web
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: venti_public_build
+          POSTGRES_USER: venti_build
+          # This credential exists only in the disposable CI service.
+          POSTGRES_PASSWORD: temporary-build-only
+        ports: [5432:5432]
+        options: >-
+          --health-cmd "pg_isready -U venti_build -d venti_public_build"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      VENTI_PUBLIC_BUILD: "1"
+      DJANGO_DEBUG: "1"
+      DJANGO_SECRET_KEY: temporary-public-rendering-only
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,testserver
+      DATABASE_URL: postgresql://venti_build:temporary-build-only@127.0.0.1:5432/venti_public_build
+      PUBLIC_ACCOUNTS_ENABLED: "0"
+      PRESENCE_ENABLED: "0"
+      DISCOVERY_BROWSER_ENABLED: "0"
+      DISCOVERY_OCR_ENABLED: "0"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-public.txt
+      - name: Revisar los archivos versionados
+        run: python scripts/verificar_github.py
+      - name: Instalar solo las dependencias de publicación
+        run: python -m pip install -r requirements-public.txt
+      - name: Comprobar exportación, restauración y privacidad
+        run: python manage.py test events.test_public_snapshot --noinput
+      - name: Preparar la base temporal
+        run: python manage.py migrate --noinput
+      - name: Generar las páginas desde los eventos aprobados
+        run: python manage.py build_public_site
+      - name: Conservar el paquete listo para publicar
+        uses: actions/upload-artifact@v4
+        with:
+          name: venti-web
+          path: dist.zip
+          retention-days: 7
+          if-no-files-found: error
+
+  publicar:
+    name: Actualizar Cloudflare Pages
+    needs: construir
+    # With no project configured, GitHub still verifies and generates the ZIP.
+    # Pull requests never publish to production or receive Cloudflare secrets.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.CLOUDFLARE_PAGES_PROJECT != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Comprobar la configuración de publicación
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VENTI_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "Falta el secreto CLOUDFLARE_API_TOKEN"; exit 1; }
+          test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo "Falta el secreto CLOUDFLARE_ACCOUNT_ID"; exit 1; }
+          [[ "$VENTI_PAGES_PROJECT" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "Nombre de proyecto Pages inválido"; exit 1; }
+      - name: Detectar la rama que actualiza la dirección pública
+        id: target
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VENTI_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: python3 scripts/cloudflare_target.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: venti-web
+      - name: Abrir el paquete de archivos públicos
+        run: unzip -q dist.zip -d public-site
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Publicar en el mismo proyecto Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public-site --project-name="${{ vars.CLOUDFLARE_PAGES_PROJECT }}" --branch="${{ steps.target.outputs.production_branch }}"

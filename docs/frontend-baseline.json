@@ -1,0 +1,36 @@
+{
+  "desktop": {
+    "lcp": 544,
+    "cls": 0,
+    "ttfb": 173.30000000074506,
+    "dom": 1298,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "app.css",
+        "bytes": 26250
+      },
+      {
+        "name": "app.js",
+        "bytes": 760
+      }
+    ]
+  },
+  "mobile": {
+    "lcp": 368,
+    "cls": 0,
+    "ttfb": 88.5,
+    "dom": 1298,
+    "overflow": false,
+    "resources": [
+      {
+        "name": "app.css",
+        "bytes": 26250
+      },
+      {
+        "name": "app.js",
+        "bytes": 760
+      }
+    ]
+  }
+}

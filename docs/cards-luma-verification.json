@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Todos los resultados visibles, sin paginación ni fuente consultada en tarjetas",
+    "Cuerpo, imagen, título y Ver evento abren inscripción; guardar abre ficha interna",
+    "Todo el Perú conserva la selección al enviar el formulario",
+    "Sin desbordamiento horizontal en móvil a 390 y 320 px"
+  ],
+  "javascript_errors": [],
+  "lima_cards": 82,
+  "mean_height_reduction_percent": 20.5,
+  "images_unchanged": true,
+  "desktop_columns": 3,
+  "national_cards": 99
+}

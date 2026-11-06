@@ -1,0 +1,6 @@
+# Only rendering and PostgreSQL are needed for the public build, not crawlers/OCR.
+# Same versions verified in the local application.
+Django==5.2.18
+psycopg[binary]==3.3.6
+dj-database-url==3.1.2
+whitenoise==6.12.0
