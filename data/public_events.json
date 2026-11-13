@@ -1,8 +1,8 @@
 {
   "kind": "venti-public-snapshot",
   "version": 1,
-  "generated_at": "2026-11-06T22:14:00.015Z",
-  "last_scan_at": "2026-11-06T06:11:57.360Z",
+  "generated_at": "2026-11-13T19:52:09.225Z",
+  "last_scan_at": "2026-11-13T18:33:00.487Z",
   "topics": [
     {
       "id": 1,
@@ -616,6 +616,11 @@
       "slug": "aws-user-group-piura-7ab3f12e"
     },
     {
+      "id": 260,
+      "name": "JAKU Emprende UNSA",
+      "slug": "jaku-emprende-unsa-c0565018"
+    },
+    {
       "id": 262,
       "name": "ESAN · Educación Ejecutiva",
       "slug": "esan-educacion-ejecutiva-fd0435a6"
@@ -674,6 +679,66 @@
       "id": 278,
       "name": "WE Educación Ejecutiva",
       "slug": "we-educacion-ejecutiva-5df0df69"
+    },
+    {
+      "id": 279,
+      "name": "JAKU Emprende UNSA, Ignacio Velasquez",
+      "slug": "jaku-emprende-unsa-ignacio-velasquez-78a6fff6"
+    },
+    {
+      "id": 280,
+      "name": "Mayckol Cruzado, Jhon Miranda",
+      "slug": "mayckol-cruzado-jhon-miranda-5b5701c5"
+    },
+    {
+      "id": 282,
+      "name": "Ignacio Velasquez",
+      "slug": "ignacio-velasquez-a66d1c73"
+    },
+    {
+      "id": 284,
+      "name": "Eventos  - CAMCO Piura",
+      "slug": "eventos-camco-piura-74f23057"
+    },
+    {
+      "id": 285,
+      "name": "Perú Java User Group",
+      "slug": "peru-java-user-group"
+    },
+    {
+      "id": 286,
+      "name": "AI First Founders",
+      "slug": "ai-first-founders"
+    },
+    {
+      "id": 325,
+      "name": "Cursor Arequipa, Peru",
+      "slug": "cursor-arequipa-peru"
+    },
+    {
+      "id": 333,
+      "name": "BNB Chain LatAm",
+      "slug": "bnb-chain-latam"
+    },
+    {
+      "id": 334,
+      "name": "Clerk",
+      "slug": "clerk"
+    },
+    {
+      "id": 336,
+      "name": "LFDT Perú",
+      "slug": "lfdt-peru"
+    },
+    {
+      "id": 337,
+      "name": "Security Grid Lima",
+      "slug": "security-grid-lima"
+    },
+    {
+      "id": 345,
+      "name": "Universidad La Salle",
+      "slug": "universidad-la-salle"
     }
   ],
   "sources": [
@@ -1660,6 +1725,396 @@
       "name": "WE Educación Ejecutiva · Power Apps y Power Automate | Presencial",
       "url": "https://www.we-educacion.com/slides/power-apps-y-power-automate-presencial-1247",
       "community_id": 278
+    },
+    {
+      "id": 489,
+      "name": "Día 1 Jakumbre - Base",
+      "url": "https://luma.com/h9yk4jt0",
+      "community_id": 279
+    },
+    {
+      "id": 490,
+      "name": "Build Your First AI Agent | IA Labs",
+      "url": "https://luma.com/6kjysbt6",
+      "community_id": 280
+    },
+    {
+      "id": 491,
+      "name": "Java Lima Meetup #1",
+      "url": "https://luma.com/hack0",
+      "community_id": 1
+    },
+    {
+      "id": 492,
+      "name": "Lovable Meetup Arequipa",
+      "url": "https://luma.com/igiwt0lu",
+      "community_id": 1
+    },
+    {
+      "id": 493,
+      "name": "IA frente al Niño: Protegiendo el Agro de Piura",
+      "url": "https://luma.com/eventos_camcopiura?k=c",
+      "community_id": 284
+    },
+    {
+      "id": 494,
+      "name": "Java Lima Meetup #1",
+      "url": "https://netwoo.pe/eventos/java-lima-meetup-1",
+      "community_id": 228
+    },
+    {
+      "id": 585,
+      "name": "Hack0 · Java Lima Meetup #1",
+      "url": "https://hack0.dev/eventos/java-lima-meetup-1-69xm4soe",
+      "community_id": 228
+    },
+    {
+      "id": 586,
+      "name": "Hack0 · Sesión 06: Enterprise-Ready",
+      "url": "https://hack0.dev/eventos/sesion-06-enterprise-ready-msperu-events-315593619",
+      "community_id": 14
+    },
+    {
+      "id": 587,
+      "name": "Hack0 · BNB Builder Session: Lima🇵🇪",
+      "url": "https://hack0.dev/eventos/bnb-builder-session-lima-u33z6qa3",
+      "community_id": 333
+    },
+    {
+      "id": 588,
+      "name": "BNB Chain LatAm",
+      "url": "https://luma.com/u33z6qa3",
+      "community_id": 333
+    },
+    {
+      "id": 589,
+      "name": "Hack0 · Build Your First AI Agent | IA Labs",
+      "url": "https://hack0.dev/eventos/build-your-first-ai-agent-ia-labs-6kjysbt6",
+      "community_id": 280
+    },
+    {
+      "id": 590,
+      "name": "Hack0 · Lovable Meetup Arequipa",
+      "url": "https://hack0.dev/eventos/lovable-meetup-arequipa-igiwt0lu",
+      "community_id": 1
+    },
+    {
+      "id": 591,
+      "name": "Hack0 · De la idea a la app en 2 semanas: diseñar y construir con IA",
+      "url": "https://hack0.dev/eventos/de-la-idea-a-la-app-en-2-semanas-disenar-y-construir-con-ia-r7wbkpeo",
+      "community_id": 286
+    },
+    {
+      "id": 592,
+      "name": "AI First Founders",
+      "url": "https://luma.com/r7wbkpeo",
+      "community_id": 286
+    },
+    {
+      "id": 593,
+      "name": "Hack0 · Grok Bot Meetup Arequipa",
+      "url": "https://hack0.dev/eventos/grok-bot-meetup-arequipa-yq05195z",
+      "community_id": 325
+    },
+    {
+      "id": 594,
+      "name": "Cursor Arequipa, Peru",
+      "url": "https://luma.com/yq05195z",
+      "community_id": 325
+    },
+    {
+      "id": 595,
+      "name": "Hack0 · KickOff VideoLAB 24hrs.",
+      "url": "https://hack0.dev/eventos/kickoff-videolab-24hrs-98fyzzjc",
+      "community_id": 345
+    },
+    {
+      "id": 596,
+      "name": "Universidad La Salle",
+      "url": "https://luma.com/98fyzzjc",
+      "community_id": 345
+    },
+    {
+      "id": 597,
+      "name": "Hack0 · Building a Shared Trust Layer for Europe: EBSI Business Launch",
+      "url": "https://hack0.dev/eventos/building-a-shared-trust-layer-for-europe-ebsi-business-launch-lfdt-peru-events-317259462",
+      "community_id": 336
+    },
+    {
+      "id": 598,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317259462/",
+      "community_id": 336
+    },
+    {
+      "id": 599,
+      "name": "Hack0 · An Architectural Deep Dive into New CLPR (Cross-Ledger Protocol) Lab",
+      "url": "https://hack0.dev/eventos/an-architectural-deep-dive-into-new-clpr-cross-ledger-protocol-lab-lfdt-peru-events-316665124",
+      "community_id": 336
+    },
+    {
+      "id": 600,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/316665124/",
+      "community_id": 336
+    },
+    {
+      "id": 601,
+      "name": "Hack0 · Maritime Meetup Arequipa",
+      "url": "https://hack0.dev/eventos/maritime-meetup-arequipa-qvh79qg7",
+      "community_id": 282
+    },
+    {
+      "id": 602,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/qvh79qg7",
+      "community_id": 282
+    },
+    {
+      "id": 603,
+      "name": "Hack0 · Lo mejor de 8.8 Unreal conference 2026",
+      "url": "https://hack0.dev/eventos/lo-mejor-de-8-8-unreal-conference-2026-security-grid-lima-events-317210030",
+      "community_id": 337
+    },
+    {
+      "id": 604,
+      "name": "Security Grid Lima",
+      "url": "https://www.meetup.com/security-grid-lima/events/317210030/",
+      "community_id": 337
+    },
+    {
+      "id": 605,
+      "name": "Hack0 · Fabric Community Call",
+      "url": "https://hack0.dev/eventos/fabric-community-call-cloudexpertsc-events-317235571",
+      "community_id": 126
+    },
+    {
+      "id": 606,
+      "name": "Cloud Experts Community",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317235571/",
+      "community_id": 126
+    },
+    {
+      "id": 607,
+      "name": "Hack0 · ZK Learning Group: ZK Identity, supporting AML/KYC with ZK",
+      "url": "https://hack0.dev/eventos/zk-learning-group-zk-identity-supporting-aml-kyc-with-zk-lfdt-peru-events-317064942",
+      "community_id": 336
+    },
+    {
+      "id": 608,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317064942/",
+      "community_id": 336
+    },
+    {
+      "id": 609,
+      "name": "Hack0 · Taste hacking: desarma cualquier web, animación o video y reconstrúyelo con IA",
+      "url": "https://hack0.dev/eventos/taste-hacking-desarma-cualquier-web-animacion-o-video-y-reconstruyelo-con-ia-hack0-lfc2",
+      "community_id": 282
+    },
+    {
+      "id": 610,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-lfc2",
+      "community_id": 282
+    },
+    {
+      "id": 611,
+      "name": "Hack0 · Web3 Sessions - Stellar en la U. La Salle",
+      "url": "https://hack0.dev/eventos/web3-sessions-stellar-en-la-u-la-salle-r2zcg5oi",
+      "community_id": 345
+    },
+    {
+      "id": 612,
+      "name": "Universidad La Salle",
+      "url": "https://luma.com/r2zcg5oi",
+      "community_id": 345
+    },
+    {
+      "id": 613,
+      "name": "Hack0 · AZ-2008 – DevOps Foundations: The Core Principles and Practices",
+      "url": "https://hack0.dev/eventos/az-2008-devops-foundations-the-core-principles-and-practices-cloudexpertsc-events-317310244",
+      "community_id": 126
+    },
+    {
+      "id": 614,
+      "name": "Cloud Experts Community",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317310244/",
+      "community_id": 126
+    },
+    {
+      "id": 615,
+      "name": "Hack0 · Replit Building Nights ~ Noviembre",
+      "url": "https://hack0.dev/eventos/replit-building-nights-noviembre-x15qy7zd",
+      "community_id": 227
+    },
+    {
+      "id": 616,
+      "name": "IA Labs Sessions",
+      "url": "https://luma.com/x15qy7zd",
+      "community_id": 227
+    },
+    {
+      "id": 617,
+      "name": "Hack0 · JConf Peru 2026 - 28 Nov - La Conferencia para usuarios y desarrolladores Java",
+      "url": "https://hack0.dev/eventos/jconf-peru-2026-28-nov-la-conferencia-para-usuarios-y-desarrolladores-java-peru-java-user-group-events-317013493",
+      "community_id": 285
+    },
+    {
+      "id": 618,
+      "name": "Perú Java User Group",
+      "url": "https://www.meetup.com/peru-java-user-group/events/317013493/",
+      "community_id": 285
+    },
+    {
+      "id": 619,
+      "name": "Hack0 · AWS Student Community Day Lima",
+      "url": "https://hack0.dev/eventos/aws-student-community-day-lima-aws-sbg-at-national-university-of-engineering-events-317124918",
+      "community_id": 238
+    },
+    {
+      "id": 620,
+      "name": "Hack0 · Microsoft Fabric's Birthday",
+      "url": "https://hack0.dev/eventos/microsoft-fabric-s-birthday-msperu-events-317392939",
+      "community_id": 14
+    },
+    {
+      "id": 621,
+      "name": "Microsoft User Group Perú",
+      "url": "https://www.meetup.com/msperu/events/317392939/",
+      "community_id": 14
+    },
+    {
+      "id": 622,
+      "name": "Hack0 · Hyperledger Fabric for Aerospace Part Traceability: A Doctoral Research Overview",
+      "url": "https://hack0.dev/eventos/hyperledger-fabric-for-aerospace-part-traceability-a-doctoral-research-overview-lfdt-peru-events-317315208",
+      "community_id": 336
+    },
+    {
+      "id": 623,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317315208/",
+      "community_id": 336
+    },
+    {
+      "id": 624,
+      "name": "Hack0 · Día 1 Jakumbre - Base",
+      "url": "https://hack0.dev/eventos/dia-1-jakumbre-base-h9yk4jt0",
+      "community_id": 279
+    },
+    {
+      "id": 625,
+      "name": "Hack0 · Día 2 Jakumbre - Ascenso",
+      "url": "https://hack0.dev/eventos/dia-2-jakumbre-ascenso-ntxiaimx",
+      "community_id": 260
+    },
+    {
+      "id": 626,
+      "name": "JAKU Emprende UNSA",
+      "url": "https://luma.com/ntxiaimx",
+      "community_id": 260
+    },
+    {
+      "id": 627,
+      "name": "Hack0 · Día 3 Jakumbre - Cumbre",
+      "url": "https://hack0.dev/eventos/dia-3-jakumbre-cumbre-0jy2bzm1",
+      "community_id": 260
+    },
+    {
+      "id": 628,
+      "name": "JAKU Emprende UNSA",
+      "url": "https://luma.com/0jy2bzm1",
+      "community_id": 260
+    },
+    {
+      "id": 629,
+      "name": "Hack0 · .NET Conf 2026 - My Agents LATAM / Lima",
+      "url": "https://hack0.dev/eventos/net-conf-2026-my-agents-latam-lima-my-agents-latam-events-317253972",
+      "community_id": 121
+    },
+    {
+      "id": 630,
+      "name": "My Agents LATAM",
+      "url": "https://www.meetup.com/my-agents-latam/events/317253972/",
+      "community_id": 121
+    },
+    {
+      "id": 631,
+      "name": "Hack0 · LFDT Mentorship: Talent Angels - Final Mentorship Presentation",
+      "url": "https://hack0.dev/eventos/lfdt-mentorship-talent-angels-final-mentorship-presentation-lfdt-peru-events-317065226",
+      "community_id": 336
+    },
+    {
+      "id": 632,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317065226/",
+      "community_id": 336
+    },
+    {
+      "id": 633,
+      "name": "Hack0 · Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
+      "url": "https://hack0.dev/eventos/introducing-thunderid-open-source-identity-for-humans-ai-agents-and-machines-lfdt-peru-events-317272302",
+      "community_id": 336
+    },
+    {
+      "id": 634,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317272302/",
+      "community_id": 336
+    },
+    {
+      "id": 635,
+      "name": "Hack0 · ZK Learning Group: Wrap-up 2026, ZK order book matching",
+      "url": "https://hack0.dev/eventos/zk-learning-group-wrap-up-2026-zk-order-book-matching-lfdt-peru-events-317272049",
+      "community_id": 336
+    },
+    {
+      "id": 636,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317272049/",
+      "community_id": 336
+    },
+    {
+      "id": 637,
+      "name": "Hack0 · Lima, Peru - Clerk Meetup",
+      "url": "https://hack0.dev/eventos/lima-peru-clerk-meetup-clerk-crdd",
+      "community_id": 334
+    },
+    {
+      "id": 638,
+      "name": "Clerk",
+      "url": "https://luma.com/clerk-crdd",
+      "community_id": 334
+    },
+    {
+      "id": 639,
+      "name": "Hack0 · Data Days - Grupo de Estudio DP-600/PL-300",
+      "url": "https://hack0.dev/eventos/data-days-grupo-de-estudio-dp-600-pl-300-cloudexpertsc-events-317336527",
+      "community_id": 126
+    },
+    {
+      "id": 640,
+      "name": "Cloud Experts Community",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
+      "community_id": 126
+    },
+    {
+      "id": 641,
+      "name": "Hack0 · .NET Conf 2026 - Cloud Experts Community / Lima 2027",
+      "url": "https://hack0.dev/eventos/net-conf-2026-cloud-experts-community-lima-2027-cloudexpertsc-events-317336566",
+      "community_id": 126
+    },
+    {
+      "id": 642,
+      "name": "Cloud Experts Community",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
+      "community_id": 126
+    },
+    {
+      "id": 643,
+      "name": "Hack0 · Global Power Platform & Agent Bootcamp (LIMA)",
+      "url": "https://hack0.dev/eventos/global-power-platform-agent-bootcamp-lima-cloudexpertsc-events-316494926",
+      "community_id": 126
     }
   ],
   "events": [
@@ -2438,10 +2893,10 @@
       "title": "DevFest Open Lima 2026",
       "organizer": "Google Developer Groups",
       "description": "Actividad publicada por GDG Cloud Lima. Consulta la convocatoria oficial para la agenda y los requisitos.",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-21",
-      "starts_at": "2026-11-21T14:00:00Z",
-      "ends_at": "2026-11-21T23:00:00Z",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "starts_at": "2026-12-19T14:00:00Z",
+      "ends_at": "2026-12-19T23:00:00Z",
       "timezone_name": "America/Lima",
       "image_url": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_DefaultEventThumbnail_2_va1kAS9.png",
       "location": "Lima",
@@ -2463,7 +2918,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "Importado del directorio consultado el 2026-10-05. Reconfirmar fecha, sede, precio e inscripción.",
-      "verified_at": "2026-11-05T16:16:59.123Z",
+      "verified_at": "2026-11-12T21:17:01.749Z",
       "topics": [
         1,
         2,
@@ -3601,7 +4056,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-11-06T06:11:57.333Z",
+      "verified_at": "2026-11-12T21:16:49.542Z",
       "topics": [
         2,
         8
@@ -7455,26 +7910,26 @@
       "slug": "java-lima-meetup-1-fd87c4048d",
       "community_id": 228,
       "title": "Java Lima Meetup #1",
-      "organizer": "Java Lima, Daniel Ibañez, Matthew Stephano Zegarra Ramos, Jose Alberto Hurtado Rivas, Henry Keniding Tarazona Lazaro, Gian Piere Yarupayta Sanchez",
+      "organizer": "Java Lima",
       "description": "Encuentro presencial de Java Lima con charlas sobre Java, Spring Boot, Quarkus, seguridad e IA aplicada al desarrollo. Incluye un receso para conversar con la comunidad.",
       "start_date": "2026-11-13",
       "end_date": "2026-11-13",
       "starts_at": "2026-11-13T23:00:00Z",
       "ends_at": "2026-11-14T02:00:00Z",
       "timezone_name": "America/Lima",
-      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/r9/00923129-c1f4-4cbe-b8f1-ebbb28afbe2c.png",
-      "location": "Moventi · Moventi, San Isidro, Provincia de Lima",
+      "image_url": "https://images.lumacdn.com/uploads/r9/00923129-c1f4-4cbe-b8f1-ebbb28afbe2c.png",
+      "location": "Moventi · Moventi, Piso 4, Av. Javier Prado Este 444, San Isidro 15036, Peru, San Isidro",
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "open",
+      "registration": "soldout",
       "registration_url": "https://luma.com/69xm4soe",
       "registration_deadline": null,
       "published_date": null,
       "audience": "",
       "price": "free",
       "price_amount": "0.00",
-      "price_currency": "USD",
+      "price_currency": "PEN",
       "price_note": "",
       "kind": "meetup",
       "level": "No indicado",
@@ -7482,7 +7937,7 @@
       "format": "Event",
       "requirements": "La inscripción requiere aprobación del organizador.",
       "notes": "Convocatoria individual revisada desde el mapa tecnológico de Luma. Horario de Perú.",
-      "verified_at": "2026-11-04T05:48:11.376Z",
+      "verified_at": "2026-11-12T21:18:43.750Z",
       "topics": [
         1,
         2
@@ -7522,7 +7977,8 @@
       "notes": "",
       "verified_at": "2026-11-04T05:49:06.587Z",
       "topics": [
-        2
+        2,
+        15
       ]
     },
     {
@@ -7995,7 +8451,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-11-04T05:48:35.919Z",
+      "verified_at": "2026-11-12T21:17:45.456Z",
       "topics": [
         1,
         2,
@@ -8084,7 +8540,8 @@
       "topics": [
         2,
         4,
-        15
+        15,
+        16
       ]
     },
     {
@@ -8587,27 +9044,27 @@
       "starts_at": "2026-11-16T14:00:00Z",
       "ends_at": "2026-11-16T17:00:00Z",
       "timezone_name": "America/Lima",
-      "image_url": "",
-      "location": "La Salle University, Av. Alfonso Ugarte 517, Arequipa 04011, Peru",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/e5/effa137b-de35-4d47-8825-c2a0297c2a9a.webp",
+      "location": "La Salle University · La Salle University, Arequipa, Arequipa",
       "city": "Arequipa",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://luma.com/igiwt0lu",
       "registration_deadline": null,
       "published_date": null,
       "audience": "",
-      "price": "unknown",
-      "price_amount": null,
-      "price_currency": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
       "price_note": "",
       "kind": "meetup",
       "level": "No indicado",
       "language": "No indicado",
-      "format": "Meetup",
+      "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-11-04T05:37:50.565Z",
+      "verified_at": "2026-11-12T21:17:30.435Z",
       "topics": [
         21
       ]
@@ -8763,7 +9220,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-11-06T06:11:43.456Z",
+      "verified_at": "2026-11-12T21:16:43.938Z",
       "topics": [
         2,
         15,
@@ -8878,7 +9335,8 @@
       "notes": "",
       "verified_at": "2026-11-04T05:39:14.241Z",
       "topics": [
-        4
+        4,
+        15
       ]
     },
     {
@@ -9622,7 +10080,7 @@
       "id": 217,
       "slug": "kirothon-primer-dia-080590d1ec",
       "community_id": 255,
-      "title": "Kirothon - Primer Día",
+      "title": "Kirothon - Día 1",
       "organizer": "AWS User Group Chiclayo",
       "description": "Hackathon para crear prototipos con Kiro y AWS en USAT.",
       "start_date": "2026-12-11",
@@ -9650,7 +10108,7 @@
       "format": "Event",
       "requirements": "Registro en el enlace oficial obligatorio para autorizar el ingreso al campus USAT. Cupos limitados.",
       "notes": "",
-      "verified_at": "2026-11-06T05:44:01.204Z",
+      "verified_at": "2026-11-12T21:16:29.172Z",
       "topics": [
         1,
         15
@@ -9688,7 +10146,7 @@
       "format": "Event",
       "requirements": "Registro gratuito de equipos mediante el enlace oficial publicado por NASA Space Apps Piura.",
       "notes": "",
-      "verified_at": "2026-11-06T05:42:50.891Z",
+      "verified_at": "2026-11-12T21:16:35.464Z",
       "topics": [
         1,
         2,
@@ -10143,6 +10601,1074 @@
         1,
         17
       ]
+    },
+    {
+      "id": 237,
+      "slug": "dia-1-jakumbre-base-17792a8925",
+      "community_id": 279,
+      "title": "Día 1 Jakumbre - Base",
+      "organizer": "JAKU Emprende UNSA, Ignacio Velasquez",
+      "description": "🚀 Herramientas que impulsan soluciones\nIniciamos JAKUMBRE 2026 explorando cómo la tecnología, la inteligencia artificial, la robótica y la automatización abren nuevas oportunidades para innovar y emprender en ingeniería minera, programación y más.\n✨ Conoce experiencias de startups exitosas, descubre nuevas aplicaciones de la IA y conecta con quienes transforman ideas en soluciones tecnológicas.\nPonencias:\n🎤 Automatización en Entornos Complejos: uso eficiente de la IA\n🚀 Panel de Startups\n🎤 Inteligencia Artificial Generativa y Machine Learning\n🤝 Networking y coffee break\n\n📍 Lugar: Área Ingenierías UNSA, Arequipa\n📅 Fecha: 02 diciembre\n🕒 Horario: 9AM - 1:30PM\n🎟️ Inscripción y constancia gratuita",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "starts_at": "2026-12-02T14:00:00Z",
+      "ends_at": "2026-12-02T18:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4v/b098d942-d5f1-439e-b968-fa1cdf2cbe59.png",
+      "location": "UNSA - Campus Ingenierías · UNSA - Campus Ingenierías, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/h9yk4jt0",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-12T21:06:34.200Z",
+      "topics": [
+        1,
+        2,
+        16,
+        22
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "build-your-first-ai-agent-ia-labs-2ef30c9317",
+      "community_id": 280,
+      "title": "Build Your First AI Agent | IA Labs",
+      "organizer": "Mayckol Cruzado, Jhon Miranda",
+      "description": "Build Your First AI Agent\n2 horas. 1 agente funcional. De usuario a builder.\n¿Y si dejaras de utilizar herramientas de inteligencia artificial y empezaras a construir las tuyas?\nEn IA Labs creemos que la mejor manera de aprender tecnología es construyendo con ella.\nPor eso creamos AI Builders Workshop, una experiencia presencial, intensiva y práctica donde aprenderás los fundamentos de los agentes de IA mientras construyes el tuyo desde cero.\nNo necesitas saber programar. Solo trae tu laptop y ganas de construir.\n\n¿Qué vas a construir?\nDurante el workshop crearás un agente de inteligencia artificial especializado en un caso de uso que tú elijas.\nPodrás desarrollar un asistente que:\nResponda preguntas utilizando tus documentos.\nConozca los productos o servicios de tu negocio.\nTe ayude a consultar información específica.\nSea el punto de partida para futuros proyectos con IA.\nNo solo aprenderás cómo funcionan los agentes. Vas a construir uno.\n¿Qué aprenderás?\n01. Entiende los fundamentos de los agentes de IA.\n02. Diseña el propósito, las instrucciones y el comportamiento de tu agente.\n03. Construye tu primer agente con acompañamiento paso a paso.\n04. Conecta información para crear una",
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-14",
+      "starts_at": "2026-11-14T15:00:00Z",
+      "ends_at": "2026-11-14T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4h/56de45d0-b292-46b8-bba4-a5618133fbea.jpg",
+      "location": "Miraflores, Peru · Miraflores, Provincia de Lima",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/6kjysbt6",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": "299.00",
+      "price_currency": "PEN",
+      "price_note": "Tarifa general S/ 299. La tarifa de S/ 200 se limita a los primeros 5 pagos.",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-11-12T21:06:40.671Z",
+      "topics": [
+        2,
+        16
+      ]
+    },
+    {
+      "id": 239,
+      "slug": "taller-construye-tu-primera-app-con-kiro-1d3ce3d670",
+      "community_id": 255,
+      "title": "Taller: Construye tu primera app con Kiro",
+      "organizer": "AWS User Group Chiclayo",
+      "description": "¿Quieres pasar de una idea a una app funcionando en una tarde? En este taller práctico vas a construir con Kiro, un IDE agéntico que trabaja contigo como un compañero de desarrollo: entiende tu código, te ayuda a convertir una idea en requisitos claros y orquesta agentes de IA para implementar una solución completa.\n**Qué vas a hacer:**\n🧭 Convertir una idea en una spec: requisitos, diseño y lista de tareas\n🤖 Dejar que los agentes de Kiro implementen la solución paso a paso\n🔍 Usar Kiro para entender y navegar un código que no escribiste\n🚀 Terminar con una app funcionando\n**Qué necesitas:**\n💻 Tu laptop con Kiro instalado: kiro.dev/downloads\n🔑 Inicia sesión con Google o GitHub. No necesitas cuenta de AWS para usar Kiro.\n📶 Conexión a internet\nNivel: intermedio (200). Si ya programas en cualquier lenguaje, estás listo.\nIdioma del contenido: el material del taller está en inglés; la sesión se imparte en español.\nOrganizado por AWS User Group Chiclayo.",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "starts_at": "2026-12-11T15:00:00Z",
+      "ends_at": "2026-12-11T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "USAT · Av San Josemaría Escriva de Balaguer 855, Chiclayo 14012, Peru, Chiclayo, Chiclayo",
+      "city": "Chiclayo",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/aws-user-group-chiclayo/events/317367396/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "workshop",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-12T21:16:29.211Z",
+      "topics": [
+        2,
+        9,
+        10,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 240,
+      "slug": "kirothon-dia-2-60e90d7484",
+      "community_id": 255,
+      "title": "Kirothon: Día 2",
+      "organizer": "AWS User Group Chiclayo",
+      "description": "¡Hola, comunidad de AWS UG Chiclayo! 👋\n\n¡Llegamos a la recta final de la **Kirothon: Día 2**! ⚡🏆\nDespués de poner a prueba ideas y código, en esta segunda jornada cerraremos la hackathon con la presentación de las soluciones desarrolladas para el desafío de impacto social. Será el momento de ver en acción cómo cada equipo integró la potencia de **KIRO** con los servicios de **AWS** para crear prototipos funcionales y medibles.\n\n📍 **REQUISITO IMPORTANTE PARA EL ACCESO:** Para garantizar tu ingreso al campus de la USAT en esta segunda fecha, confirma tu asistencia en el formulario oficial: 👉 **[Link de Registro](https://awsugchiclayo.com/registro/kirothon-dia-2/)**\n\n¿Qué viviremos en este segundo día?\n\n* **Sprint Final y Ajustes:** Últimos minutos para pulir el código, afinar los despliegues en AWS y preparar las demostraciones técnicas.\n* **Pitches y Live Demos:** Cada equipo expondrá su solución, arquitectura y propuesta de valor frente a la comunidad y el jurado calificador.\n* **Evaluación del Jurado:** Revisión técnica y de impacto social de cada proyecto presentado.\n* **Premiación y Clausura:** Anuncio de los equipos ganadores, entrega de premios y reconocimiento al talento y es",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "starts_at": "2026-12-12T20:00:00Z",
+      "ends_at": "2026-12-13T01:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "USAT · Av San Josemaría Escriva de Balaguer 855, Chiclayo 14012, Chiclayo, Chiclayo",
+      "city": "Chiclayo",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/aws-user-group-chiclayo/events/317367839/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-12T21:16:29.248Z",
+      "topics": [
+        1,
+        12,
+        15
+      ]
+    },
+    {
+      "id": 241,
+      "slug": "ia-frente-al-nino-protegiendo-el-agro-de-piura-bc2473ac5a",
+      "community_id": 284,
+      "title": "IA frente al Niño: Protegiendo el Agro de Piura",
+      "organizer": "Eventos  - CAMCO Piura",
+      "description": "Actividad publicada por Eventos  - CAMCO Piura. Consulta la convocatoria oficial para la agenda y los requisitos.",
+      "start_date": "2026-11-12",
+      "end_date": "2026-11-12",
+      "starts_at": "2026-11-12T22:00:00Z",
+      "ends_at": "2026-11-13T01:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/a0/89f0231d-5ceb-4233-808b-6518ed1a8287.jpg",
+      "location": "Chamber of Commerce and Production of Piura · Chamber of Commerce and Production of Piura, Piura, Piura",
+      "city": "Piura",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/wro2ftfd",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-12T21:17:51.604Z",
+      "topics": [
+        2
+      ]
+    },
+    {
+      "id": 242,
+      "slug": "bnb-builder-session-lima-77b632f370",
+      "community_id": 333,
+      "title": "BNB Builder Session: Lima🇵🇪",
+      "organizer": "BNB Chain LatAm",
+      "description": "Encuentro presencial para builders del ecosistema BNB Chain en La Molina. Consulta la disponibilidad de cupos en Luma.",
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-14",
+      "starts_at": "2026-11-14T14:00:00Z",
+      "ends_at": "2026-11-14T19:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xr/16983abf-0bf5-4143-9558-183e0d6f028f.png",
+      "location": "USIL, Campus Fernando Belaunde Terry · USIL, Campus Fernando Belaunde Terry, La Molina, Provincia de Lima",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "soldout",
+      "registration_url": "https://luma.com/u33z6qa3",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:40.414Z",
+      "topics": []
+    },
+    {
+      "id": 243,
+      "slug": "de-la-idea-a-la-app-en-2-semanas-disenar-y-construir-con-ia-e57b992b39",
+      "community_id": 286,
+      "title": "De la idea a la app en 2 semanas: diseñar y construir con IA",
+      "organizer": "AI First Founders",
+      "description": "De la idea a la app en 2 semanas: diseñar y construir con IA. Actividad de AI First Founders. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-17",
+      "end_date": "2026-11-17",
+      "starts_at": "2026-11-18T00:00:00Z",
+      "ends_at": "2026-11-18T01:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/zo/426b41e0-5bc6-40b3-b51d-4ba67be37121.png",
+      "location": "Online Event",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/r7wbkpeo",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:46.563Z",
+      "topics": [
+        2
+      ]
+    },
+    {
+      "id": 244,
+      "slug": "grok-bot-meetup-arequipa-ddfb0c730f",
+      "community_id": 325,
+      "title": "Grok Bot Meetup Arequipa",
+      "organizer": "Cursor Arequipa, Peru",
+      "description": "Encuentro práctico para construir una aplicación en equipo en la Universidad La Salle. Incluye una demostración, mentoría y una presentación de proyectos.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T14:00:00Z",
+      "ends_at": "2026-11-18T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/gf/afe94646-b2a0-4af0-ac6a-1784222f128d.jpg",
+      "location": "La Salle University · La Salle University, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/yq05195z",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "La convocatoria en Luma indica que termina a las 12:00. Hack0 muestra las 12:30 en su ficha.",
+      "verified_at": "2026-11-13T05:49:48.521Z",
+      "topics": []
+    },
+    {
+      "id": 245,
+      "slug": "kickoff-videolab-24hrs-bc2fef7af0",
+      "community_id": 345,
+      "title": "KickOff VideoLAB 24hrs.",
+      "organizer": "Universidad La Salle",
+      "description": "El encuentro abre un reto de producción audiovisual de 24 horas. Los equipos reciben las bases y pueden usar IA dentro del límite del concurso. La ficha enlaza el formulario oficial de los organizadores.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T14:00:00Z",
+      "ends_at": "2026-11-18T15:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/px/89672978-6150-4e45-b1de-441d318524e1",
+      "location": "La Salle University · La Salle University, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeA_Ujd3H1hJPvZw3w_b2xZNTgjmmpECd22A4kgBOvzX5d11Q/viewform?usp=header",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "El equipo debe completar el formulario oficial. Luma aloja la convocatoria.",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:50.431Z",
+      "topics": [
+        2
+      ]
+    },
+    {
+      "id": 246,
+      "slug": "building-a-shared-trust-layer-for-europe-ebsi-business-launch-0850a5b5dd",
+      "community_id": 336,
+      "title": "Building a Shared Trust Layer for Europe: EBSI Business Launch",
+      "organizer": "LFDT Perú",
+      "description": "Webinar sobre infraestructura compartida de confianza y el proyecto EBSI.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T15:00:00Z",
+      "ends_at": "2026-11-18T16:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536947702/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317259462/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:52.336Z",
+      "topics": []
+    },
+    {
+      "id": 247,
+      "slug": "an-architectural-deep-dive-into-new-clpr-cross-ledger-protocol-lab-663435073f",
+      "community_id": 336,
+      "title": "An Architectural Deep Dive into New CLPR (Cross-Ledger Protocol) Lab",
+      "organizer": "LFDT Perú",
+      "description": "Sesión técnica sobre un laboratorio de interoperabilidad entre libros contables distribuidos.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T16:00:00Z",
+      "ends_at": "2026-11-18T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536283744/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/316665124/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "workshop",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:54.903Z",
+      "topics": []
+    },
+    {
+      "id": 248,
+      "slug": "maritime-meetup-arequipa-6967198977",
+      "community_id": 282,
+      "title": "Maritime Meetup Arequipa",
+      "organizer": "Ignacio Velasquez",
+      "description": "Demostración de Maritime y sus agentes persistentes en la Semana de Innovación y Emprendimiento de la Universidad La Salle.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T16:00:00Z",
+      "ends_at": "2026-11-18T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/ng/24ac9d99-1d81-4def-8a61-c5a8c48bd47e.png",
+      "location": "La Salle University · La Salle University, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/qvh79qg7",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:56.450Z",
+      "topics": [
+        16
+      ]
+    },
+    {
+      "id": 249,
+      "slug": "lo-mejor-de-88-unreal-conference-2026-8ba7b9dc82",
+      "community_id": 337,
+      "title": "Lo mejor de 8.8 Unreal conference 2026",
+      "organizer": "Security Grid Lima",
+      "description": "Lo mejor de 8.8 Unreal conference 2026. Actividad de Security Grid Lima. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-18",
+      "starts_at": "2026-11-18T21:00:00Z",
+      "ends_at": "2026-11-18T22:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536875062/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/security-grid-lima/events/317210030/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:49:58.587Z",
+      "topics": [
+        5
+      ]
+    },
+    {
+      "id": 250,
+      "slug": "zk-learning-group-zk-identity-supporting-amlkyc-with-zk-6b9c03c7ff",
+      "community_id": 336,
+      "title": "ZK Learning Group: ZK Identity, supporting AML/KYC with ZK",
+      "organizer": "LFDT Perú",
+      "description": "Sesión del grupo de estudio de pruebas de conocimiento cero, con un caso de identidad y verificación.",
+      "start_date": "2026-11-19",
+      "end_date": "2026-11-19",
+      "starts_at": "2026-11-19T17:00:00Z",
+      "ends_at": "2026-11-19T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536718615/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317064942/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:08.294Z",
+      "topics": []
+    },
+    {
+      "id": 251,
+      "slug": "taste-hacking-desarma-cualquier-web-animacion-o-video-y-reconstruyelo-con-ia-c32611db1e",
+      "community_id": 282,
+      "title": "Taste hacking: desarma cualquier web, animación o video y reconstrúyelo con IA",
+      "organizer": "Ignacio Velasquez",
+      "description": "Taste hacking: desarma cualquier web, animación o video y reconstrúyelo con IA. Actividad de Ignacio Velasquez. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-19",
+      "end_date": "2026-11-19",
+      "starts_at": "2026-11-20T00:00:00Z",
+      "ends_at": "2026-11-20T01:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/le/8805ee7e-c45b-4f1a-af57-379fc24fb612.png",
+      "location": "Online Event",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-lfc2",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": "20.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:12.643Z",
+      "topics": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": 252,
+      "slug": "web3-sessions-stellar-en-la-u-la-salle-b25b0ad03d",
+      "community_id": 345,
+      "title": "Web3 Sessions - Stellar en la U. La Salle",
+      "organizer": "Universidad La Salle",
+      "description": "Taller presencial para aprender a construir sobre Stellar con ejercicios de blockchain. Participan la Universidad La Salle y Blockchain Acceleration Foundation.",
+      "start_date": "2026-11-21",
+      "end_date": "2026-11-21",
+      "starts_at": "2026-11-21T14:00:00Z",
+      "ends_at": "2026-11-21T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/vx/e52fa86d-a236-40e0-a06c-f9ea7a00572f.png",
+      "location": "La Salle University · La Salle University, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/r2zcg5oi",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:14.358Z",
+      "topics": []
+    },
+    {
+      "id": 253,
+      "slug": "az-2008-devops-foundations-the-core-principles-and-practices-286161b722",
+      "community_id": 126,
+      "title": "AZ-2008 – DevOps Foundations: The Core Principles and Practices",
+      "organizer": "Cloud Experts Community",
+      "description": "AZ-2008 – DevOps Foundations: The Core Principles and Practices. Actividad de Cloud Experts Community. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-21",
+      "end_date": "2026-11-21",
+      "starts_at": "2026-11-21T15:00:00Z",
+      "ends_at": "2026-11-21T21:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537000015/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/cloudexpertsc/events/317310244/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:16.259Z",
+      "topics": [
+        15,
+        19
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "replit-building-nights-noviembre-d113be1e5e",
+      "community_id": 227,
+      "title": "Replit Building Nights ~ Noviembre",
+      "organizer": "IA Labs Sessions",
+      "description": "Encuentro en Miraflores para crear y compartir proyectos con Replit. Revisa el programa y las condiciones en Luma.",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-23",
+      "starts_at": "2026-11-23T23:30:00Z",
+      "ends_at": "2026-11-24T03:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kn/4fe627d4-6ebb-42f6-a4e8-b6dc095824be.png",
+      "location": "Av. José Pardo 230 · Av. José Pardo 230, Miraflores, Provincia de Lima",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/x15qy7zd",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:20.686Z",
+      "topics": []
+    },
+    {
+      "id": 255,
+      "slug": "jconf-peru-2026-28-nov-la-conferencia-para-usuarios-y-desarrolladores-java-e7a35211f3",
+      "community_id": 285,
+      "title": "JConf Peru 2026 - 28 Nov - La Conferencia para usuarios y desarrolladores Java",
+      "organizer": "Perú Java User Group",
+      "description": "JConf Peru 2026 - 28 Nov - La Conferencia para usuarios y desarrolladores Java. Actividad de Perú Java User Group. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "starts_at": "2026-11-28T13:00:00Z",
+      "ends_at": "2026-11-28T23:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536721520/676x676.jpg",
+      "location": "Edificio Soho · Tomás Ramsey 930, Magdalena del Mar 15076, Peru, Magdalena del Mar, Magdalena del Mar",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/peru-java-user-group/events/317013493/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:22.307Z",
+      "topics": [
+        1
+      ]
+    },
+    {
+      "id": 256,
+      "slug": "microsoft-fabrics-birthday-28f4375cea",
+      "community_id": 14,
+      "title": "Microsoft Fabric's Birthday",
+      "organizer": "Microsoft User Group Perú",
+      "description": "Microsoft Fabric's Birthday. Actividad de Microsoft User Group Perú. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "starts_at": "2026-11-28T14:00:00Z",
+      "ends_at": "2026-11-28T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537099868/676x676.jpg",
+      "location": "Microsoft Perú · Av.Victor Andres Belaunde 147, Torre Real 2 Via Principal 133 Torre Real Dos - Piso 9, Lima 27, San Isidro 15073, Peru, San Isidro, San Isidro",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/msperu/events/317392939/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:26.989Z",
+      "topics": [
+        4
+      ]
+    },
+    {
+      "id": 257,
+      "slug": "hyperledger-fabric-for-aerospace-part-traceability-a-doctoral-research-overview-6e1be62010",
+      "community_id": 336,
+      "title": "Hyperledger Fabric for Aerospace Part Traceability: A Doctoral Research Overview",
+      "organizer": "LFDT Perú",
+      "description": "Hyperledger Fabric for Aerospace Part Traceability: A Doctoral Research Overview. Actividad de LFDT Perú. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "starts_at": "2026-12-01T17:00:00Z",
+      "ends_at": "2026-12-01T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537004183/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317315208/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:28.906Z",
+      "topics": [
+        4
+      ]
+    },
+    {
+      "id": 258,
+      "slug": "dia-2-jakumbre-ascenso-18c2970e22",
+      "community_id": 260,
+      "title": "Día 2 Jakumbre - Ascenso",
+      "organizer": "JAKU Emprende UNSA",
+      "description": "Segunda jornada de Jakumbre en el campus de Biomédicas de la UNSA. Aborda biotecnología, innovación en salud y emprendimientos MedTech.",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "starts_at": "2026-12-03T14:00:00Z",
+      "ends_at": "2026-12-03T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/dd/e5016a3f-3ba1-486b-93a7-74d3977694e3.png",
+      "location": "UNSA - Campus Biomédicas · UNSA - Campus Biomédicas, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/ntxiaimx",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:32.756Z",
+      "topics": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 259,
+      "slug": "dia-3-jakumbre-cumbre-0ac522b1a6",
+      "community_id": 260,
+      "title": "Día 3 Jakumbre - Cumbre",
+      "organizer": "JAKU Emprende UNSA",
+      "description": "Tercera jornada de Jakumbre. Incluye ponencias sobre sostenibilidad financiera de startups, innovación pública y privada y economía circular.",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "starts_at": "2026-12-04T14:00:00Z",
+      "ends_at": "2026-12-04T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/18/3cef97aa-7aa4-44da-831b-78766e874bfd.png",
+      "location": "UNSA - Campus Sociales · UNSA - Campus Sociales, Arequipa, Arequipa",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/0jy2bzm1",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:34.326Z",
+      "topics": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 260,
+      "slug": "lfdt-mentorship-talent-angels-final-mentorship-presentation-c88d4798b0",
+      "community_id": 336,
+      "title": "LFDT Mentorship: Talent Angels - Final Mentorship Presentation",
+      "organizer": "LFDT Perú",
+      "description": "Presentación final de un proyecto del programa de mentoría de LFDT.",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "starts_at": "2026-12-09T17:00:00Z",
+      "ends_at": "2026-12-09T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536718857/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317065226/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:38.538Z",
+      "topics": []
+    },
+    {
+      "id": 261,
+      "slug": "introducing-thunderid-open-source-identity-for-humans-ai-agents-and-machines-b8fd5c4cc8",
+      "community_id": 336,
+      "title": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines",
+      "organizer": "LFDT Perú",
+      "description": "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines. Actividad de LFDT Perú. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "starts_at": "2026-12-10T16:00:00Z",
+      "ends_at": "2026-12-10T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536963034/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317272302/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:40.780Z",
+      "topics": [
+        2,
+        16
+      ]
+    },
+    {
+      "id": 262,
+      "slug": "zk-learning-group-wrap-up-2026-zk-order-book-matching-3ee27844ef",
+      "community_id": 336,
+      "title": "ZK Learning Group: Wrap-up 2026, ZK order book matching",
+      "organizer": "LFDT Perú",
+      "description": "Sesión técnica del grupo de conocimiento cero sobre la ejecución de órdenes.",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "starts_at": "2026-12-10T17:00:00Z",
+      "ends_at": "2026-12-10T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/536962689/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317272049/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:42.539Z",
+      "topics": []
+    },
+    {
+      "id": 263,
+      "slug": "lima-peru-clerk-meetup-6c63c72510",
+      "community_id": 334,
+      "title": "Lima, Peru - Clerk Meetup",
+      "organizer": "Clerk",
+      "description": "Encuentro de Clerk en Lima. La convocatoria confirma la ciudad y la fecha. La agenda y la dirección exacta quedan por confirmar.",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "starts_at": "2026-12-12T14:00:00Z",
+      "ends_at": "2026-12-13T00:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/9s/21df407e-7b6b-4892-ac11-c9a1c826ee46.png",
+      "location": "Lima · Lima, Lima, Callao Region",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/clerk-crdd",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": "0.00",
+      "price_currency": "USD",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:44.459Z",
+      "topics": []
+    },
+    {
+      "id": 264,
+      "slug": "data-days-grupo-de-estudio-dp-600pl-300-727132437d",
+      "community_id": 126,
+      "title": "Data Days - Grupo de Estudio DP-600/PL-300",
+      "organizer": "Cloud Experts Community",
+      "description": "Data Days - Grupo de Estudio DP-600/PL-300. Actividad de Cloud Experts Community. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "starts_at": "2026-12-12T20:00:00Z",
+      "ends_at": "2026-12-12T23:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/535154864/676x676.jpg",
+      "location": " · Lima",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:46.269Z",
+      "topics": [
+        15
+      ]
+    },
+    {
+      "id": 265,
+      "slug": "net-conf-2026-cloud-experts-community-lima-2027-3003a1e73d",
+      "community_id": 126,
+      "title": ".NET Conf 2026 - Cloud Experts Community / Lima 2027",
+      "organizer": "Cloud Experts Community",
+      "description": ".NET Conf 2026 - Cloud Experts Community / Lima 2027. Actividad de Cloud Experts Community. Consulta la convocatoria oficial para ver el programa y las condiciones.",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "starts_at": "2027-01-09T14:00:00Z",
+      "ends_at": "2027-01-09T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/526582191/676x676.jpg",
+      "location": "NTT DATA Bloom · Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar, Magdalena del Mar",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Event",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-11-13T05:50:48.331Z",
+      "topics": [
+        15
+      ]
     }
   ],
   "evidence": [
@@ -10150,126 +11676,126 @@
       "event_id": 1,
       "source_id": 134,
       "url": "https://crafter.run/en/events",
-      "checked_at": "2026-11-06T05:40:37.874Z",
+      "checked_at": "2026-11-12T21:02:05.420Z",
       "live": false
     },
     {
       "event_id": 2,
       "source_id": 134,
       "url": "https://crafter.run/en/events",
-      "checked_at": "2026-11-06T05:40:38.080Z",
+      "checked_at": "2026-11-12T21:02:05.637Z",
       "live": false
     },
     {
       "event_id": 3,
       "source_id": 2,
       "url": "https://www.f13.pe/",
-      "checked_at": "2026-11-06T05:40:38.103Z",
+      "checked_at": "2026-11-12T21:02:05.660Z",
       "live": false
     },
     {
       "event_id": 4,
       "source_id": 3,
       "url": "https://kcdlima.pe/",
-      "checked_at": "2026-11-06T05:40:38.122Z",
+      "checked_at": "2026-11-12T21:02:05.675Z",
       "live": false
     },
     {
       "event_id": 5,
       "source_id": 135,
       "url": "https://tickets.devopsdays.pe/",
-      "checked_at": "2026-11-06T05:40:38.136Z",
+      "checked_at": "2026-11-12T21:02:05.690Z",
       "live": false
     },
     {
       "event_id": 6,
       "source_id": 23,
       "url": "https://www.unknowncon.pe/",
-      "checked_at": "2026-11-06T05:40:38.152Z",
+      "checked_at": "2026-11-12T21:02:05.708Z",
       "live": false
     },
     {
       "event_id": 7,
       "source_id": 22,
       "url": "https://secopsdays.org/",
-      "checked_at": "2026-11-06T05:40:38.165Z",
+      "checked_at": "2026-11-12T21:02:05.725Z",
       "live": false
     },
     {
       "event_id": 8,
       "source_id": 10,
       "url": "https://awscommunityday.pe/",
-      "checked_at": "2026-11-06T05:40:38.181Z",
+      "checked_at": "2026-11-12T21:02:05.743Z",
       "live": false
     },
     {
       "event_id": 9,
       "source_id": 136,
       "url": "https://wtmlima.com/iwd-2026",
-      "checked_at": "2026-11-06T05:40:38.193Z",
+      "checked_at": "2026-11-12T21:02:05.755Z",
       "live": false
     },
     {
       "event_id": 10,
       "source_id": 19,
       "url": "https://www.takernalcommunity.org/choco-devs-2026",
-      "checked_at": "2026-11-06T05:40:38.207Z",
+      "checked_at": "2026-11-12T21:02:05.771Z",
       "live": false
     },
     {
       "event_id": 11,
       "source_id": 137,
       "url": "https://www.jconfperu.com/",
-      "checked_at": "2026-11-06T05:40:38.221Z",
+      "checked_at": "2026-11-12T21:02:05.786Z",
       "live": false
     },
     {
       "event_id": 12,
       "source_id": 138,
       "url": "https://es.linkedin.com/pulse/aqu%C3%AD-est%C3%A1-pasando-algo-grande-la-comunidad-de-testing-en-hispanoam%C3%A9rica-wtzef",
-      "checked_at": "2026-11-06T05:40:38.235Z",
+      "checked_at": "2026-11-12T21:02:05.802Z",
       "live": false
     },
     {
       "event_id": 13,
       "source_id": 139,
       "url": "https://globalai.community/bootcamp/peru-lima-biexpert/",
-      "checked_at": "2026-11-06T05:40:38.248Z",
+      "checked_at": "2026-11-12T21:02:05.817Z",
       "live": false
     },
     {
       "event_id": 14,
       "source_id": 140,
       "url": "https://emprendeup.pe/climatech/climathon/",
-      "checked_at": "2026-11-06T05:40:38.260Z",
+      "checked_at": "2026-11-12T21:02:05.833Z",
       "live": false
     },
     {
       "event_id": 15,
       "source_id": 66,
       "url": "https://www.pecap.pe/eventos-2025",
-      "checked_at": "2026-11-06T05:40:38.273Z",
+      "checked_at": "2026-11-12T21:02:05.848Z",
       "live": false
     },
     {
       "event_id": 16,
       "source_id": 51,
       "url": "https://agenda.pucp.edu.pe/evento/inteligencia-artificial-y-sostenibilidad-1/",
-      "checked_at": "2026-11-06T05:40:38.287Z",
+      "checked_at": "2026-11-12T21:02:05.865Z",
       "live": false
     },
     {
       "event_id": 17,
       "source_id": 141,
       "url": "https://apeim.com.pe/event/talkin-2025/",
-      "checked_at": "2026-11-06T05:40:38.305Z",
+      "checked_at": "2026-11-12T21:02:05.880Z",
       "live": false
     },
     {
       "event_id": 18,
       "source_id": 102,
       "url": "https://events.vtools.ieee.org/m/521068",
-      "checked_at": "2026-11-06T05:40:38.320Z",
+      "checked_at": "2026-11-12T21:02:05.896Z",
       "live": false
     },
     {
@@ -10283,7 +11809,7 @@
       "event_id": 20,
       "source_id": 142,
       "url": "https://endeavor.org.pe/experiencia-endeavor-peru-2026/",
-      "checked_at": "2026-11-06T05:40:38.348Z",
+      "checked_at": "2026-11-12T21:02:05.924Z",
       "live": false
     },
     {
@@ -10297,70 +11823,70 @@
       "event_id": 22,
       "source_id": 12,
       "url": "https://gdg.community.dev/gdg-cloud-lima/",
-      "checked_at": "2026-11-06T05:40:38.376Z",
+      "checked_at": "2026-11-12T21:02:05.953Z",
       "live": false
     },
     {
       "event_id": 23,
       "source_id": 108,
       "url": "https://www.meetup.com/es-es/red-hat-user-group-peru/",
-      "checked_at": "2026-11-06T05:40:38.392Z",
+      "checked_at": "2026-11-12T21:02:05.971Z",
       "live": false
     },
     {
       "event_id": 24,
       "source_id": 143,
       "url": "https://platform.ethlima.org/b/bootcamp-ethlima-2026",
-      "checked_at": "2026-11-06T05:40:38.408Z",
+      "checked_at": "2026-11-12T21:02:05.986Z",
       "live": false
     },
     {
       "event_id": 25,
       "source_id": 144,
       "url": "https://globalai.community/e/np2crhri",
-      "checked_at": "2026-11-06T05:40:38.423Z",
+      "checked_at": "2026-11-12T21:02:06.001Z",
       "live": false
     },
     {
       "event_id": 26,
       "source_id": 145,
       "url": "https://es.linkedin.com/posts/dmc-institute_databrickslimausergroup-duglima-databricks-activity-7495951484367335425-Z5gR",
-      "checked_at": "2026-11-06T05:40:38.438Z",
+      "checked_at": "2026-11-12T21:02:06.016Z",
       "live": false
     },
     {
       "event_id": 27,
       "source_id": 104,
       "url": "https://www.meetup.com/es-es/my-bots-latam/",
-      "checked_at": "2026-11-06T05:40:38.452Z",
+      "checked_at": "2026-11-12T21:02:06.030Z",
       "live": false
     },
     {
       "event_id": 28,
       "source_id": 109,
       "url": "https://www.meetup.com/cloudexpertsc/",
-      "checked_at": "2026-11-06T05:40:38.466Z",
+      "checked_at": "2026-11-12T21:02:06.044Z",
       "live": false
     },
     {
       "event_id": 29,
       "source_id": 126,
       "url": "https://www.ipp.edu.pe/cursos-de-extension/tik-tok-y-meta-ads/",
-      "checked_at": "2026-11-06T05:40:38.485Z",
+      "checked_at": "2026-11-12T21:02:06.059Z",
       "live": false
     },
     {
       "event_id": 30,
       "source_id": 127,
       "url": "https://educacioncontinua.pucp.edu.pe/cursos/herramientas-digitales-estrategias-marketing-digital-1/",
-      "checked_at": "2026-11-06T05:40:38.501Z",
+      "checked_at": "2026-11-12T21:02:06.074Z",
       "live": false
     },
     {
       "event_id": 31,
       "source_id": 118,
       "url": "https://codigo.edu.pe/",
-      "checked_at": "2026-11-06T05:40:38.515Z",
+      "checked_at": "2026-11-12T21:02:06.089Z",
       "live": false
     },
     {
@@ -10493,7 +12019,7 @@
       "event_id": 22,
       "source_id": 12,
       "url": "https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/",
-      "checked_at": "2026-11-04T05:38:13.635Z",
+      "checked_at": "2026-11-12T21:17:01.749Z",
       "live": true
     },
     {
@@ -10535,7 +12061,7 @@
       "event_id": 54,
       "source_id": 80,
       "url": "https://www.meetup.com/producttank-lima/events/316704649/",
-      "checked_at": "2026-11-06T06:11:57.333Z",
+      "checked_at": "2026-11-12T21:16:49.542Z",
       "live": true
     },
     {
@@ -11424,14 +12950,14 @@
       "event_id": 160,
       "source_id": 334,
       "url": "https://luma.com/69xm4soe",
-      "checked_at": "2026-11-04T05:48:11.376Z",
+      "checked_at": "2026-11-13T05:49:37.506Z",
       "live": true
     },
     {
       "event_id": 161,
       "source_id": 378,
       "url": "https://www.meetup.com/msperu/events/315593619/",
-      "checked_at": "2026-11-04T05:49:06.587Z",
+      "checked_at": "2026-11-13T05:49:38.301Z",
       "live": true
     },
     {
@@ -11543,7 +13069,7 @@
       "event_id": 170,
       "source_id": 381,
       "url": "https://www.meetup.com/aws-sbg-at-national-university-of-engineering/events/317124918/",
-      "checked_at": "2026-11-04T05:47:04.530Z",
+      "checked_at": "2026-11-13T05:50:24.287Z",
       "live": true
     },
     {
@@ -11585,7 +13111,7 @@
       "event_id": 174,
       "source_id": 318,
       "url": "https://luma.com/3dkn676v",
-      "checked_at": "2026-11-04T05:48:35.919Z",
+      "checked_at": "2026-11-12T21:17:45.456Z",
       "live": true
     },
     {
@@ -11606,7 +13132,7 @@
       "event_id": 176,
       "source_id": 403,
       "url": "https://www.meetup.com/cloudexpertsc/events/316494926/",
-      "checked_at": "2026-11-04T05:48:06.863Z",
+      "checked_at": "2026-11-13T05:50:50.241Z",
       "live": true
     },
     {
@@ -11788,7 +13314,7 @@
       "event_id": 194,
       "source_id": 9,
       "url": "https://www.meetup.com/awsperu/events/317175185/",
-      "checked_at": "2026-11-06T06:11:43.456Z",
+      "checked_at": "2026-11-12T21:16:43.938Z",
       "live": true
     },
     {
@@ -12089,14 +13615,14 @@
       "event_id": 217,
       "source_id": 430,
       "url": "https://www.meetup.com/aws-user-group-chiclayo/events/317155091/",
-      "checked_at": "2026-11-04T10:53:37.923Z",
+      "checked_at": "2026-11-12T21:16:29.172Z",
       "live": true
     },
     {
       "event_id": 218,
       "source_id": 431,
       "url": "https://www.meetup.com/aws-user-group-piura/events/317016939/",
-      "checked_at": "2026-11-04T10:53:45.874Z",
+      "checked_at": "2026-11-12T21:16:35.464Z",
       "live": true
     },
     {
@@ -12216,6 +13742,482 @@
       "source_id": 488,
       "url": "https://www.we-educacion.com/slides/power-apps-y-power-automate-presencial-1247",
       "checked_at": "2026-11-06T05:55:46.328Z",
+      "live": true
+    },
+    {
+      "event_id": 237,
+      "source_id": 489,
+      "url": "https://luma.com/h9yk4jt0",
+      "checked_at": "2026-11-13T05:50:30.482Z",
+      "live": true
+    },
+    {
+      "event_id": 238,
+      "source_id": 490,
+      "url": "https://luma.com/6kjysbt6",
+      "checked_at": "2026-11-13T05:49:42.289Z",
+      "live": true
+    },
+    {
+      "event_id": 239,
+      "source_id": 430,
+      "url": "https://www.meetup.com/aws-user-group-chiclayo/events/317367396/",
+      "checked_at": "2026-11-12T21:16:29.211Z",
+      "live": true
+    },
+    {
+      "event_id": 240,
+      "source_id": 430,
+      "url": "https://www.meetup.com/aws-user-group-chiclayo/events/317367839/",
+      "checked_at": "2026-11-12T21:16:29.248Z",
+      "live": true
+    },
+    {
+      "event_id": 160,
+      "source_id": 491,
+      "url": "https://luma.com/hack0",
+      "checked_at": "2026-11-12T21:17:29.095Z",
+      "live": true
+    },
+    {
+      "event_id": 190,
+      "source_id": 491,
+      "url": "https://luma.com/hack0",
+      "checked_at": "2026-11-12T21:17:29.194Z",
+      "live": true
+    },
+    {
+      "event_id": 190,
+      "source_id": 492,
+      "url": "https://luma.com/igiwt0lu",
+      "checked_at": "2026-11-13T05:49:44.615Z",
+      "live": true
+    },
+    {
+      "event_id": 241,
+      "source_id": 493,
+      "url": "https://luma.com/eventos_camcopiura?k=c",
+      "checked_at": "2026-11-12T21:17:51.604Z",
+      "live": true
+    },
+    {
+      "event_id": 160,
+      "source_id": 494,
+      "url": "https://netwoo.pe/eventos/java-lima-meetup-1",
+      "checked_at": "2026-11-12T21:18:43.750Z",
+      "live": true
+    },
+    {
+      "event_id": 160,
+      "source_id": 585,
+      "url": "https://hack0.dev/eventos/java-lima-meetup-1-69xm4soe",
+      "checked_at": "2026-11-13T05:49:35.682Z",
+      "live": true
+    },
+    {
+      "event_id": 161,
+      "source_id": 586,
+      "url": "https://hack0.dev/eventos/sesion-06-enterprise-ready-msperu-events-315593619",
+      "checked_at": "2026-11-13T05:49:37.824Z",
+      "live": true
+    },
+    {
+      "event_id": 242,
+      "source_id": 588,
+      "url": "https://luma.com/u33z6qa3",
+      "checked_at": "2026-11-13T05:49:40.414Z",
+      "live": true
+    },
+    {
+      "event_id": 242,
+      "source_id": 587,
+      "url": "https://hack0.dev/eventos/bnb-builder-session-lima-u33z6qa3",
+      "checked_at": "2026-11-13T05:49:39.820Z",
+      "live": true
+    },
+    {
+      "event_id": 238,
+      "source_id": 589,
+      "url": "https://hack0.dev/eventos/build-your-first-ai-agent-ia-labs-6kjysbt6",
+      "checked_at": "2026-11-13T05:49:41.842Z",
+      "live": true
+    },
+    {
+      "event_id": 190,
+      "source_id": 590,
+      "url": "https://hack0.dev/eventos/lovable-meetup-arequipa-igiwt0lu",
+      "checked_at": "2026-11-13T05:49:43.669Z",
+      "live": true
+    },
+    {
+      "event_id": 243,
+      "source_id": 592,
+      "url": "https://luma.com/r7wbkpeo",
+      "checked_at": "2026-11-13T05:49:46.563Z",
+      "live": true
+    },
+    {
+      "event_id": 243,
+      "source_id": 591,
+      "url": "https://hack0.dev/eventos/de-la-idea-a-la-app-en-2-semanas-disenar-y-construir-con-ia-r7wbkpeo",
+      "checked_at": "2026-11-13T05:49:45.945Z",
+      "live": true
+    },
+    {
+      "event_id": 244,
+      "source_id": 594,
+      "url": "https://luma.com/yq05195z",
+      "checked_at": "2026-11-13T05:49:48.521Z",
+      "live": true
+    },
+    {
+      "event_id": 244,
+      "source_id": 593,
+      "url": "https://hack0.dev/eventos/grok-bot-meetup-arequipa-yq05195z",
+      "checked_at": "2026-11-13T05:49:47.720Z",
+      "live": true
+    },
+    {
+      "event_id": 245,
+      "source_id": 596,
+      "url": "https://luma.com/98fyzzjc",
+      "checked_at": "2026-11-13T05:49:50.431Z",
+      "live": true
+    },
+    {
+      "event_id": 245,
+      "source_id": 595,
+      "url": "https://hack0.dev/eventos/kickoff-videolab-24hrs-98fyzzjc",
+      "checked_at": "2026-11-13T05:49:49.828Z",
+      "live": true
+    },
+    {
+      "event_id": 246,
+      "source_id": 598,
+      "url": "https://www.meetup.com/lfdt-peru/events/317259462/",
+      "checked_at": "2026-11-13T05:49:52.336Z",
+      "live": true
+    },
+    {
+      "event_id": 246,
+      "source_id": 597,
+      "url": "https://hack0.dev/eventos/building-a-shared-trust-layer-for-europe-ebsi-business-launch-lfdt-peru-events-317259462",
+      "checked_at": "2026-11-13T05:49:51.900Z",
+      "live": true
+    },
+    {
+      "event_id": 247,
+      "source_id": 600,
+      "url": "https://www.meetup.com/lfdt-peru/events/316665124/",
+      "checked_at": "2026-11-13T05:49:54.903Z",
+      "live": true
+    },
+    {
+      "event_id": 247,
+      "source_id": 599,
+      "url": "https://hack0.dev/eventos/an-architectural-deep-dive-into-new-clpr-cross-ledger-protocol-lab-lfdt-peru-events-316665124",
+      "checked_at": "2026-11-13T05:49:54.397Z",
+      "live": true
+    },
+    {
+      "event_id": 248,
+      "source_id": 602,
+      "url": "https://luma.com/qvh79qg7",
+      "checked_at": "2026-11-13T05:49:56.450Z",
+      "live": true
+    },
+    {
+      "event_id": 248,
+      "source_id": 601,
+      "url": "https://hack0.dev/eventos/maritime-meetup-arequipa-qvh79qg7",
+      "checked_at": "2026-11-13T05:49:55.845Z",
+      "live": true
+    },
+    {
+      "event_id": 249,
+      "source_id": 604,
+      "url": "https://www.meetup.com/security-grid-lima/events/317210030/",
+      "checked_at": "2026-11-13T05:49:58.587Z",
+      "live": true
+    },
+    {
+      "event_id": 249,
+      "source_id": 603,
+      "url": "https://hack0.dev/eventos/lo-mejor-de-8-8-unreal-conference-2026-security-grid-lima-events-317210030",
+      "checked_at": "2026-11-13T05:49:57.913Z",
+      "live": true
+    },
+    {
+      "event_id": 197,
+      "source_id": 606,
+      "url": "https://www.meetup.com/cloudexpertsc/events/317235571/",
+      "checked_at": "2026-11-13T05:50:06.326Z",
+      "live": true
+    },
+    {
+      "event_id": 197,
+      "source_id": 605,
+      "url": "https://hack0.dev/eventos/fabric-community-call-cloudexpertsc-events-317235571",
+      "checked_at": "2026-11-13T05:50:05.869Z",
+      "live": true
+    },
+    {
+      "event_id": 250,
+      "source_id": 608,
+      "url": "https://www.meetup.com/lfdt-peru/events/317064942/",
+      "checked_at": "2026-11-13T05:50:08.294Z",
+      "live": true
+    },
+    {
+      "event_id": 250,
+      "source_id": 607,
+      "url": "https://hack0.dev/eventos/zk-learning-group-zk-identity-supporting-aml-kyc-with-zk-lfdt-peru-events-317064942",
+      "checked_at": "2026-11-13T05:50:07.828Z",
+      "live": true
+    },
+    {
+      "event_id": 251,
+      "source_id": 610,
+      "url": "https://luma.com/hack0-lfc2",
+      "checked_at": "2026-11-13T05:50:12.643Z",
+      "live": true
+    },
+    {
+      "event_id": 251,
+      "source_id": 609,
+      "url": "https://hack0.dev/eventos/taste-hacking-desarma-cualquier-web-animacion-o-video-y-reconstruyelo-con-ia-hack0-lfc2",
+      "checked_at": "2026-11-13T05:50:11.823Z",
+      "live": true
+    },
+    {
+      "event_id": 252,
+      "source_id": 612,
+      "url": "https://luma.com/r2zcg5oi",
+      "checked_at": "2026-11-13T05:50:14.358Z",
+      "live": true
+    },
+    {
+      "event_id": 252,
+      "source_id": 611,
+      "url": "https://hack0.dev/eventos/web3-sessions-stellar-en-la-u-la-salle-r2zcg5oi",
+      "checked_at": "2026-11-13T05:50:13.824Z",
+      "live": true
+    },
+    {
+      "event_id": 253,
+      "source_id": 614,
+      "url": "https://www.meetup.com/cloudexpertsc/events/317310244/",
+      "checked_at": "2026-11-13T05:50:16.259Z",
+      "live": true
+    },
+    {
+      "event_id": 253,
+      "source_id": 613,
+      "url": "https://hack0.dev/eventos/az-2008-devops-foundations-the-core-principles-and-practices-cloudexpertsc-events-317310244",
+      "checked_at": "2026-11-13T05:50:15.845Z",
+      "live": true
+    },
+    {
+      "event_id": 254,
+      "source_id": 616,
+      "url": "https://luma.com/x15qy7zd",
+      "checked_at": "2026-11-13T05:50:20.686Z",
+      "live": true
+    },
+    {
+      "event_id": 254,
+      "source_id": 615,
+      "url": "https://hack0.dev/eventos/replit-building-nights-noviembre-x15qy7zd",
+      "checked_at": "2026-11-13T05:50:19.841Z",
+      "live": true
+    },
+    {
+      "event_id": 255,
+      "source_id": 618,
+      "url": "https://www.meetup.com/peru-java-user-group/events/317013493/",
+      "checked_at": "2026-11-13T05:50:22.307Z",
+      "live": true
+    },
+    {
+      "event_id": 255,
+      "source_id": 617,
+      "url": "https://hack0.dev/eventos/jconf-peru-2026-28-nov-la-conferencia-para-usuarios-y-desarrolladores-java-peru-java-user-group-events-317013493",
+      "checked_at": "2026-11-13T05:50:21.876Z",
+      "live": true
+    },
+    {
+      "event_id": 170,
+      "source_id": 619,
+      "url": "https://hack0.dev/eventos/aws-student-community-day-lima-aws-sbg-at-national-university-of-engineering-events-317124918",
+      "checked_at": "2026-11-13T05:50:23.858Z",
+      "live": true
+    },
+    {
+      "event_id": 256,
+      "source_id": 621,
+      "url": "https://www.meetup.com/msperu/events/317392939/",
+      "checked_at": "2026-11-13T05:50:26.989Z",
+      "live": true
+    },
+    {
+      "event_id": 256,
+      "source_id": 620,
+      "url": "https://hack0.dev/eventos/microsoft-fabric-s-birthday-msperu-events-317392939",
+      "checked_at": "2026-11-13T05:50:26.449Z",
+      "live": true
+    },
+    {
+      "event_id": 257,
+      "source_id": 623,
+      "url": "https://www.meetup.com/lfdt-peru/events/317315208/",
+      "checked_at": "2026-11-13T05:50:28.906Z",
+      "live": true
+    },
+    {
+      "event_id": 257,
+      "source_id": 622,
+      "url": "https://hack0.dev/eventos/hyperledger-fabric-for-aerospace-part-traceability-a-doctoral-research-overview-lfdt-peru-events-317315208",
+      "checked_at": "2026-11-13T05:50:27.845Z",
+      "live": true
+    },
+    {
+      "event_id": 237,
+      "source_id": 624,
+      "url": "https://hack0.dev/eventos/dia-1-jakumbre-base-h9yk4jt0",
+      "checked_at": "2026-11-13T05:50:29.860Z",
+      "live": true
+    },
+    {
+      "event_id": 258,
+      "source_id": 626,
+      "url": "https://luma.com/ntxiaimx",
+      "checked_at": "2026-11-13T05:50:32.756Z",
+      "live": true
+    },
+    {
+      "event_id": 258,
+      "source_id": 625,
+      "url": "https://hack0.dev/eventos/dia-2-jakumbre-ascenso-ntxiaimx",
+      "checked_at": "2026-11-13T05:50:31.867Z",
+      "live": true
+    },
+    {
+      "event_id": 259,
+      "source_id": 628,
+      "url": "https://luma.com/0jy2bzm1",
+      "checked_at": "2026-11-13T05:50:34.326Z",
+      "live": true
+    },
+    {
+      "event_id": 259,
+      "source_id": 627,
+      "url": "https://hack0.dev/eventos/dia-3-jakumbre-cumbre-0jy2bzm1",
+      "checked_at": "2026-11-13T05:50:33.847Z",
+      "live": true
+    },
+    {
+      "event_id": 193,
+      "source_id": 630,
+      "url": "https://www.meetup.com/my-agents-latam/events/317253972/",
+      "checked_at": "2026-11-13T05:50:36.762Z",
+      "live": true
+    },
+    {
+      "event_id": 193,
+      "source_id": 629,
+      "url": "https://hack0.dev/eventos/net-conf-2026-my-agents-latam-lima-my-agents-latam-events-317253972",
+      "checked_at": "2026-11-13T05:50:35.879Z",
+      "live": true
+    },
+    {
+      "event_id": 260,
+      "source_id": 632,
+      "url": "https://www.meetup.com/lfdt-peru/events/317065226/",
+      "checked_at": "2026-11-13T05:50:38.538Z",
+      "live": true
+    },
+    {
+      "event_id": 260,
+      "source_id": 631,
+      "url": "https://hack0.dev/eventos/lfdt-mentorship-talent-angels-final-mentorship-presentation-lfdt-peru-events-317065226",
+      "checked_at": "2026-11-13T05:50:37.850Z",
+      "live": true
+    },
+    {
+      "event_id": 261,
+      "source_id": 634,
+      "url": "https://www.meetup.com/lfdt-peru/events/317272302/",
+      "checked_at": "2026-11-13T05:50:40.780Z",
+      "live": true
+    },
+    {
+      "event_id": 261,
+      "source_id": 633,
+      "url": "https://hack0.dev/eventos/introducing-thunderid-open-source-identity-for-humans-ai-agents-and-machines-lfdt-peru-events-317272302",
+      "checked_at": "2026-11-13T05:50:39.862Z",
+      "live": true
+    },
+    {
+      "event_id": 262,
+      "source_id": 636,
+      "url": "https://www.meetup.com/lfdt-peru/events/317272049/",
+      "checked_at": "2026-11-13T05:50:42.539Z",
+      "live": true
+    },
+    {
+      "event_id": 262,
+      "source_id": 635,
+      "url": "https://hack0.dev/eventos/zk-learning-group-wrap-up-2026-zk-order-book-matching-lfdt-peru-events-317272049",
+      "checked_at": "2026-11-13T05:50:41.842Z",
+      "live": true
+    },
+    {
+      "event_id": 263,
+      "source_id": 638,
+      "url": "https://luma.com/clerk-crdd",
+      "checked_at": "2026-11-13T05:50:44.459Z",
+      "live": true
+    },
+    {
+      "event_id": 263,
+      "source_id": 637,
+      "url": "https://hack0.dev/eventos/lima-peru-clerk-meetup-clerk-crdd",
+      "checked_at": "2026-11-13T05:50:43.839Z",
+      "live": true
+    },
+    {
+      "event_id": 264,
+      "source_id": 640,
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
+      "checked_at": "2026-11-13T05:50:46.269Z",
+      "live": true
+    },
+    {
+      "event_id": 264,
+      "source_id": 639,
+      "url": "https://hack0.dev/eventos/data-days-grupo-de-estudio-dp-600-pl-300-cloudexpertsc-events-317336527",
+      "checked_at": "2026-11-13T05:50:45.853Z",
+      "live": true
+    },
+    {
+      "event_id": 265,
+      "source_id": 642,
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
+      "checked_at": "2026-11-13T05:50:48.331Z",
+      "live": true
+    },
+    {
+      "event_id": 265,
+      "source_id": 641,
+      "url": "https://hack0.dev/eventos/net-conf-2026-cloud-experts-community-lima-2027-cloudexpertsc-events-317336566",
+      "checked_at": "2026-11-13T05:50:47.830Z",
+      "live": true
+    },
+    {
+      "event_id": 176,
+      "source_id": 643,
+      "url": "https://hack0.dev/eventos/global-power-platform-agent-bootcamp-lima-cloudexpertsc-events-316494926",
+      "checked_at": "2026-11-13T05:50:49.847Z",
       "live": true
     }
   ],
