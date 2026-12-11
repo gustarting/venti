@@ -11,6 +11,7 @@ from events.kinds import classify_kind
 from events.locations import normalize_city
 from events.models import Event, EventRevision, Evidence, Reminder, Sponsor, Topic
 from events.services.images import image_url
+from events.services.modes import mark_online, multi_country_schedule
 from events.topics import classify
 
 
@@ -20,6 +21,20 @@ def normalize(text):
         " ",
         unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode(),
     ).strip()
+
+
+EXCLUDED_TITLE_WORDS = (
+    "study abroad",
+    "expedition",
+    "picnic",
+    "asamblea general",
+    "entrega nueva jd",
+)
+
+
+def is_excluded_title(title):
+    """Announcements the project never publishes, whatever their source."""
+    return any(word in normalize(title) for word in EXCLUDED_TITLE_WORDS)
 
 
 def fingerprint(item):
@@ -39,6 +54,9 @@ def ingest(
     existing_event=None,
 ):
     checked_at = checked_at or timezone.now()
+    if multi_country_schedule(item.description):
+        # Hours published for several countries: the event is held remotely.
+        mark_online(item)
     # Link identity is only reused for dated event pages, never a shared calendar URL.
     from urllib.parse import urlsplit
 
@@ -247,16 +265,7 @@ def ingest(
         and (not event.verified_at or checked_at >= event.verified_at)
     ):
         event.verified_at = checked_at
-    if (created or not preserve_existing) and any(
-        word in normalize(item.title)
-        for word in [
-            "study abroad",
-            "expedition",
-            "picnic",
-            "asamblea general",
-            "entrega nueva jd",
-        ]
-    ):
+    if (created or not preserve_existing) and is_excluded_title(item.title):
         event.is_published = False
     if (created or not preserve_existing) and any(
         word in normalize(item.title) for word in ["postergacion", "postponed"]

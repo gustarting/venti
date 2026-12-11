@@ -8,6 +8,7 @@ from django.db import transaction
 from django.utils import timezone
 from scrapling import Selector
 
+from events.locations import CITIES as PUBLIC_CITIES
 from events.models import Community, DiscoveredLink, SearchQuery, SourceRelationship
 
 FAMILIES = {
@@ -91,22 +92,7 @@ FAMILIES = {
         "video generativo",
     ],
 }
-CITIES = [
-    "Lima",
-    "Arequipa",
-    "Trujillo",
-    "Chiclayo",
-    "Piura",
-    "Cusco",
-    "Huancayo",
-    "Tacna",
-    "Ica",
-    "Pucallpa",
-    "Juliaca",
-    "Iquitos",
-    "Chimbote",
-    "Callao",
-]
+CITIES = [*PUBLIC_CITIES, "Callao"]
 SIGNALS = [
     "evento",
     "charla",

@@ -1,8 +1,25 @@
+import re
+
+from events.locations import plain
+
 TOPICS = [
     (
         "Software Engineering",
         [
             "software",
+            "django",
+            "replit",
+            "lovable",
+            "vibe coding",
+            "clerk",
+            "developer tools",
+            "codigo abierto",
+            "open source",
+            "dotnet",
+            ".net",
+            "desarrollo web",
+            "desarrollo de videojuegos",
+            "desarrollo de aplicaciones",
             "programacion",
             "programación",
             "javascript",
@@ -20,6 +37,7 @@ TOPICS = [
             "low-code",
             "no-code",
             "power apps",
+            "power platform",
         ],
     ),
     (
@@ -61,12 +79,18 @@ TOPICS = [
             "sql",
             "fabric",
             "power bi",
+            "day of data",
+            "dp-600",
+            "pl-300",
         ],
     ),
     (
         "Cybersecurity",
         [
             "cybersecurity",
+            "hack the box",
+            "forensics",
+            "seguridad digital",
             "ciberseguridad",
             "seguridad informatica",
             "hacking",
@@ -101,7 +125,17 @@ TOPICS = [
     ),
     (
         "Digital Marketing",
-        ["marketing", "meta ads", "tiktok", "content machine", "contenido", "seo"],
+        [
+            "marketing",
+            "meta ads",
+            "tiktok",
+            "content machine",
+            "creación de contenido",
+            "seo",
+            "branding",
+            "publicidad digital",
+            "growth marketing",
+        ],
     ),
     (
         "Computer Vision",
@@ -145,10 +179,12 @@ TOPICS = [
             "integracion",
             "integración",
             "notion",
+            "crm",
             "zapier",
             "n8n",
             "stripe",
             "power apps",
+            "power platform",
             "power automate",
         ],
     ),
@@ -219,6 +255,8 @@ TOPICS = [
             "routing",
             "switching",
             "tcp/ip",
+            "ftth",
+            "fibra óptica",
             "wifi",
         ],
     ),
@@ -243,26 +281,64 @@ TOPICS = [
             "erp",
         ],
     ),
+    (
+        "Producción audiovisual",
+        [
+            "audiovisual",
+            "producción de video",
+            "edición de video",
+            "edición de videos",
+            "producción de cine",
+            "cortometraje",
+            "postproducción",
+            "premiere pro",
+            "davinci resolve",
+            "after effects",
+            "fotografía digital",
+            "motion graphics",
+            "producción de podcast",
+            "video editing",
+        ],
+    ),
+    (
+        "Blockchain y Web3",
+        [
+            "blockchain",
+            "blockchains",
+            "web3",
+            "ethereum",
+            "bitcoin",
+            "hyperledger",
+            "tokenization",
+            "zero knowledge",
+            "zk learning",
+            "stellar ai",
+            "verifiable credentials",
+            "decentralized trust",
+            "identidad descentralizada",
+            "wallets",
+        ],
+    ),
+    (
+        "Innovación tecnológica",
+        [
+            "innovación tecnológica",
+            "tech founders",
+            "tecnología aplicada",
+            "healthtech",
+            "fintech",
+            "tecnología minera",
+        ],
+    ),
 ]
 
 
 def classify(text):
-    import unicodedata, re
-
-    text = (
-        " "
-        + unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
-        + " "
-    )
+    text = plain(text)
     matched = []
     for name, words in TOPICS:
         for word in words:
-            word = (
-                unicodedata.normalize("NFKD", word.lower())
-                .encode("ascii", "ignore")
-                .decode()
-                .strip()
-            )
+            word = plain(word).strip()
             if re.search(r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])", text):
                 matched.append(name)
                 break

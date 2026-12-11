@@ -17,6 +17,13 @@ CITIES = (
     "Juliaca",
     "Iquitos",
     "Chimbote",
+    "Cajamarca",
+    "Huánuco",
+    "Sullana",
+    "Chincha",
+    "Ayacucho",
+    "Tarapoto",
+    "Puno",
 )
 
 
@@ -35,6 +42,8 @@ def normalize_city(value, location=""):
     # Callao remains a locality/search term, grouped under Lima in the agenda.
     aliases = {
         "Cusco": ("cusco", "cuzco"),
+        "Chincha": ("chincha", "chincha alta"),
+        "Ayacucho": ("ayacucho", "huamanga"),
         "Chimbote": ("chimbote", "nuevo chimbote"),
         "Lima": (
             "lima",

@@ -2,10 +2,13 @@
 
 import json
 from collections import defaultdict
+
 from django.conf import settings
 from django.core.management.base import BaseCommand
 from django.db import transaction
-from events.models import Event, Source, Evidence
+
+from events.models import Event, Source
+from events.services.duplicates import merge_into
 from events.services.ingestion import normalize
 
 
@@ -27,32 +30,7 @@ class Command(BaseCommand):
 
         def join(winner, aliases):
             nonlocal count
-            for alias in aliases:
-                if alias.pk == winner.pk:
-                    continue
-                for proof in alias.evidence.all():
-                    current, created = Evidence.objects.get_or_create(
-                        event=winner,
-                        source=proof.source,
-                        url=proof.url,
-                        defaults={
-                            "live": proof.live,
-                            "checked_at": proof.checked_at,
-                            "extracted": proof.extracted,
-                        },
-                    )
-                    if not created and proof.checked_at > current.checked_at:
-                        current.checked_at, current.live, current.extracted = (
-                            proof.checked_at,
-                            proof.live,
-                            proof.extracted,
-                        )
-                        current.save(update_fields=["checked_at", "live", "extracted"])
-                winner.topics.add(*alias.topics.all())
-                alias.is_published = False
-                alias.superseded_by = winner
-                alias.save(update_fields=["is_published", "superseded_by"])
-                count += 1
+            count += merge_into(winner, aliases)
 
         for rows in buckets.values():
             if len(rows) > 1:

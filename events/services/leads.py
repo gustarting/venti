@@ -13,36 +13,19 @@ from django.db.models import Case, Q, When
 from django.utils import timezone
 from django.utils.text import slugify
 
-from events.locations import normalize_city, plain
+from events.locations import CITIES, normalize_city, plain
 from events.models import Community, DiscoveredLink, Source
 from events.topics import classify
 
 PERU_CITIES = {
     plain(c)
     for c in (
-        "Lima",
+        *CITIES,
         "Callao",
-        "Arequipa",
-        "Trujillo",
-        "Chiclayo",
-        "Piura",
-        "Cusco",
-        "Huancayo",
-        "Tacna",
-        "Ica",
-        "Pucallpa",
-        "Juliaca",
-        "Iquitos",
-        "Chimbote",
-        "Puno",
-        "Cajamarca",
-        "Huánuco",
         "Huaraz",
-        "Ayacucho",
         "Abancay",
         "Huancavelica",
         "Cerro de Pasco",
-        "Tarapoto",
         "Moyobamba",
         "Moquegua",
         "Puerto Maldonado",
@@ -241,7 +224,9 @@ def rejection_reason(item, url, source=None):
     if country and country not in {"pe", "per", "peru"}:
         return "Fuera de Perú"
     city = plain(normalize_city(item.city, item.location))
-    context = plain(item.organizer + " " + item.description)
+    context = plain(
+        f"{item.organizer} {item.description} {item.field_evidence.get('hosts', '')}"
+    )
     local = city in PERU_CITIES or (
         country in {"pe", "per", "peru"} and bool(item.city)
     )

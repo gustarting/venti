@@ -598,9 +598,11 @@ class ResearchRestoreTests(TestCase):
     def test_bootstrap_restores_real_data_without_network(self, mocked_today):
         from django.core.management import call_command
         from events.services.research import research_registry
+        from events.topics import TOPICS
         from io import StringIO
 
         out = StringIO()
+        expected_topics = {name for name, _ in TOPICS}
         for cmd in (
             "import_directory",
             "add_national_sources",
@@ -609,7 +611,9 @@ class ResearchRestoreTests(TestCase):
             "reconcile_events",
         ):
             call_command(cmd, stdout=out)
-        self.assertEqual(Topic.objects.count(), 24)
+        self.assertEqual(
+            set(Topic.objects.values_list("name", flat=True)), expected_topics
+        )
         self.assertEqual(Community.objects.exclude(legacy_id="").count(), 150)
         self.assertGreaterEqual(Source.objects.count(), 202)
         future = Event.objects.upcoming()
@@ -627,7 +631,9 @@ class ResearchRestoreTests(TestCase):
             "reconcile_events",
         ):
             call_command(cmd, stdout=out)
-        self.assertEqual(Topic.objects.count(), 24)
+        self.assertEqual(
+            set(Topic.objects.values_list("name", flat=True)), expected_topics
+        )
         self.assertEqual(Community.objects.exclude(legacy_id="").count(), 150)
         for city in (
             "Lima",
