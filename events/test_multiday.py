@@ -46,9 +46,33 @@ class MultiDayEventsTests(TestCase):
     def test_event_crossing_a_month_appears_in_current_month(self):
         Event.objects.filter(pk=self.event.pk).update(start_date=date(2026, 10, 31))
         with patch("django.utils.timezone.localdate", return_value=date(2026, 11, 1)):
-            response = self.client.get("/", {"view": "month", "period": "today"})
+            filters = {"view": "month", "period": "today"}
+            self.assertEqual(self.client.get("/", filters).context["total"], 0)
+            response = self.client.get("/", {**filters, "duration": "ongoing"})
         self.assertEqual(response.context["total"], 1)
         self.assertEqual(response.context["groups"][0]["date"], date(2026, 11, 1))
+
+    def test_duration_uses_inclusive_dates_then_verified_format(self):
+        first = self.event.start_date
+        with patch("django.utils.timezone.localdate", return_value=first):
+            for days, label, is_long in [
+                (None, "", False),
+                (None, "Curso de varias semanas", True),
+                (1, "", False),
+                (7, "Curso de varias semanas", False),
+                (8, "", True),
+            ]:
+                with self.subTest(days=days, label=label):
+                    Event.objects.filter(pk=self.event.pk).update(
+                        end_date=first + timedelta(days=days - 1) if days else None,
+                        format=label,
+                    )
+                    default = self.client.get("/")
+                    ongoing = self.client.get("/?duration=ongoing")
+                    [item] = self.client.get("/eventos.json").json()["events"]
+                    self.assertEqual(default.context["total"], int(not is_long))
+                    self.assertEqual(ongoing.context["total"], int(is_long))
+                    self.assertEqual(item["long_duration"], is_long)
 
     def test_ended_single_day_and_unpublished_events_stay_hidden(self):
         Event.objects.filter(pk=self.event.pk).update(end_date=None)

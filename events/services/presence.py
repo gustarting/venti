@@ -32,6 +32,7 @@ def widget_context(request):
         "show_presence": settings.PRESENCE_ENABLED and not getattr(request, "static_site", False),
         "static_site": getattr(request, "static_site", False),
         "ga4_measurement_id": getattr(request, "ga4_measurement_id", ""),
+        "data_checked_at": getattr(request, "data_checked_at", None),
         "presence_refresh_ms": REFRESH_SECONDS * 1000,
         "presence_csrf_cookie_name": settings.CSRF_COOKIE_NAME,
     }

@@ -8,6 +8,7 @@ urlpatterns = [
     path("presencia/", presence, name="presence"),
     path("", views.home, name="home"),
     path("eventos.json", views.public_catalog, name="public_catalog"),
+    path("busqueda.json", views.search_suggestions, name="search_suggestions"),
     path("eventos/<slug:slug>/", views.detail, name="event"),
     path("eventos/<slug:slug>/calendario.ics", views.ical, name="ical"),
     path("comunidades/", views.sources, name="sources"),

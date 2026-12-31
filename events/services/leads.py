@@ -65,6 +65,8 @@ def rank_link(url, title="", evidence=None, community=None, kind="page"):
         return 0, "URL no válida"
     host = host_of(url)
     path = urlsplit(url).path.rstrip("/")
+    if host == "andresospina.co" and path.startswith("/eventos-ia"):
+        return 0, "Revisión de Perú mediante la ficha oficial del organizador"
     if host == "meetup.com":
         if (
             re.search(r"/(?:attendees|photos|members|past|calendar)$", path)
@@ -220,6 +222,8 @@ def rank_backlog():
 
 
 def rejection_reason(item, url, source=None):
+    if host_of(url) == "andresospina.co" and urlsplit(url).path.startswith("/eventos-ia"):
+        return "El directorio requiere verificación en la convocatoria oficial"
     country = plain(item.country).strip()
     if country and country not in {"pe", "per", "peru"}:
         return "Fuera de Perú"

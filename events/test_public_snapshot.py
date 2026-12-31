@@ -120,6 +120,25 @@ class PublicSnapshotTests(TestCase):
             data["aliases"], [{"id": 210, "slug": "python-anterior", "target": 325}]
         )
 
+    def test_search_suggestions_only_index_upcoming_public_events(self):
+        response = self.client.get("/busqueda.json")
+        self.assertEqual(response.status_code, 200)
+        self.assertNotContains(response, "PRIVATE_")
+        [item] = response.json()
+        self.assertEqual(item["url"], self.event.get_absolute_url())
+        self.assertEqual(item["title"], self.event.title)
+        self.assertEqual(item["end"], self.event.end_date.isoformat())
+        self.assertIn(self.topic.name, item["search"])
+        self.assertNotIn("card", item)
+        for status in ("cancelled", "postponed"):
+            Event.objects.filter(pk=self.event.pk).update(status=status)
+            self.assertEqual(self.client.get("/busqueda.json").json(), [])
+        yesterday = timezone.localdate() - timedelta(days=1)
+        Event.objects.filter(pk=self.event.pk).update(
+            status="announced", start_date=yesterday, end_date=yesterday
+        )
+        self.assertEqual(self.client.get("/busqueda.json").json(), [])
+
     def test_roundtrip_preserves_ids_sources_multiday_cards_and_details(self):
         data = publication_data()
         expected = catalog()
@@ -142,6 +161,10 @@ class PublicSnapshotTests(TestCase):
                 Path(root) / "site", refresh_private=False, persist_config=False
             )
             directory = Path(result["directory"])
+            self.assertEqual(
+                json.loads((directory / "busqueda.json").read_text()),
+                self.client.get("/busqueda.json").json(),
+            )
             detail = (directory / "eventos/python-publico/index.html").read_text()
             self.assertIn("Patrocinador publicado", detail)
             self.assertIn("Agenda oficial", detail)

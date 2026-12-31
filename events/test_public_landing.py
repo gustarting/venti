@@ -159,7 +159,7 @@ class PublicLandingTests(TestCase):
     def test_public_export_is_portable_and_excludes_private_material(self):
         with tempfile.TemporaryDirectory() as root:
             report = build_static_site(
-                Path(root) / "site", refresh_private=False, persist_config=False
+                Path(root) / "site", ga4_id="", refresh_private=False, persist_config=False
             )
             directory = Path(report["directory"])
             with zipfile.ZipFile(report["zip"]) as archive:
@@ -168,6 +168,7 @@ class PublicLandingTests(TestCase):
                 self.assertIn("guardados/index.html", names)
                 self.assertIn("404.html", names)
                 self.assertIn("eventos.json", names)
+                self.assertIn("busqueda.json", names)
                 self.assertTrue(
                     all(
                         not any(

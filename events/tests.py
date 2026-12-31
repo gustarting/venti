@@ -52,7 +52,7 @@ class AppTests(TestCase):
         self.assertEqual(set(Event.objects.upcoming()), future)
         response = self.client.get("/")
         self.assertEqual(response.context["total"], 5)
-        self.assertContains(response, "Eventos en curso y próximos")
+        self.assertContains(response, "5</strong> eventos · desde el")
 
     def test_cancelled_and_postponed_hidden(self):
         self.event(status="cancelled")

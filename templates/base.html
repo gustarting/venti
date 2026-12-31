@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#17161c">
-  <meta name="description" content="Encuentra próximos eventos de tecnología en Perú. Explora conferencias, hackathons y talleres por ciudad, fecha y tema, y guarda tu próxima conexión.">
-  <title>{% block title %}Venti · Eventos tech en Perú{% endblock %}</title>
+  <meta name="theme-color" content="#121214">
+  <meta name="description" content="{% block description %}Agenda de conferencias, hackathons, talleres y meetups de tecnología en Perú, por ciudad, fecha, tema y precio. Cada evento enlaza a su organizador.{% endblock %}">
+  <title>{% block title %}Eventos de tecnología en Perú · Venti{% endblock %}</title>
   <link rel="icon" href="{% static 'brand.svg' %}" type="image/svg+xml">
   <link rel="preload" href="{% static 'fonts/sora-latin.woff2' %}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{% static 'fonts/source-sans-3-latin.woff2' %}" as="font" type="font/woff2" crossorigin>
@@ -17,7 +17,7 @@
   {% if ga4_measurement_id %}<script src="{% static 'analytics.js' %}" defer></script>{% endif %}
   {% if show_presence %}{% include 'events/presence_assets.html' %}{% endif %}
 </head>
-<body data-catalog-url="{% url 'public_catalog' %}"{% if static_site %} data-static-site{% endif %}{% if ga4_measurement_id %} data-ga4-id="{{ ga4_measurement_id }}"{% endif %}>
+<body{% block body_class %}{% endblock %} data-catalog-url="{% url 'public_catalog' %}"{% if static_site %} data-static-site{% endif %}{% if ga4_measurement_id %} data-ga4-id="{{ ga4_measurement_id }}"{% endif %}>
 <a class="skip-link" href="#main">Saltar al contenido</a>
 <header class="site-header">
   <div class="nav-inner shell">
@@ -36,13 +36,20 @@
   </div>
 </header>
 {% if messages %}<div class="messages shell" role="status">{% for message in messages %}<p class="message {{ message.tags }}">{{ message }}</p>{% endfor %}</div>{% endif %}
-<div class="shell" data-save-feedback role="status" aria-live="polite" hidden></div>
 <noscript><p class="shell small-note">Activa JavaScript para guardar eventos y consultar tu agenda en este navegador.</p></noscript>
 <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
 <footer class="site-footer shell">
-  <div><a class="brand footer-brand" href="{% url 'home' %}">venti<span class="accent">.</span></a><p>Encuentra tu próximo evento.<br>Construye lo que viene.</p></div>
-  <div><span>Una agenda para el ecosistema tech del Perú.</span><span class="small-note">Fechas y horas en Perú · America/Lima</span></div>
+  <div><a class="brand footer-brand" href="{% url 'home' %}">venti</a><p>Hecho con 💚 por <a href="https://github.com/gustarting" target="_blank" rel="noopener noreferrer">
+    @gustarting
+  </a></p></div>
+  <div><span>Hora Lima | UTC-5 </span>{% if static_site and data_checked_at %}<span class="small-note">Fuentes consultadas el {{ data_checked_at|date:"j \d\e F \d\e Y" }}</span>{% endif %}</div>
 </footer>
+<div class="toast" data-save-feedback data-saved-url="{% url 'saved' %}" role="status" aria-live="polite" hidden>
+  <span class="toast-icon" data-toast-icon="ok">{% include 'events/icon.html' with name='circle-check' %}</span>
+  <span class="toast-icon" data-toast-icon="error" hidden>{% include 'events/icon.html' with name='triangle-alert' %}</span>
+  <span class="toast-message" data-toast-message></span>
+  <span class="toast-actions" data-toast-actions></span>
+</div>
 {% if show_presence %}{% include 'events/presence.html' %}{% endif %}
 </body>
 </html>

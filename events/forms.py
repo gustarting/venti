@@ -35,6 +35,9 @@ class FilterForm(forms.Form):
     kind = forms.ChoiceField(
         required=False, choices=[("", "Todos los tipos"), *Event.Kind.choices]
     )
+    duration = forms.ChoiceField(
+        required=False, choices=[("", "Ahora"), ("ongoing", "En curso")]
+    )
     currency = forms.ChoiceField(
         required=False,
         choices=[("", "Cualquier moneda"), ("PEN", "Precio publicado en soles")],

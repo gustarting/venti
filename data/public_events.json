@@ -1,8 +1,8 @@
 {
   "kind": "venti-public-snapshot",
   "version": 1,
-  "generated_at": "2026-12-11T14:36:07.654Z",
-  "last_scan_at": "2026-12-10T23:28:40.750Z",
+  "generated_at": "2026-12-31T20:43:35.164Z",
+  "last_scan_at": "2026-12-31T15:27:04.162Z",
   "topics": [
     {
       "id": 1,
@@ -287,6 +287,11 @@
       "id": 103,
       "name": "Women Techmakers Lima",
       "slug": "women-techmakers-lima-lim-103"
+    },
+    {
+      "id": 104,
+      "name": "AWS Girls Perú",
+      "slug": "aws-girls-peru-lim-104"
     },
     {
       "id": 122,
@@ -724,6 +729,11 @@
       "slug": "recoprogramando-5854e9e5"
     },
     {
+      "id": 353,
+      "name": "Microsoft Ignite //localhost",
+      "slug": "microsoft-ignite-localhost-8a80cd98"
+    },
+    {
       "id": 354,
       "name": "CODEa UNI y Meta Mining Media",
       "slug": "codea-uni-y-meta-mining-media-62f9034a"
@@ -1062,6 +1072,31 @@
       "id": 535,
       "name": "AI Tinkerers Lima y My Agents LATAM",
       "slug": "ai-tinkerers-lima-y-my-agents-latam"
+    },
+    {
+      "id": 536,
+      "name": "Aidea y BREIT",
+      "slug": "aidea-y-breit"
+    },
+    {
+      "id": 537,
+      "name": "CIIT Perú",
+      "slug": "ciit-peru"
+    },
+    {
+      "id": 538,
+      "name": "AINI",
+      "slug": "aini"
+    },
+    {
+      "id": 539,
+      "name": "WAPOR Latinoamérica",
+      "slug": "wapor-latinoamerica"
+    },
+    {
+      "id": 540,
+      "name": "Harvard Health Systems Innovation Lab",
+      "slug": "harvard-health-systems-innovation-lab"
     }
   ],
   "sources": [
@@ -3548,6 +3583,180 @@
       "name": "Cámara de Comercio de Lima · Capacitación",
       "url": "https://lacamara.pe/wp-content/uploads/2026/11/La-Camara-1253_ok.pdf#page=20",
       "community_id": 174
+    },
+    {
+      "id": 1075,
+      "name": "RECOProgramando",
+      "url": "https://recoprogramando.pe/beagile/ediciones/03",
+      "community_id": 352
+    },
+    {
+      "id": 1076,
+      "name": "Instituto de Ingenieros de Minas del Perú",
+      "url": "https://perumin.com/perumin38/index.html",
+      "community_id": 357
+    },
+    {
+      "id": 1077,
+      "name": "AWS Girls Perú",
+      "url": "https://www.meetup.com/aws-girls-peru/events/317842342/",
+      "community_id": 104
+    },
+    {
+      "id": 1078,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/8sub8ika",
+      "community_id": 282
+    },
+    {
+      "id": 1079,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-tcqx",
+      "community_id": 282
+    },
+    {
+      "id": 1080,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317840793/",
+      "community_id": 336
+    },
+    {
+      "id": 1081,
+      "name": "AWS Girls Perú",
+      "url": "https://www.meetup.com/aws-girls-peru/events/318000108/",
+      "community_id": 104
+    },
+    {
+      "id": 1082,
+      "name": "Microsoft Ignite //localhost",
+      "url": "https://www.meetup.com/ms-ignite-localhost/events/317650661/",
+      "community_id": 353
+    },
+    {
+      "id": 1083,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-ltle",
+      "community_id": 282
+    },
+    {
+      "id": 1084,
+      "name": "LFDT Perú",
+      "url": "https://www.meetup.com/lfdt-peru/events/317752353/",
+      "community_id": 336
+    },
+    {
+      "id": 1085,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-smdz",
+      "community_id": 282
+    },
+    {
+      "id": 1086,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-r0nq",
+      "community_id": 282
+    },
+    {
+      "id": 1087,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-tkfa",
+      "community_id": 282
+    },
+    {
+      "id": 1088,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-s4gc",
+      "community_id": 282
+    },
+    {
+      "id": 1089,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-zhly",
+      "community_id": 282
+    },
+    {
+      "id": 1090,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/hack0-1cge",
+      "community_id": 282
+    },
+    {
+      "id": 1091,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/mmci5yey",
+      "community_id": 282
+    },
+    {
+      "id": 1092,
+      "name": "Ignacio Velasquez",
+      "url": "https://luma.com/j9j5av1e",
+      "community_id": 282
+    },
+    {
+      "id": 1093,
+      "name": "IA Labs",
+      "url": "https://eventos.ialabs.tech/eventos/kvi9ayi4",
+      "community_id": 351
+    },
+    {
+      "id": 1094,
+      "name": "Aidea y BREIT",
+      "url": "https://luma.com/cgcp3g6y",
+      "community_id": 536
+    },
+    {
+      "id": 1095,
+      "name": "staaake",
+      "url": "https://luma.com/staaake-eyj3",
+      "community_id": 518
+    },
+    {
+      "id": 1096,
+      "name": "staaake",
+      "url": "https://luma.com/staaake-dhw4",
+      "community_id": 518
+    },
+    {
+      "id": 1097,
+      "name": "staaake",
+      "url": "https://luma.com/staaake-loaj",
+      "community_id": 518
+    },
+    {
+      "id": 1098,
+      "name": "staaake",
+      "url": "https://luma.com/staaake-ykh2",
+      "community_id": 518
+    },
+    {
+      "id": 1099,
+      "name": "CIIT Perú",
+      "url": "https://ciitlatamcongress.com/",
+      "community_id": 537
+    },
+    {
+      "id": 1100,
+      "name": "Seminarium Perú",
+      "url": "https://seminarium.pe/eventos/9-data-ai-summit-2027/",
+      "community_id": 207
+    },
+    {
+      "id": 1101,
+      "name": "AINI",
+      "url": "https://ainilac.com/eventos/cial-2027",
+      "community_id": 538
+    },
+    {
+      "id": 1102,
+      "name": "WAPOR Latinoamérica",
+      "url": "https://www.waporlatinoamerica.org/congreso-2027/",
+      "community_id": 539
+    },
+    {
+      "id": 1103,
+      "name": "Harvard Health Systems Innovation Lab",
+      "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+      "community_id": 540
     }
   ],
   "events": [
@@ -7346,7 +7555,7 @@
       "format": "Programa de pago",
       "requirements": "Conocimientos de programación y perfil de computación, sistemas o carreras afines.",
       "notes": "La ficha del programa indica el período del 2 de diciembre al 18 de marzo. La fecha de cierre de inscripciones publicada fue el 1 de diciembre.",
-      "verified_at": "2026-12-11T14:36:05.919Z",
+      "verified_at": "2026-12-31T15:17:18.671Z",
       "topics": [
         2,
         5,
@@ -7464,7 +7673,7 @@
       "format": "Curso de pago",
       "requirements": "",
       "notes": "Inscripción cerrada para la cohorte de octubre. Fecha de término publicada por el organizador: 10 de enero.",
-      "verified_at": "2026-12-11T14:36:05.919Z",
+      "verified_at": "2026-12-31T15:17:18.650Z",
       "topics": [
         2,
         3,
@@ -7503,7 +7712,7 @@
       "format": "Curso de pago",
       "requirements": "",
       "notes": "La convocatoria actual muestra la cohorte del 5 de diciembre al 20 de febrero. La inscripción cerró el 5 de diciembre.",
-      "verified_at": "2026-12-11T14:36:05.919Z",
+      "verified_at": "2026-12-31T15:17:18.650Z",
       "topics": [
         2,
         3,
@@ -9778,7 +9987,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:30.879Z",
       "topics": [
         1,
         2,
@@ -9817,7 +10026,7 @@
       "format": "EducationEvent",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:26.765Z",
       "topics": [
         9,
         33
@@ -10774,10 +10983,10 @@
       "kind": "course",
       "level": "No indicado",
       "language": "No indicado",
-      "format": "",
+      "format": "Curso de varias semanas",
       "requirements": "Consultar matrícula y facilidades de pago con CIDE PUCP.",
       "notes": "La página original consultada anuncia 14 de enero de 2027; se descarta el inicio de noviembre mostrado en resultados antiguos. 120 horas; martes y jueves de 19:00 a 22:00.",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:21.111Z",
       "topics": [
         2,
         8
@@ -12270,7 +12479,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:20.926Z",
       "topics": [
         1,
         15
@@ -13111,7 +13320,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:26.882Z",
       "topics": [
         32
       ]
@@ -13347,7 +13556,7 @@
       "id": 295,
       "slug": "ia-labs-session-tu-2027-en-notion-empieza-con-un-sistema-simple-1d9d66e2da",
       "community_id": 351,
-      "title": "IA Labs Session: Tu 2027 en Notion: empieza con un sistema simple",
+      "title": "Organiza tu 2027 con Notion: crea un sistema que funcione para ti",
       "organizer": "IA Labs",
       "description": "Sesión virtual gratuita de IA Labs.",
       "start_date": "2027-01-07",
@@ -13375,7 +13584,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:20.979Z",
       "topics": [
         2,
         17
@@ -13413,7 +13622,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:25.959Z",
       "topics": [
         17
       ]
@@ -13450,7 +13659,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:28.927Z",
       "topics": [
         2,
         17
@@ -13463,17 +13672,17 @@
       "title": "[CoffeeLabs] Tu primer workflow: automatiza una tarea real (sesión gratuita)",
       "organizer": "IA Labs",
       "description": "Sesión gratuita presencial: tu primer workflow en n8n, automatizando una tarea real.",
-      "start_date": "2027-01-16",
-      "end_date": "2027-01-16",
-      "starts_at": "2027-01-16T13:30:00Z",
-      "ends_at": "2027-01-16T15:15:00Z",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "starts_at": "2027-01-23T13:30:00Z",
+      "ends_at": "2027-01-23T15:15:00Z",
       "timezone_name": "America/Lima",
       "image_url": "",
       "location": "C.C. La Moneda, Av. Arequipa 4545, Miraflores",
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "waitlist",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-tu-primer-workflow-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -13487,8 +13696,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 17/12/2026 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:32.911Z",
       "topics": [
         16,
         17
@@ -13501,17 +13710,17 @@
       "title": "[CoffeeLabs] Automatiza la captura y seguimiento de clientes (taller hands-on)",
       "organizer": "IA Labs",
       "description": "Taller hands-on de 2 horas: automatiza la captura y el seguimiento de clientes con n8n.",
-      "start_date": "2027-01-16",
-      "end_date": "2027-01-16",
-      "starts_at": "2027-01-16T15:45:00Z",
-      "ends_at": "2027-01-16T17:45:00Z",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "starts_at": "2027-01-23T15:45:00Z",
+      "ends_at": "2027-01-23T17:45:00Z",
       "timezone_name": "America/Lima",
       "image_url": "",
       "location": "C.C. La Moneda, Av. Arequipa 4545, Miraflores",
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-captura-seguimiento-clientes-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -13525,8 +13734,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 17/12/2026 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:36.919Z",
       "topics": [
         10,
         16,
@@ -13550,7 +13759,7 @@
       "city": "",
       "mode": "online",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/ia-labs-session-primera-idea-replit-claude",
       "registration_deadline": null,
       "published_date": null,
@@ -13564,8 +13773,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 22/12/2026 a las 18:00 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:40.912Z",
       "topics": [
         1,
         2,
@@ -13589,7 +13798,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-de-idea-a-app-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -13603,8 +13812,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 31/12/2026 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:44.974Z",
       "topics": [
         1,
         2
@@ -13627,7 +13836,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-prototipo-proyecto-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -13641,8 +13850,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 31/12/2026 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:49.032Z",
       "topics": [
         1
       ]
@@ -13664,7 +13873,7 @@
       "city": "",
       "mode": "online",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/ia-labs-session-maritime-openbot-primer-agente",
       "registration_deadline": null,
       "published_date": null,
@@ -13678,8 +13887,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 05/01/2027 a las 18:00 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:52.983Z",
       "topics": [
         2
       ]
@@ -13701,7 +13910,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-notion-agentes-contexto-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -13715,8 +13924,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 07/01/2027 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:17:56.907Z",
       "topics": [
         16,
         17
@@ -13739,7 +13948,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-sistema-con-contexto-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -13753,8 +13962,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 07/01/2027 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:00.918Z",
       "topics": [
         17
       ]
@@ -13768,15 +13977,15 @@
       "description": "Sesión gratuita presencial: construye con agentes, de una idea a una demo.",
       "start_date": "2027-02-13",
       "end_date": "2027-02-13",
-      "starts_at": "2027-02-13T18:30:00Z",
-      "ends_at": "2027-02-13T20:15:00Z",
+      "starts_at": "2027-02-13T13:30:00Z",
+      "ends_at": "2027-02-13T15:15:00Z",
       "timezone_name": "America/Lima",
       "image_url": "",
       "location": "C.C. La Moneda, Av. Arequipa 4545, Miraflores",
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-construye-con-agentes-demo-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -13790,8 +13999,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 14/01/2027 a las 13:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:05.005Z",
       "topics": [
         16
       ]
@@ -13805,15 +14014,15 @@
       "description": "Taller hands-on de 2 horas: crea un prototipo con Replit y Claude.",
       "start_date": "2027-02-13",
       "end_date": "2027-02-13",
-      "starts_at": "2027-02-13T20:45:00Z",
-      "ends_at": "2027-02-13T22:45:00Z",
+      "starts_at": "2027-02-13T15:45:00Z",
+      "ends_at": "2027-02-13T17:45:00Z",
       "timezone_name": "America/Lima",
       "image_url": "",
       "location": "C.C. La Moneda, Av. Arequipa 4545, Miraflores",
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-prototipo-replit-claude-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -13827,8 +14036,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 14/01/2027 a las 15:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:08.937Z",
       "topics": [
         1,
         2,
@@ -13852,7 +14061,7 @@
       "city": "",
       "mode": "online",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/ia-labs-session-elevenlabs-voz-experiencia-ia",
       "registration_deadline": null,
       "published_date": null,
@@ -13866,8 +14075,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 19/01/2027 a las 18:00 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:12.908Z",
       "topics": [
         2,
         31
@@ -13890,7 +14099,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-agentes-y-automatizacion-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -13904,8 +14113,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 28/01/2027 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:16.911Z",
       "topics": [
         16
       ]
@@ -13927,7 +14136,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-flujo-ia-revision-humana-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -13941,8 +14150,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 28/01/2027 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:20.907Z",
       "topics": [
         2,
         16,
@@ -13966,7 +14175,7 @@
       "city": "",
       "mode": "online",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/ia-labs-session-formulario-a-crm-proceso",
       "registration_deadline": null,
       "published_date": null,
@@ -13980,8 +14189,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 02/02/2027 a las 18:00 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:24.926Z",
       "topics": [
         2,
         17
@@ -14004,7 +14213,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-crm-en-notion-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -14018,8 +14227,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 04/02/2027 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:28.934Z",
       "topics": [
         17
       ]
@@ -14041,7 +14250,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-sistema-comercial-notion-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -14055,8 +14264,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 04/02/2027 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:33.013Z",
       "topics": [
         17
       ]
@@ -14078,7 +14287,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-whatsapp-oficial-n8n-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -14092,8 +14301,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 11/02/2027 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:36.926Z",
       "topics": [
         16,
         17
@@ -14116,7 +14325,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-flujo-seguimiento-whatsapp-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -14130,8 +14339,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 11/02/2027 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:40.942Z",
       "topics": [
         16,
         17
@@ -14154,7 +14363,7 @@
       "city": "",
       "mode": "online",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/ia-labs-session-google-cloud-sin-miedo-primera-api",
       "registration_deadline": null,
       "published_date": null,
@@ -14168,8 +14377,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 16/02/2027 a las 18:00 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:44.910Z",
       "topics": [
         2,
         15
@@ -14192,7 +14401,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-herramienta-interna-negocio-sesion-gratuita",
       "registration_deadline": null,
       "published_date": null,
@@ -14206,8 +14415,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 18/02/2027 a las 08:30 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:48.904Z",
       "topics": [
         1,
         2,
@@ -14231,7 +14440,7 @@
       "city": "Lima",
       "mode": "onsite",
       "status": "announced",
-      "registration": "unknown",
+      "registration": "open",
       "registration_url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-panel-gestionar-clientes-taller-hands-on",
       "registration_deadline": null,
       "published_date": null,
@@ -14245,8 +14454,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "Inicio de inscripciones anunciado para el 18/02/2027 a las 10:45 (hora de Lima).",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:52.896Z",
       "topics": [
         1,
         2,
@@ -14269,7 +14478,7 @@
       "location": "Miraflores, Lima",
       "city": "Lima",
       "mode": "onsite",
-      "status": "announced",
+      "status": "postponed",
       "registration": "unknown",
       "registration_url": "https://recoprogramando.pe/beagile/ediciones/03",
       "registration_deadline": null,
@@ -14284,8 +14493,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "La fecha anterior está pendiente de confirmación. Consulta la nueva programación de RECO antes de asistir.",
+      "verified_at": "2026-12-31T15:17:24.032Z",
       "topics": [
         8
       ]
@@ -14322,7 +14531,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:27.574Z",
       "topics": [
         8,
         33
@@ -14344,7 +14553,7 @@
       "location": "Miraflores, Lima",
       "city": "Lima",
       "mode": "onsite",
-      "status": "announced",
+      "status": "postponed",
       "registration": "unknown",
       "registration_url": "https://recoprogramando.pe/workshops-tech-lima",
       "registration_deadline": null,
@@ -14359,8 +14568,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "La fecha anterior está pendiente de confirmación. Consulta la nueva programación de RECO antes de asistir.",
+      "verified_at": "2026-12-31T15:17:28.327Z",
       "topics": [
         8
       ]
@@ -14381,7 +14590,7 @@
       "location": "Miraflores, Lima",
       "city": "Lima",
       "mode": "onsite",
-      "status": "announced",
+      "status": "postponed",
       "registration": "unknown",
       "registration_url": "https://recoprogramando.pe/workshops-tech-lima",
       "registration_deadline": null,
@@ -14396,8 +14605,8 @@
       "language": "No indicado",
       "format": "",
       "requirements": "",
-      "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "La fecha anterior está pendiente de confirmación. Consulta la nueva programación de RECO antes de asistir.",
+      "verified_at": "2026-12-31T15:17:28.327Z",
       "topics": [
         8
       ]
@@ -14511,7 +14720,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:28.896Z",
       "topics": [
         2,
         4,
@@ -14550,7 +14759,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:29.626Z",
       "topics": [
         1,
         33
@@ -14588,7 +14797,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:30.357Z",
       "topics": [
         22,
         33
@@ -14601,8 +14810,8 @@
       "title": "KipuCon Lima 2027",
       "organizer": "Sec-Llama y SPG Latam",
       "description": "Segunda edición de la cumbre de ciberseguridad en Lima, con sesiones de defensa, respuesta a incidentes y gestión de riesgos.",
-      "start_date": "2027-05-27",
-      "end_date": "2027-05-27",
+      "start_date": "2027-05-25",
+      "end_date": "2027-05-25",
       "starts_at": null,
       "ends_at": null,
       "timezone_name": "America/Lima",
@@ -14626,7 +14835,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:34.357Z",
       "topics": [
         5
       ]
@@ -14663,7 +14872,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:32.734Z",
       "topics": [
         22,
         33
@@ -14701,7 +14910,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:33.039Z",
       "topics": [
         22,
         33
@@ -14903,10 +15112,10 @@
       "title": "Petdex launch day",
       "organizer": "Petdex",
       "description": "Lanzamiento virtual de Petdex, una galería abierta de mascotas animadas para asistentes de programación.",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "starts_at": "2026-12-20T15:00:00Z",
-      "ends_at": "2026-12-20T16:30:00Z",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "starts_at": "2027-01-03T15:00:00Z",
+      "ends_at": "2027-01-03T16:30:00Z",
       "timezone_name": "America/Lima",
       "image_url": "https://images.lumacdn.com/api-uploads/90/3f6887fc-be71-4fdc-a142-91d74f851c4a.png",
       "location": "Google Meet",
@@ -14918,7 +15127,7 @@
       "registration_deadline": null,
       "published_date": null,
       "audience": "",
-      "price": "unknown",
+      "price": "free",
       "price_amount": null,
       "price_currency": "",
       "price_note": "",
@@ -14928,7 +15137,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "Evento publicado en el calendario de hack0.dev, con Railly Hugo e Ignacio Velasquez como anfitriones.",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:18:06.646Z",
       "topics": [
         1,
         21
@@ -15383,7 +15592,7 @@
       "format": "Event",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:22.859Z",
       "topics": [
         1,
         32
@@ -15404,14 +15613,14 @@
       "image_url": "https://images.lumacdn.com/uploads/v1/01fa927d-91a8-40ab-b4a5-73de47c591ce.png",
       "location": "Google Meet",
       "city": "",
-      "mode": "onsite",
+      "mode": "online",
       "status": "announced",
       "registration": "open",
       "registration_url": "https://luma.com/mii6r8gw",
       "registration_deadline": null,
       "published_date": null,
       "audience": "",
-      "price": "unknown",
+      "price": "free",
       "price_amount": null,
       "price_currency": "",
       "price_note": "",
@@ -15421,7 +15630,7 @@
       "format": "Event",
       "requirements": "La inscripción requiere aprobación de la organización.",
       "notes": "La convocatoria en Luma identifica también a Sol AI entre los anfitriones. Se realiza por Google Meet.",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:26.355Z",
       "topics": [
         2,
         16
@@ -15459,7 +15668,7 @@
       "format": "",
       "requirements": "La inscripción requiere aprobación de la organización.",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:25.399Z",
       "topics": [
         2,
         33
@@ -15497,7 +15706,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:25.982Z",
       "topics": [
         4,
         32
@@ -15573,7 +15782,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:20.455Z",
       "topics": [
         1,
         2
@@ -16029,7 +16238,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:22.379Z",
       "topics": [
         2,
         33
@@ -16067,7 +16276,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:28.427Z",
       "topics": [
         33
       ]
@@ -16104,7 +16313,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:30.400Z",
       "topics": [
         22,
         23
@@ -16255,7 +16464,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:18.376Z",
       "topics": [
         1,
         2
@@ -16371,7 +16580,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:18.403Z",
       "topics": [
         31
       ]
@@ -16385,7 +16594,7 @@
       "description": "Taller sobre fotografía digital, composición, iluminación y narrativa visual.",
       "start_date": "2027-01-12",
       "end_date": null,
-      "starts_at": null,
+      "starts_at": "2027-01-12T20:00:00Z",
       "ends_at": null,
       "timezone_name": "America/Lima",
       "image_url": "",
@@ -16405,10 +16614,10 @@
       "kind": "course",
       "level": "No indicado",
       "language": "No indicado",
-      "format": "",
+      "format": "Curso de varias semanas",
       "requirements": "",
-      "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "Seis semanas de clases, con 12 sesiones los martes y jueves de 15:00 a 17:00.",
+      "verified_at": "2026-12-31T15:17:21.836Z",
       "topics": [
         31
       ]
@@ -16445,7 +16654,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:20.338Z",
       "topics": [
         31
       ]
@@ -16482,7 +16691,7 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:19.649Z",
       "topics": [
         9,
         10
@@ -16497,7 +16706,7 @@
       "description": "Curso sobre estrategia, posicionamiento, segmentación y diseño de campañas de marketing.",
       "start_date": "2027-02-25",
       "end_date": null,
-      "starts_at": null,
+      "starts_at": "2027-02-26T00:00:00Z",
       "ends_at": null,
       "timezone_name": "America/Lima",
       "image_url": "",
@@ -16517,10 +16726,10 @@
       "kind": "course",
       "level": "No indicado",
       "language": "No indicado",
-      "format": "",
+      "format": "Curso de varias semanas",
       "requirements": "",
-      "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "notes": "28 horas lectivas. Clases los jueves de 19:00 a 22:15.",
+      "verified_at": "2026-12-31T15:17:27.625Z",
       "topics": [
         10
       ]
@@ -16557,10 +16766,1079 @@
       "format": "",
       "requirements": "",
       "notes": "",
-      "verified_at": "2026-12-11T14:32:11.252Z",
+      "verified_at": "2026-12-31T15:17:23.110Z",
       "topics": [
         2,
         10
+      ]
+    },
+    {
+      "id": 446,
+      "slug": "recap-del-aws-reinvent-e7a03ab471",
+      "community_id": 104,
+      "title": "re:Cap del AWS re:Invent",
+      "organizer": "AWS Girls Perú",
+      "description": "AWS Girls Perú repasa los anuncios de AWS re:Invent, las novedades de los servicios de nube y las opciones de créditos.",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "starts_at": "2027-01-08T22:00:00Z",
+      "ends_at": "2027-01-09T00:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537609137/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://www.meetup.com/aws-girls-peru/events/317842342/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "webinar",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Webinar",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:24.221Z",
+      "topics": [
+        15
+      ]
+    },
+    {
+      "id": 447,
+      "slug": "muelle-launch-day-66e567c25d",
+      "community_id": 282,
+      "title": "Muelle launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Muelle, un dock de código abierto desarrollado en Rust que lleva la experiencia del dock de macOS a Windows.",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "starts_at": "2027-01-10T15:00:00Z",
+      "ends_at": "2027-01-10T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/rh/c42d36e2-6a91-4879-a225-1e7aa0436412.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/8sub8ika",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:35.462Z",
+      "topics": [
+        1
+      ]
+    },
+    {
+      "id": 448,
+      "slug": "croma-launch-day-496629b1f1",
+      "community_id": 282,
+      "title": "Croma launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Demostración de Croma, una API que permite consultar datos oficiales desde asistentes de inteligencia artificial.",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "starts_at": "2027-01-17T15:00:00Z",
+      "ends_at": "2027-01-17T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/vj/bfa5b07b-4f36-4cec-b4e4-3442a570f9cc.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-tcqx",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:45.569Z",
+      "topics": [
+        2,
+        21
+      ]
+    },
+    {
+      "id": 449,
+      "slug": "post-quantum-cryptography-learning-group-kickoff-b734a05b26",
+      "community_id": 336,
+      "title": "Post Quantum Cryptography Learning Group: Kickoff",
+      "organizer": "LFDT Perú",
+      "description": "Reunión de apertura del grupo de aprendizaje de criptografía poscuántica de LF Decentralized Trust.",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "starts_at": "2027-01-21T17:00:00Z",
+      "ends_at": "2027-01-21T18:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537599984/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317840793/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Meetup",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:51.784Z",
+      "topics": [
+        5
+      ]
+    },
+    {
+      "id": 450,
+      "slug": "conoce-el-programa-aws-community-builder-2027-e8e93d9e9a",
+      "community_id": 104,
+      "title": "Conoce el programa AWS Community Builder 2027",
+      "organizer": "AWS Girls Perú",
+      "description": "AWS Girls Perú comparte experiencias, requisitos y consejos para postular al programa AWS Community Builders de 2027.",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "starts_at": "2027-01-22T23:00:00Z",
+      "ends_at": "2027-01-23T00:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537757410/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://www.meetup.com/aws-girls-peru/events/318000108/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "webinar",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Webinar",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:53.804Z",
+      "topics": [
+        15
+      ]
+    },
+    {
+      "id": 451,
+      "slug": "microsoft-ignite-localhost-lima-peru-79935c3d33",
+      "community_id": 353,
+      "title": "Microsoft Ignite //localhost: Lima, Perú",
+      "organizer": "Microsoft Ignite //localhost",
+      "description": "Encuentro presencial de la comunidad de Microsoft en NTT DATA Bloom para repasar las novedades de Ignite en Lima.",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "starts_at": "2027-01-23T16:30:00Z",
+      "ends_at": "2027-01-23T21:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537375049/676x676.jpg",
+      "location": "NTT DATA Bloom · Av. Javier Prado Oeste 2501, Magdalena del Mar",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://www.meetup.com/ms-ignite-localhost/events/317650661/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Conferencia",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:56.196Z",
+      "topics": [
+        1,
+        15,
+        24
+      ]
+    },
+    {
+      "id": 452,
+      "slug": "ojito-launch-day-2a79657862",
+      "community_id": 282,
+      "title": "Ojito launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Demostración de Ojito, una aplicación de macOS que permite guardar y recuperar el contexto de las ventanas para trabajar con agentes.",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "starts_at": "2027-01-24T15:00:00Z",
+      "ends_at": "2027-01-24T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/1b/519e5d6f-b38b-438e-beae-30e969ee4b9f.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-ltle",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:57.570Z",
+      "topics": [
+        1,
+        16,
+        21
+      ]
+    },
+    {
+      "id": 453,
+      "slug": "decision-receipts-for-ai-agents-proving-what-an-agent-did-after-the-fact-14b8f5f9f9",
+      "community_id": 336,
+      "title": "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact",
+      "organizer": "LFDT Perú",
+      "description": "Sesión de LF Decentralized Trust sobre el registro de decisiones y autorizaciones de los agentes de inteligencia artificial.",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "starts_at": "2027-01-27T16:00:00Z",
+      "ends_at": "2027-01-27T17:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://secure-content.meetupstatic.com/images/classic-events/537621355/676x676.jpg",
+      "location": "",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://www.meetup.com/lfdt-peru/events/317752353/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "unknown",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Meetup",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:01.678Z",
+      "topics": [
+        2,
+        6,
+        16
+      ]
+    },
+    {
+      "id": 454,
+      "slug": "openvid-launch-day-05a90a1ebb",
+      "community_id": 282,
+      "title": "Openvid launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Openvid y demostración de sus herramientas de edición de video desde el navegador.",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "starts_at": "2027-01-31T15:00:00Z",
+      "ends_at": "2027-01-31T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/ij/caba2f85-cca2-4e35-bde8-c94b3d387098.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-smdz",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:06.719Z",
+      "topics": [
+        1,
+        31
+      ]
+    },
+    {
+      "id": 455,
+      "slug": "distilled-launch-day-0fc6fcd272",
+      "community_id": 282,
+      "title": "Distilled launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Distilled para integrar fuentes de noticias y resúmenes en herramientas de desarrollo mediante MCP.",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "starts_at": "2027-02-06T15:00:00Z",
+      "ends_at": "2027-02-06T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/8z/09411a61-f197-4fcb-a038-7dda59e78255.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-r0nq",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:08.638Z",
+      "topics": [
+        16,
+        21
+      ]
+    },
+    {
+      "id": 456,
+      "slug": "openhero-launch-day-52a6639d0a",
+      "community_id": 282,
+      "title": "openhero launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Recorrido por openhero, una colección de portadas para sitios web con fondos de video.",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "starts_at": "2027-02-07T15:00:00Z",
+      "ends_at": "2027-02-07T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/74/e372e76d-f679-4c60-8909-f752323ae15a.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-tkfa",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:10.616Z",
+      "topics": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": 457,
+      "slug": "maca-launch-day-cd3db58ee6",
+      "community_id": 282,
+      "title": "Maca launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Maca y demostración de la transcripción de voz a texto en macOS.",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "starts_at": "2027-02-13T15:00:00Z",
+      "ends_at": "2027-02-13T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/7z/a0031d42-18d4-4c24-8a77-07479babb8ae.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-s4gc",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:12.592Z",
+      "topics": [
+        21
+      ]
+    },
+    {
+      "id": 458,
+      "slug": "mdverse-launch-day-9e2da1afb8",
+      "community_id": 282,
+      "title": "Mdverse launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Demostración de Mdverse, un editor de Markdown para trabajar en equipo en tiempo real.",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "starts_at": "2027-02-14T15:00:00Z",
+      "ends_at": "2027-02-14T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/rs/5b8cb07d-ec51-4e75-9ee0-6a01eb0bbe46.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-zhly",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:14.578Z",
+      "topics": [
+        1
+      ]
+    },
+    {
+      "id": 459,
+      "slug": "makeables-launch-day-d17b9ed175",
+      "community_id": 282,
+      "title": "Makeables launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Makeables para diseñar calcomanías, credenciales de eventos y tarjetas compatibles con Apple Wallet.",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "starts_at": "2027-02-21T15:00:00Z",
+      "ends_at": "2027-02-21T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/bc/ae325792-7943-4be1-800b-3a04d7f3d346.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/hack0-1cge",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:17.558Z",
+      "topics": [
+        9,
+        16
+      ]
+    },
+    {
+      "id": 460,
+      "slug": "hoja-launch-day-84948d0808",
+      "community_id": 282,
+      "title": "Hoja launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Presentación de Hoja, una herramienta para leer archivos PDF, EPUB y LaTeX desde la terminal.",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "starts_at": "2027-02-27T15:00:00Z",
+      "ends_at": "2027-02-27T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/r7/d3303893-d375-4102-a29d-22b604c9861d.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/mmci5yey",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:19.625Z",
+      "topics": [
+        1,
+        21
+      ]
+    },
+    {
+      "id": 461,
+      "slug": "gpt-chain-launch-day-2b1c4865a9",
+      "community_id": 282,
+      "title": "GPT Chain launch day",
+      "organizer": "Ignacio Velasquez",
+      "description": "Demostración de GPT Chain, una extensión para encadenar instrucciones en ChatGPT.",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "starts_at": "2027-02-28T15:00:00Z",
+      "ends_at": "2027-02-28T16:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ne/b59ba1ae-12e7-4b6d-92b0-a542ebe32c29.png",
+      "location": "Google Meet",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/j9j5av1e",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "other",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Lanzamiento",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T15:19:21.607Z",
+      "topics": [
+        17,
+        21
+      ]
+    },
+    {
+      "id": 462,
+      "slug": "mi-dinero-mis-reglas-como-construi-mi-agente-de-finanzas-personales-con-claude-e5218a36f8",
+      "community_id": 351,
+      "title": "Mi dinero, mis reglas: Cómo construí mi agente de finanzas personales con Claude",
+      "organizer": "IA Labs",
+      "description": "Gabriela Flores muestra cómo creó un agente con Claude y Claude Code para organizar sus finanzas personales.",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "starts_at": "2027-01-05T00:00:00Z",
+      "ends_at": "2027-01-05T01:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://eventos.ialabs.tech/api/events/24bc41cf-e11b-44fe-8d33-b28f83cb2108/cover",
+      "location": "Virtual",
+      "city": "",
+      "mode": "online",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://eventos.ialabs.tech/eventos/kvi9ayi4",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "webinar",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Sesión virtual",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T15:18:54.910Z",
+      "topics": [
+        2,
+        16,
+        21
+      ]
+    },
+    {
+      "id": 463,
+      "slug": "datahack-reto-ugel-2027-aidea-y-breit-967060a834",
+      "community_id": 536,
+      "title": "DataHack Reto UGEL 2027 — Aidea y BREIT",
+      "organizer": "Aidea y BREIT",
+      "description": "Jornada de trabajo en equipos para prototipar soluciones de inteligencia artificial a problemas de gestión educativa de las UGEL.",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "starts_at": "2027-01-16T13:00:00Z",
+      "ends_at": "2027-01-16T23:30:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/46/935b673f-a6bb-49a0-b5f0-0d9651ec5d22.png",
+      "location": "Oficinas de BREIT, San Isidro",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/cgcp3g6y",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "hackathon",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Hackathon",
+      "requirements": "La inscripción requiere aprobación del organizador.",
+      "notes": "",
+      "verified_at": "2026-12-31T16:46:54.044Z",
+      "topics": [
+        2,
+        4,
+        33
+      ]
+    },
+    {
+      "id": 464,
+      "slug": "ai-agents-power-walk-747f4cdc76",
+      "community_id": 518,
+      "title": "AI Agents — Power Walk",
+      "organizer": "staaake",
+      "description": "Caminata de una hora para compartir experiencias de creación y uso de agentes de IA.",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "starts_at": "2027-01-17T21:00:00Z",
+      "ends_at": "2027-01-17T22:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/61/309eadd4-5c67-4d10-bb01-647caf413208.jpg",
+      "location": "Starbucks, calle José Sabogal 291-295, Miraflores",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/staaake-eyj3",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Caminata",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:24.654Z",
+      "topics": [
+        2,
+        16,
+        23
+      ]
+    },
+    {
+      "id": 465,
+      "slug": "lovable-y-vibe-coding-power-walk-be6f7c9a4a",
+      "community_id": 518,
+      "title": "Lovable y Vibe Coding — Power Walk",
+      "organizer": "staaake",
+      "description": "Caminata para conocer a otros usuarios de Lovable e intercambiar experiencias de programación con IA.",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "starts_at": "2027-02-07T21:00:00Z",
+      "ends_at": "2027-02-07T22:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/6t/286a2fb7-c45c-4013-bf3b-7a45f68fde9e.jpg",
+      "location": "Starbucks, calle José Sabogal 291-295, Miraflores",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/staaake-dhw4",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Caminata",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:29.459Z",
+      "topics": [
+        1,
+        21,
+        23
+      ]
+    },
+    {
+      "id": 466,
+      "slug": "claude-code-y-vibe-coding-power-walk-eb82de363e",
+      "community_id": 518,
+      "title": "Claude Code y Vibe Coding — Power Walk",
+      "organizer": "staaake",
+      "description": "Encuentro a pie para conversar sobre el desarrollo de software con Claude Code y otras herramientas de IA.",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "starts_at": "2027-02-14T21:00:00Z",
+      "ends_at": "2027-02-14T22:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/67/30685c59-e6e6-4adf-b25b-869fdbafcf67.jpg",
+      "location": "Starbucks, calle José Sabogal 291-295, Miraflores",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/staaake-loaj",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Caminata",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:31.371Z",
+      "topics": [
+        1,
+        21,
+        23
+      ]
+    },
+    {
+      "id": 467,
+      "slug": "ai-agents-power-walk-e95f7020b0",
+      "community_id": 518,
+      "title": "AI Agents — Power Walk",
+      "organizer": "staaake",
+      "description": "Caminata de una hora para compartir experiencias de creación y uso de agentes de IA.",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "starts_at": "2027-02-21T21:00:00Z",
+      "ends_at": "2027-02-21T22:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/0l/3008aa3b-c662-403a-a79f-695c1f937fe1.jpg",
+      "location": "Starbucks, calle José Sabogal 291-295, Miraflores",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://luma.com/staaake-ykh2",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "meetup",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Caminata",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:33.254Z",
+      "topics": [
+        2,
+        16,
+        23
+      ]
+    },
+    {
+      "id": 468,
+      "slug": "ciit-latam-congress-2027-f5fe47b9b8",
+      "community_id": 537,
+      "title": "CIIT Latam Congress 2027",
+      "organizer": "CIIT Perú",
+      "description": "Congreso sobre innovación tecnológica en minería, energía e industria. Incluye aplicaciones de automatización e inteligencia artificial.",
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-12",
+      "starts_at": null,
+      "ends_at": null,
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "Country Club Lima Hotel, San Isidro",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://ciitlatamcongress.com/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "Consultar las tarifas con el organizador.",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Congreso",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:06.998Z",
+      "topics": [
+        2,
+        33
+      ]
+    },
+    {
+      "id": 469,
+      "slug": "9-data-ai-summit-2027-34d89f5d18",
+      "community_id": 207,
+      "title": "9° Data & AI Summit 2027",
+      "organizer": "Seminarium Perú",
+      "description": "Conferencias y casos empresariales sobre el uso de ciencia de datos e inteligencia artificial para tomar decisiones y transformar organizaciones.",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-16",
+      "starts_at": "2027-03-16T13:00:00Z",
+      "ends_at": "2027-03-16T23:00:00Z",
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "The Westin Lima Hotel & Convention Center, San Isidro",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://seminarium.pe/eventos/9-data-ai-summit-2027/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": "2017.80",
+      "price_currency": "PEN",
+      "price_note": "Tarifa individual de preventa.",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Conferencia",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:09.652Z",
+      "topics": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": 470,
+      "slug": "cial-2027-superinteligencia-ciberseguridad-y-negocios-0085ecc3bb",
+      "community_id": 538,
+      "title": "CIAL 2027 — Superinteligencia, ciberseguridad y negocios",
+      "organizer": "AINI",
+      "description": "Encuentro de dos días sobre inteligencia artificial, seguridad digital y oportunidades de negocio en Latinoamérica.",
+      "start_date": "2027-04-14",
+      "end_date": "2027-04-15",
+      "starts_at": null,
+      "ends_at": null,
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "Centro de Convenciones del CIP, San Isidro",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "unknown",
+      "registration_url": "https://ainilac.com/eventos/cial-2027",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": "249.00",
+      "price_currency": "USD",
+      "price_note": "Desde USD 249, sin impuestos.",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Congreso",
+      "requirements": "",
+      "notes": "La organización anuncia que las entradas estarán disponibles próximamente.",
+      "verified_at": "2026-12-31T16:47:14.601Z",
+      "topics": [
+        2,
+        5,
+        33
+      ]
+    },
+    {
+      "id": 471,
+      "slug": "xii-congreso-wapor-latinoamerica-ia-ciudadania-y-democracia-c55c9d6847",
+      "community_id": 539,
+      "title": "XII Congreso WAPOR Latinoamérica — IA, ciudadanía y democracia",
+      "organizer": "WAPOR Latinoamérica",
+      "description": "Congreso sobre la formación de la opinión pública, la ciudadanía y el efecto de la inteligencia artificial en las democracias latinoamericanas.",
+      "start_date": "2027-07-07",
+      "end_date": "2027-07-09",
+      "starts_at": null,
+      "ends_at": null,
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "Campus de la PUCP, San Miguel",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://www.waporlatinoamerica.org/congreso-2027/inscripcion/",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "paid",
+      "price_amount": null,
+      "price_currency": "USD",
+      "price_note": "Hasta el 31 de enero, USD 110 para miembros y USD 260 para no miembros. Hay tarifas de estudiante.",
+      "kind": "conference",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Congreso",
+      "requirements": "",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:22.194Z",
+      "topics": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 472,
+      "slug": "hsil-hackathon-2027-arequipa-092f41e4d0",
+      "community_id": 540,
+      "title": "HSIL Hackathon 2027 — Arequipa",
+      "organizer": "Harvard Health Systems Innovation Lab",
+      "description": "Hackathon presencial de innovación en salud. Los equipos diseñarán soluciones con inteligencia artificial para mejorar los sistemas de salud.",
+      "start_date": "2027-04-16",
+      "end_date": "2027-04-17",
+      "starts_at": null,
+      "ends_at": null,
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "Universidad Católica de Santa María",
+      "city": "Arequipa",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/#hub-2027-r330-map-profile",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "hackathon",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Hackathon",
+      "requirements": "En la web de Harvard, abre Apply Now y selecciona la sede de Arequipa. Cada participante debe postular por separado.",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:44.949Z",
+      "topics": [
+        2,
+        33
+      ]
+    },
+    {
+      "id": 473,
+      "slug": "hsil-hackathon-2027-lima-f290fb6b3b",
+      "community_id": 540,
+      "title": "HSIL Hackathon 2027 — Lima",
+      "organizer": "Harvard Health Systems Innovation Lab",
+      "description": "Hackathon presencial de innovación en salud. Los equipos diseñarán soluciones con inteligencia artificial para mejorar los sistemas de salud.",
+      "start_date": "2027-04-16",
+      "end_date": "2027-04-17",
+      "starts_at": null,
+      "ends_at": null,
+      "timezone_name": "America/Lima",
+      "image_url": "",
+      "location": "NTT DATA Peru",
+      "city": "Lima",
+      "mode": "onsite",
+      "status": "announced",
+      "registration": "open",
+      "registration_url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/#hub-2027-lima-map-profile",
+      "registration_deadline": null,
+      "published_date": null,
+      "audience": "",
+      "price": "free",
+      "price_amount": null,
+      "price_currency": "",
+      "price_note": "",
+      "kind": "hackathon",
+      "level": "No indicado",
+      "language": "No indicado",
+      "format": "Hackathon",
+      "requirements": "En la web de Harvard, abre Apply Now y selecciona la sede de Lima. Cada participante debe postular por separado.",
+      "notes": "",
+      "verified_at": "2026-12-31T16:47:44.949Z",
+      "topics": [
+        2,
+        33
       ]
     }
   ],
@@ -17381,7 +18659,7 @@
       "event_id": 106,
       "source_id": 171,
       "url": "https://dc.ucsp.edu.pe/postgrado/ped-ciberseguridad-e-inteligencia-artificial/",
-      "checked_at": "2026-12-11T14:36:05.919Z",
+      "checked_at": "2026-12-31T15:17:18.671Z",
       "live": true
     },
     {
@@ -17402,14 +18680,14 @@
       "event_id": 109,
       "source_id": 174,
       "url": "https://especializate.edu.pe/cursos/data-science-machine-learning-e-inteligencia-artificial",
-      "checked_at": "2026-12-11T14:36:05.919Z",
+      "checked_at": "2026-12-31T15:17:18.650Z",
       "live": true
     },
     {
       "event_id": 110,
       "source_id": 174,
       "url": "https://especializate.edu.pe/cursos/data-science-machine-learning-e-inteligencia-artificial",
-      "checked_at": "2026-12-11T14:36:05.919Z",
+      "checked_at": "2026-12-31T15:17:18.650Z",
       "live": true
     },
     {
@@ -17983,7 +19261,7 @@
       "event_id": 176,
       "source_id": 403,
       "url": "https://www.meetup.com/cloudexpertsc/events/316494926/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:30.879Z",
       "live": true
     },
     {
@@ -18326,7 +19604,7 @@
       "event_id": 212,
       "source_id": 451,
       "url": "https://emprende.pucp.edu.pe/diplomatura/gestion-agil-innovacion/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:21.111Z",
       "live": true
     },
     {
@@ -18893,7 +20171,7 @@
       "event_id": 265,
       "source_id": 642,
       "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:20.926Z",
       "live": true
     },
     {
@@ -19257,168 +20535,168 @@
       "event_id": 295,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-tu-2027-en-notion-sistema-simple",
-      "checked_at": "2026-12-10T23:29:16.485Z",
+      "checked_at": "2026-12-31T15:17:20.979Z",
       "live": true
     },
     {
       "event_id": 296,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-planifica-tu-2027-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:19.612Z",
+      "checked_at": "2026-12-31T15:17:25.959Z",
       "live": true
     },
     {
       "event_id": 297,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-segundo-cerebro-enero-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:20.330Z",
+      "checked_at": "2026-12-31T15:17:28.927Z",
       "live": true
     },
     {
       "event_id": 298,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-tu-primer-workflow-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:22.123Z",
+      "checked_at": "2026-12-31T15:17:32.911Z",
       "live": true
     },
     {
       "event_id": 299,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-captura-seguimiento-clientes-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:24.114Z",
+      "checked_at": "2026-12-31T15:17:36.919Z",
       "live": true
     },
     {
       "event_id": 300,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-primera-idea-replit-claude",
-      "checked_at": "2026-12-10T23:29:26.239Z",
+      "checked_at": "2026-12-31T15:17:40.912Z",
       "live": true
     },
     {
       "event_id": 301,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-de-idea-a-app-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:28.112Z",
+      "checked_at": "2026-12-31T15:17:44.974Z",
       "live": true
     },
     {
       "event_id": 302,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-prototipo-proyecto-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:30.140Z",
+      "checked_at": "2026-12-31T15:17:49.032Z",
       "live": true
     },
     {
       "event_id": 303,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-maritime-openbot-primer-agente",
-      "checked_at": "2026-12-10T23:29:32.103Z",
+      "checked_at": "2026-12-31T15:17:52.983Z",
       "live": true
     },
     {
       "event_id": 304,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-notion-agentes-contexto-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:34.124Z",
+      "checked_at": "2026-12-31T15:17:56.907Z",
       "live": true
     },
     {
       "event_id": 305,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-sistema-con-contexto-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:36.123Z",
+      "checked_at": "2026-12-31T15:18:00.918Z",
       "live": true
     },
     {
       "event_id": 306,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-construye-con-agentes-demo-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:38.110Z",
+      "checked_at": "2026-12-31T15:18:05.005Z",
       "live": true
     },
     {
       "event_id": 307,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-prototipo-replit-claude-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:40.161Z",
+      "checked_at": "2026-12-31T15:18:08.937Z",
       "live": true
     },
     {
       "event_id": 308,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-elevenlabs-voz-experiencia-ia",
-      "checked_at": "2026-12-10T23:29:42.114Z",
+      "checked_at": "2026-12-31T15:18:12.908Z",
       "live": true
     },
     {
       "event_id": 309,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-agentes-y-automatizacion-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:45.912Z",
+      "checked_at": "2026-12-31T15:18:16.911Z",
       "live": true
     },
     {
       "event_id": 310,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-flujo-ia-revision-humana-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:46.423Z",
+      "checked_at": "2026-12-31T15:18:20.907Z",
       "live": true
     },
     {
       "event_id": 311,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-formulario-a-crm-proceso",
-      "checked_at": "2026-12-10T23:29:48.516Z",
+      "checked_at": "2026-12-31T15:18:24.926Z",
       "live": true
     },
     {
       "event_id": 312,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-crm-en-notion-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:50.433Z",
+      "checked_at": "2026-12-31T15:18:28.934Z",
       "live": true
     },
     {
       "event_id": 313,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-sistema-comercial-notion-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:52.419Z",
+      "checked_at": "2026-12-31T15:18:33.013Z",
       "live": true
     },
     {
       "event_id": 314,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-whatsapp-oficial-n8n-sesion-gratuita",
-      "checked_at": "2026-12-10T23:29:54.421Z",
+      "checked_at": "2026-12-31T15:18:36.926Z",
       "live": true
     },
     {
       "event_id": 315,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-flujo-seguimiento-whatsapp-taller-hands-on",
-      "checked_at": "2026-12-10T23:29:56.432Z",
+      "checked_at": "2026-12-31T15:18:40.942Z",
       "live": true
     },
     {
       "event_id": 316,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/ia-labs-session-google-cloud-sin-miedo-primera-api",
-      "checked_at": "2026-12-10T23:29:58.432Z",
+      "checked_at": "2026-12-31T15:18:44.910Z",
       "live": true
     },
     {
       "event_id": 317,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-herramienta-interna-negocio-sesion-gratuita",
-      "checked_at": "2026-12-10T23:30:00.413Z",
+      "checked_at": "2026-12-31T15:18:48.904Z",
       "live": true
     },
     {
       "event_id": 318,
       "source_id": 647,
       "url": "https://eventos.ialabs.tech/eventos/coffeelabs-lima-panel-gestionar-clientes-taller-hands-on",
-      "checked_at": "2026-12-10T23:30:02.479Z",
+      "checked_at": "2026-12-31T15:18:52.896Z",
       "live": true
     },
     {
@@ -19439,14 +20717,14 @@
       "event_id": 321,
       "source_id": 648,
       "url": "https://recoprogramando.pe/workshops-tech-lima",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:28.327Z",
       "live": true
     },
     {
       "event_id": 322,
       "source_id": 648,
       "url": "https://recoprogramando.pe/workshops-tech-lima",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:28.327Z",
       "live": true
     },
     {
@@ -19467,35 +20745,35 @@
       "event_id": 325,
       "source_id": 651,
       "url": "https://www.meetup.com/ms-ignite-localhost/events/317653717/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:28.896Z",
       "live": true
     },
     {
       "event_id": 326,
       "source_id": 652,
       "url": "https://www.codeaminingfest.com/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:29.626Z",
       "live": true
     },
     {
       "event_id": 327,
       "source_id": 653,
       "url": "https://miningtech.pe/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:30.357Z",
       "live": true
     },
     {
       "event_id": 328,
       "source_id": 654,
       "url": "https://kipucon.org/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:34.357Z",
       "live": true
     },
     {
       "event_id": 329,
       "source_id": 655,
       "url": "https://apps.camaralima.org.pe/vipcam1/Marketing/2026/ferias/ferias-2027.html",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:32.734Z",
       "live": true
     },
     {
@@ -19691,7 +20969,7 @@
       "event_id": 177,
       "source_id": 660,
       "url": "https://www.eventbrite.com.au/e/curso-de-capacitacion-de-4-dias-de-ventsim-design-lima-peru-tickets-2000093799395",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:26.765Z",
       "live": true
     },
     {
@@ -19789,7 +21067,7 @@
       "event_id": 288,
       "source_id": 674,
       "url": "https://www.meetup.com/lfdt-peru/events/317415677/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:26.882Z",
       "live": true
     },
     {
@@ -19845,7 +21123,7 @@
       "event_id": 339,
       "source_id": 685,
       "url": "https://luma.com/hack0-4h9x",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:18:06.646Z",
       "live": true
     },
     {
@@ -19929,21 +21207,21 @@
       "event_id": 360,
       "source_id": 706,
       "url": "https://www.meetup.com/lfdt-peru/events/317570563/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:22.859Z",
       "live": true
     },
     {
       "event_id": 361,
       "source_id": 707,
       "url": "https://luma.com/mii6r8gw",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:26.355Z",
       "live": true
     },
     {
       "event_id": 362,
       "source_id": 708,
       "url": "https://luma.com/aisalon-11tk",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:25.399Z",
       "live": true
     },
     {
@@ -20685,7 +21963,7 @@
       "event_id": 320,
       "source_id": 1041,
       "url": "https://recoprogramando.pe/ctrl-alt-ser/ediciones/02",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:27.574Z",
       "live": true
     },
     {
@@ -20720,7 +21998,7 @@
       "event_id": 417,
       "source_id": 1043,
       "url": "https://www.meetup.com/lfdt-peru/events/317704506/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:25.982Z",
       "live": true
     },
     {
@@ -20734,7 +22012,7 @@
       "event_id": 419,
       "source_id": 1045,
       "url": "https://luma.com/staaake-p7fw",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:20.455Z",
       "live": true
     },
     {
@@ -20818,21 +22096,21 @@
       "event_id": 431,
       "source_id": 1057,
       "url": "https://luma.com/staaake-pyxb",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:22.379Z",
       "live": true
     },
     {
       "event_id": 432,
       "source_id": 1058,
       "url": "https://luma.com/staaake-foib",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:28.427Z",
       "live": true
     },
     {
       "event_id": 433,
       "source_id": 1059,
       "url": "https://luma.com/7k62bs1m",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:30.400Z",
       "live": true
     },
     {
@@ -20860,7 +22138,7 @@
       "event_id": 437,
       "source_id": 1063,
       "url": "https://luma.com/staaake-zy0f",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:18.376Z",
       "live": true
     },
     {
@@ -20881,42 +22159,42 @@
       "event_id": 440,
       "source_id": 1066,
       "url": "https://centrocultural.pucp.edu.pe/cursos-y-talleres/verano-2027-adolescentes/mi-primer-corto-13-a-17",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:18.403Z",
       "live": true
     },
     {
       "event_id": 441,
       "source_id": 1067,
       "url": "https://www.ipp.edu.pe/talleres-de-innovacion/taller-de-fotografia-digital-storytelling/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:21.836Z",
       "live": true
     },
     {
       "event_id": 442,
       "source_id": 1068,
       "url": "https://educacioncontinua.pucp.edu.pe/cursos/edicion-videos-adobe-premiere-pro-cc-2/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:20.338Z",
       "live": true
     },
     {
       "event_id": 443,
       "source_id": 1069,
       "url": "https://educacioncontinua.pucp.edu.pe/talleres/posicionamiento-marketing-digital-disenadores-graficos/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:19.649Z",
       "live": true
     },
     {
       "event_id": 444,
       "source_id": 1070,
       "url": "https://www.udep.edu.pe/especializaciones/cursos/curso-empresarial-en-estrategias-de-marketing-con-impacto/",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:27.625Z",
       "live": true
     },
     {
       "event_id": 445,
       "source_id": 1071,
       "url": "https://www.esan.edu.pe/quick-learning/vibe-marketing-y-artefactos-de-ia-para-equipos-de-negocio?ciudad=online&modalidad=online",
-      "checked_at": "2026-12-11T14:32:11.252Z",
+      "checked_at": "2026-12-31T15:17:23.110Z",
       "live": true
     },
     {
@@ -20938,6 +22216,244 @@
       "source_id": 1074,
       "url": "https://lacamara.pe/wp-content/uploads/2026/11/La-Camara-1253_ok.pdf#page=20",
       "checked_at": "2026-12-11T14:36:05.919Z",
+      "live": true
+    },
+    {
+      "event_id": 319,
+      "source_id": 1075,
+      "url": "https://recoprogramando.pe/beagile/ediciones/03",
+      "checked_at": "2026-12-31T15:17:24.032Z",
+      "live": true
+    },
+    {
+      "event_id": 330,
+      "source_id": 1076,
+      "url": "https://perumin.com/perumin38/index.html",
+      "checked_at": "2026-12-31T15:17:33.039Z",
+      "live": true
+    },
+    {
+      "event_id": 446,
+      "source_id": 1077,
+      "url": "https://www.meetup.com/aws-girls-peru/events/317842342/",
+      "checked_at": "2026-12-31T15:18:24.221Z",
+      "live": true
+    },
+    {
+      "event_id": 447,
+      "source_id": 1078,
+      "url": "https://luma.com/8sub8ika",
+      "checked_at": "2026-12-31T15:18:35.462Z",
+      "live": true
+    },
+    {
+      "event_id": 448,
+      "source_id": 1079,
+      "url": "https://luma.com/hack0-tcqx",
+      "checked_at": "2026-12-31T15:18:45.569Z",
+      "live": true
+    },
+    {
+      "event_id": 449,
+      "source_id": 1080,
+      "url": "https://www.meetup.com/lfdt-peru/events/317840793/",
+      "checked_at": "2026-12-31T15:18:51.784Z",
+      "live": true
+    },
+    {
+      "event_id": 450,
+      "source_id": 1081,
+      "url": "https://www.meetup.com/aws-girls-peru/events/318000108/",
+      "checked_at": "2026-12-31T15:18:53.804Z",
+      "live": true
+    },
+    {
+      "event_id": 451,
+      "source_id": 1082,
+      "url": "https://www.meetup.com/ms-ignite-localhost/events/317650661/",
+      "checked_at": "2026-12-31T15:18:56.196Z",
+      "live": true
+    },
+    {
+      "event_id": 452,
+      "source_id": 1083,
+      "url": "https://luma.com/hack0-ltle",
+      "checked_at": "2026-12-31T15:18:57.570Z",
+      "live": true
+    },
+    {
+      "event_id": 453,
+      "source_id": 1084,
+      "url": "https://www.meetup.com/lfdt-peru/events/317752353/",
+      "checked_at": "2026-12-31T15:19:01.678Z",
+      "live": true
+    },
+    {
+      "event_id": 454,
+      "source_id": 1085,
+      "url": "https://luma.com/hack0-smdz",
+      "checked_at": "2026-12-31T15:19:06.719Z",
+      "live": true
+    },
+    {
+      "event_id": 455,
+      "source_id": 1086,
+      "url": "https://luma.com/hack0-r0nq",
+      "checked_at": "2026-12-31T15:19:08.638Z",
+      "live": true
+    },
+    {
+      "event_id": 456,
+      "source_id": 1087,
+      "url": "https://luma.com/hack0-tkfa",
+      "checked_at": "2026-12-31T15:19:10.616Z",
+      "live": true
+    },
+    {
+      "event_id": 457,
+      "source_id": 1088,
+      "url": "https://luma.com/hack0-s4gc",
+      "checked_at": "2026-12-31T15:19:12.592Z",
+      "live": true
+    },
+    {
+      "event_id": 458,
+      "source_id": 1089,
+      "url": "https://luma.com/hack0-zhly",
+      "checked_at": "2026-12-31T15:19:14.578Z",
+      "live": true
+    },
+    {
+      "event_id": 459,
+      "source_id": 1090,
+      "url": "https://luma.com/hack0-1cge",
+      "checked_at": "2026-12-31T15:19:17.558Z",
+      "live": true
+    },
+    {
+      "event_id": 460,
+      "source_id": 1091,
+      "url": "https://luma.com/mmci5yey",
+      "checked_at": "2026-12-31T15:19:19.625Z",
+      "live": true
+    },
+    {
+      "event_id": 461,
+      "source_id": 1092,
+      "url": "https://luma.com/j9j5av1e",
+      "checked_at": "2026-12-31T15:19:21.607Z",
+      "live": true
+    },
+    {
+      "event_id": 462,
+      "source_id": 1093,
+      "url": "https://eventos.ialabs.tech/eventos/kvi9ayi4",
+      "checked_at": "2026-12-31T15:18:54.910Z",
+      "live": true
+    },
+    {
+      "event_id": 463,
+      "source_id": 1094,
+      "url": "https://luma.com/cgcp3g6y",
+      "checked_at": "2026-12-31T16:46:54.044Z",
+      "live": true
+    },
+    {
+      "event_id": 464,
+      "source_id": 1095,
+      "url": "https://luma.com/staaake-eyj3",
+      "checked_at": "2026-12-31T16:47:24.654Z",
+      "live": true
+    },
+    {
+      "event_id": 465,
+      "source_id": 1096,
+      "url": "https://luma.com/staaake-dhw4",
+      "checked_at": "2026-12-31T16:47:29.459Z",
+      "live": true
+    },
+    {
+      "event_id": 466,
+      "source_id": 1097,
+      "url": "https://luma.com/staaake-loaj",
+      "checked_at": "2026-12-31T16:47:31.371Z",
+      "live": true
+    },
+    {
+      "event_id": 467,
+      "source_id": 1098,
+      "url": "https://luma.com/staaake-ykh2",
+      "checked_at": "2026-12-31T16:47:33.254Z",
+      "live": true
+    },
+    {
+      "event_id": 468,
+      "source_id": 1099,
+      "url": "https://ciitlatamcongress.com/",
+      "checked_at": "2026-12-31T16:47:06.998Z",
+      "live": true
+    },
+    {
+      "event_id": 469,
+      "source_id": 1100,
+      "url": "https://seminarium.pe/eventos/9-data-ai-summit-2027/",
+      "checked_at": "2026-12-31T16:47:09.652Z",
+      "live": true
+    },
+    {
+      "event_id": 469,
+      "source_id": 1100,
+      "url": "https://seminarium.pe/9-data-ai-summit-2027-pagos-web/",
+      "checked_at": "2026-12-31T16:47:46.774Z",
+      "live": true
+    },
+    {
+      "event_id": 470,
+      "source_id": 1101,
+      "url": "https://ainilac.com/eventos/cial-2027",
+      "checked_at": "2026-12-31T16:47:14.601Z",
+      "live": true
+    },
+    {
+      "event_id": 471,
+      "source_id": 1102,
+      "url": "https://www.waporlatinoamerica.org/congreso-2027/",
+      "checked_at": "2026-12-31T16:47:22.194Z",
+      "live": true
+    },
+    {
+      "event_id": 471,
+      "source_id": 1102,
+      "url": "https://www.waporlatinoamerica.org/congreso-2027/inscripcion/",
+      "checked_at": "2026-12-31T16:47:49.559Z",
+      "live": true
+    },
+    {
+      "event_id": 471,
+      "source_id": 1102,
+      "url": "https://www.waporlatinoamerica.org/congreso-2027/sede/",
+      "checked_at": "2026-12-31T16:47:51.961Z",
+      "live": true
+    },
+    {
+      "event_id": 472,
+      "source_id": 1103,
+      "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+      "checked_at": "2026-12-31T16:47:44.949Z",
+      "live": true
+    },
+    {
+      "event_id": 472,
+      "source_id": 1103,
+      "url": "https://es.linkedin.com/posts/harvard-hsil-peru-4989b0454_hsilhackathon2027-hsilhubperu-innovaci%C3%B3nensalud-activity-7537184588813471745-hJRE/",
+      "checked_at": "2026-12-31T16:47:12.126Z",
+      "live": true
+    },
+    {
+      "event_id": 473,
+      "source_id": 1103,
+      "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+      "checked_at": "2026-12-31T16:47:44.949Z",
       "live": true
     }
   ],

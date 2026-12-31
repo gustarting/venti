@@ -16,6 +16,7 @@ from django.utils.formats import date_format
 from django.views.decorators.http import require_POST
 from events.locations import CITIES
 from events.forms import FilterForm, SignupForm, ReminderForm, ReportForm
+from events.services.public_catalog import long_duration_filter, search_index
 from events.models import (
     Event,
     Topic,
@@ -71,6 +72,8 @@ def filtered_events(request):
                 events = events.filter(**{field: d[field]})
         if d["currency"]:
             events = events.filter(price_currency=d["currency"])
+        long_event = long_duration_filter()
+        events = events.filter(long_event if d["duration"] == "ongoing" else ~long_event)
         days = {"today": 1, "week": 7, "month": 30}.get(d["period"])
         if days:
             events = events.filter(
@@ -116,7 +119,7 @@ def home(request):
     city_events = in_city(all_events, selected_city) if selected_city else all_events
     topics = list(Topic.objects.all())
     active_filters = []
-    labels = {"q": "Búsqueda", "city": "Ciudad", "period": "Fecha", "mode": "Modalidad", "price": "Precio", "kind": "Tipo", "currency": "Moneda", "community": "Comunidad"}
+    labels = {"q": "Búsqueda", "city": "Ciudad", "period": "Fecha", "duration": "Duración", "mode": "Modalidad", "price": "Precio", "kind": "Tipo", "currency": "Moneda", "community": "Comunidad"}
     if not settings.PUBLIC_ACCOUNTS_ENABLED:
         labels.pop("community")
     for name, label in labels.items():
@@ -248,6 +251,10 @@ def account_saved(request):
             .order_by("due_at"),
         },
     )
+
+
+def search_suggestions(request):
+    return JsonResponse(search_index(), safe=False, json_dumps_params={"ensure_ascii": False})
 
 
 def public_catalog(request):

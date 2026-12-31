@@ -17,7 +17,7 @@ from django.urls import resolve
 from django.utils import timezone
 
 from events import views
-from events.models import Event
+from events.models import CrawlRun, Event
 from events.services.private_directory import (
     atomic_private_file,
     export_private_directory,
@@ -98,12 +98,20 @@ def build_static_site(
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = Path(tempfile.mkdtemp(prefix=".venti-build-", dir=output.parent))
     factory = RequestFactory()
+    # When the sources were last read: shown in the footer, unlike the build date.
+    checked_at = (
+        CrawlRun.objects.filter(status__in=["ok", "empty"])
+        .order_by("-finished_at")
+        .values_list("finished_at", flat=True)
+        .first()
+    )
 
     def request(path):
         value = factory.get(path)
         value.user = AnonymousUser()
         value.static_site = True
         value.ga4_measurement_id = config["ga4_measurement_id"]
+        value.data_checked_at = checked_at
         value.resolver_match = resolve(path)
         return value
 
@@ -128,6 +136,7 @@ def build_static_site(
             STORAGES=storage,
         ):
             write("index.html", views.home(request("/")).content.decode())
+            write("busqueda.json", views.search_suggestions(request("/busqueda.json")).content.decode())
             write(
                 "guardados/index.html",
                 views.saved(request("/guardados/")).content.decode(),

@@ -55,6 +55,14 @@ def refresh_sources(limit=8, pages=3, progress=None):
         result["links"] += report.get("links", 0)
         result["errors"] += int(report.get("state") in {"error", "blocked"})
         result["sources"].append(report)
+    if limit > 0:
+        # The full Peru directory is independent of the rotating agenda quota.
+        from events.services.ospina import scan
+
+        directory = scan(apply=True, progress=progress)
+        result["ospina"] = directory
+        for key in ("created", "updated", "errors"):
+            result[key] += directory[key]
     return result
 
 

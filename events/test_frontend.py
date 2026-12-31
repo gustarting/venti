@@ -102,16 +102,106 @@ class DiscoveryTests(TestCase):
         self.assertNotContains(response, 'class="pagination"')
         self.assertEqual(len(self.client.get("/", {"city": "", "page": 2}).context["events"]), 28)
 
-    def test_cards_link_to_registration_with_a_local_save_button_and_details(self):
+    def test_cards_open_the_event_page_and_keep_registration_as_a_separate_link(self):
         from bs4 import BeautifulSoup
+
+        def card():
+            response = self.client.get("/", {"city": ""})
+            return BeautifulSoup(response.content, "html.parser").select_one(".event-card")
+
+        first = card()
+        title = first.select_one("h4 a.card-title-link")
+        self.assertEqual(title["href"], self.event.get_absolute_url())
+        self.assertNotIn("target", title.attrs)
+        register = first.select_one("a.card-register")
+        self.assertEqual(register["href"], self.event.registration_url)
+        self.assertEqual(register["target"], "_blank")
+        self.assertIn("noopener", register["rel"])
+        self.assertIn("Ver convocatoria", register.get_text())
+        # Only the title and the registration link leave the card; the poster is decorative.
+        self.assertEqual(
+            {a["href"] for a in first.select("a")},
+            {self.event.get_absolute_url(), self.event.registration_url},
+        )
+        self.assertEqual(first.select_one("button.bookmark")["data-save-event"], str(self.event.pk))
+        self.assertNotIn("href", first.select_one(".bookmark").attrs)
+        self.assertNotIn("Fuente consultada", first.get_text())
+        # "Inscribirme" is only promised when the source proves registration is open.
+        Event.objects.filter(pk=self.event.pk).update(registration="open")
+        self.assertIn("Inscribirme", card().select_one("a.card-register").get_text())
+        Event.objects.filter(pk=self.event.pk).update(registration="closed")
+        self.assertIsNone(card().select_one("a.card-register"))
+
+    def test_home_heading_names_the_topic_and_place(self):
         response = self.client.get("/", {"city": ""})
-        card = BeautifulSoup(response.content, "html.parser").select_one('.event-card')
-        for link in card.select('a:not(.card-date)'):
-            self.assertEqual(link['href'], self.event.registration_url)
-        self.assertEqual(card.select_one('.card-date')['href'], self.event.get_absolute_url())
-        self.assertEqual(card.select_one('button.bookmark')['data-save-event'], str(self.event.pk))
-        self.assertNotIn('href', card.select_one('.bookmark').attrs)
-        self.assertNotIn('Fuente consultada', card.get_text())
+        self.assertContains(response, '<h1 id="hero-title">Eventos de tecnología en Perú</h1>', html=True)
+
+    def test_event_page_states_known_facts_and_groups_the_unconfirmed(self):
+        from bs4 import BeautifulSoup
+
+        soup = BeautifulSoup(self.client.get(self.event.get_absolute_url()).content, "html.parser")
+        labels = [dt.get_text() for dt in soup.select(".facts dt")]
+        self.assertEqual(labels[0], "Fecha")
+        self.assertIn("Precio", labels)
+        self.assertNotIn("Nivel", labels)
+        self.assertEqual(labels[-1], "Por confirmar")
+        pending = soup.select_one(".facts .unconfirmed dd").get_text().lower()
+        for name in ("hora", "nivel", "idioma", "requisitos"):
+            self.assertIn(name, pending)
+        self.assertNotIn("No indicado", soup.get_text())
+
+    def test_event_facts_list_every_stated_fact_and_nothing_unconfirmed(self):
+        from events.templatetags.event_tags import event_facts
+
+        Event.objects.filter(pk=self.event.pk).update(
+            starts_at=timezone.now() + timedelta(days=2),
+            ends_at=timezone.now() + timedelta(days=2, hours=2),
+            registration="open",
+            registration_deadline=timezone.now() + timedelta(days=1),
+            location="Auditorio UNCP",
+            level="Intermedio",
+            language="Español",
+            requirements="Laptop propia",
+        )
+        facts = event_facts(Event.objects.get(pk=self.event.pk))
+        self.assertEqual(
+            [label for label, _ in facts["known"]],
+            ["Fecha", "Hora", "Ubicación", "Precio", "Inscripción", "Cierre de inscripción", "Nivel", "Idioma", "Requisitos"],
+        )
+        self.assertEqual(facts["unconfirmed"], [])
+
+    def test_event_facts_do_not_flag_a_missing_location_on_online_events(self):
+        from events.templatetags.event_tags import event_facts
+
+        Event.objects.filter(pk=self.event.pk).update(mode="online", location="")
+        facts = event_facts(Event.objects.get(pk=self.event.pk))
+        self.assertNotIn("ubicación", facts["unconfirmed"])
+        self.assertNotIn("Ubicación", [label for label, _ in facts["known"]])
+
+    def test_footer_shows_when_the_sources_were_last_read_not_the_build_date(self):
+        from datetime import UTC, datetime
+
+        from django.template.loader import render_to_string
+
+        request = RequestFactory().get("/")
+        request.static_site = True
+        request.data_checked_at = datetime(2026, 11, 22, 4, 40, tzinfo=UTC)  # 23:40 on the 21st in Lima
+        html = render_to_string("events/not_found.html", request=request)
+        self.assertIn("Fuentes consultadas el 21 de noviembre de 2026", html)
+        request.data_checked_at = None
+        self.assertNotIn("Fuentes consultadas", render_to_string("events/not_found.html", request=request))
+
+    def test_every_event_kind_resolves_to_a_symbol_in_the_icon_sprite(self):
+        from pathlib import Path
+
+        from django.conf import settings
+
+        from events.templatetags.event_tags import kind_icon
+
+        sprite = (Path(settings.BASE_DIR) / "static/icons.svg").read_text()
+        for kind, _ in Event.Kind.choices:
+            self.assertIn(f'id="{kind_icon(kind)}"', sprite)
+        self.assertEqual(kind_icon("other"), "calendar")
 
     def test_query_count_does_not_grow_per_card(self):
         from django.db import connection

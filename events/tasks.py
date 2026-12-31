@@ -30,7 +30,10 @@ def dispatch_crawls():
 @shared_task
 def discover_links():
     from events.services.discovery import discover, probe_links
+    from events.services.ospina import scan
+
     result = discover(limit=8)
+    result["ospina"] = scan(apply=True)
     result["validation"] = probe_links(limit=12, pages=2)
     return result
 
