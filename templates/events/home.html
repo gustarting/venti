@@ -1,5 +1,6 @@
 {% extends 'base.html' %}{% load event_tags %}
 {% block content %}
+{% if static_site %}<template id="catalogue-card">{% include 'events/card.html' with prototype=True static_site=True only %}</template>{% endif %}
 <div class="shell">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
@@ -61,7 +62,7 @@
     <div class="results-toolbar"><div><p id="results-count" role="status"><strong>{{ total }}</strong> evento{{ total|pluralize:'s' }} · desde el <strong>{{ today|date:'j \d\e F' }}</strong></p></div></div>
     <div data-event-results>
     {% if form.errors %}<div class="message error" role="alert"><strong>No pudimos aplicar todos los filtros.</strong><p>Revisa los valores o <a href="{% url 'home' %}#agenda">limpia la búsqueda</a> para empezar de nuevo.</p></div>{% endif %}
-    {% if closing %}<div class="closing-panel"><strong>Inscripciones que cierran pronto</strong>{% for event in closing %}<a href="{{ event.registration_url }}" target="_blank" rel="noopener noreferrer">{{ event.title }} <span>{{ event.registration_deadline|date:'j M, H:i' }} {% include 'events/icon.html' with name='arrow' %}</span></a>{% endfor %}</div>{% endif %}
+    {% if closing %}<div class="closing-panel"><strong>Inscripciones que cierran pronto</strong>{% for event in closing %}{% if event.registration_url|public_href %}<a href="{{ event.registration_url|public_href }}" target="_blank" rel="noopener noreferrer">{{ event.title }} <span>{{ event.registration_deadline|date:'j M, H:i' }} {% include 'events/icon.html' with name='arrow' %}</span></a>{% endif %}{% endfor %}</div>{% endif %}
     {% for group in groups %}<section class="event-group" aria-label="{{ group.label }}"><div class="month-heading"><h3>{{ group.label }}</h3><span>{{ group.events|length }} evento{{ group.events|length|pluralize }}</span></div><div class="event-grid">{% for event in group.events %}{% include 'events/card.html' %}{% endfor %}</div></section>
     {% empty %}<div class="empty-state">{% include 'events/icon.html' with name='search' %}<h3>{% if has_filters %}No encontramos eventos con esta búsqueda.{% else %}No hay eventos próximos.{% endif %}</h3><p>{% if has_filters %}Prueba con otro tema, otra ciudad o quita algún filtro.{% else %}Vuelve a revisar más tarde.{% endif %}</p>{% if has_filters %}<div class="empty-actions"><a class="button" href="{% url 'home' %}#agenda">Quitar filtros</a></div>{% endif %}</div>{% endfor %}
     </div>

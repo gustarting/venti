@@ -134,7 +134,11 @@ class DiscoveryTests(TestCase):
 
     def test_home_heading_names_the_topic_and_place(self):
         response = self.client.get("/", {"city": ""})
-        self.assertContains(response, '<h1 id="hero-title">Eventos de tecnología en Perú</h1>', html=True)
+        self.assertContains(
+            response,
+            '<h1 id="hero-title">Eventos de tecnología, negocios y más en Perú</h1>',
+            html=True,
+        )
 
     def test_event_page_states_known_facts_and_groups_the_unconfirmed(self):
         from bs4 import BeautifulSoup

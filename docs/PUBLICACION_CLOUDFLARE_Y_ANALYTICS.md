@@ -1,7 +1,6 @@
 # Publicar Venti y consultar estadísticas privadas
 
-Para subir el código a un repositorio privado y publicar automáticamente con cada
-push, sigue [GitHub privado y publicación automática](GITHUB_PRIVADO_Y_PUBLICACION.md).
+Para publicar desde `main`, sigue la [guía de GitHub y publicación automática](GITHUB_PRIVADO_Y_PUBLICACION.md).
 El ZIP manual de esta guía sigue disponible y el flujo de GitHub puede actualizar
 el mismo proyecto de Pages creado mediante Direct Upload.
 
@@ -10,16 +9,15 @@ cuenta. Cloudflare Pages sirve los archivos. Tu PostgreSQL, SearXNG, Scrapling,
 PaddleOCR y directorio de investigación permanecen en Ubuntu/WSL. No necesitas
 mantener tu computadora encendida para que una versión ya publicada siga visible.
 
-El nombre propuesto es `perueventos.pages.dev`. Se confirma al crear el proyecto;
-si está ocupado, prueba `ventiperu`, `venti-eventos-peru` o `agenda-tech-peru`.
-No se ha reservado ni publicado ese nombre desde este chat.
+El destino actual del catálogo es [conectame.pages.dev](https://conectame.pages.dev/).
+Los nombres de otros proyectos de esta guía son ejemplos.
 
 ## 1. Preparar el ZIP en Ubuntu/WSL
 
 Con PostgreSQL iniciado mediante tu terminal habitual de Venti:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/preparar_publicacion.sh
 ```
 
@@ -37,7 +35,7 @@ ni el directorio privado. Tampoco contiene rutas públicas de comunidades o logi
 Para abrirlo desde el Explorador de Windows, pega esta ruta en su barra:
 
 ```text
-\\wsl.localhost\Ubuntu\home\gustarting\venti\peru_eventos
+\\wsl.localhost\Ubuntu\home\USUARIO\venti\peru_eventos
 ```
 
 Si tu distribución tiene otro nombre, sustituye `Ubuntu` por ese nombre.
@@ -113,7 +111,7 @@ Referencias: [Google Analytics gratuito](https://marketingplatform.google.com/ab
 Ejecuta en Ubuntu/WSL, reemplazando el ejemplo completo por tu ID:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 .venv/bin/python manage.py export_site --ga4-id G-TUIDREAL
 ```
 
@@ -179,7 +177,7 @@ cada hora. Para actividad recién ocurrida, abre el informe separado de Tiempo r
 Si quieres buscar y revisar fuentes antes de preparar la publicación:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/preparar_publicacion.sh --actualizar
 ```
 
@@ -202,7 +200,7 @@ o borrar el almacenamiento del navegador separa o elimina esa agenda local.
 Para revisar solo lo que se publicará, abre otra terminal:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 

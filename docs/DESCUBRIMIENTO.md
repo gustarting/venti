@@ -86,7 +86,7 @@ Los perfiles incorporan nombre, ciudad o cobertura publicada, web, temas, redes 
 La base existente y los 17 eventos ya están actualizados. Para una instalación nueva o para reproducir la carga:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 uv sync --frozen --extra ocr
 .venv/bin/python manage.py migrate
 .venv/bin/python manage.py import_enrichment

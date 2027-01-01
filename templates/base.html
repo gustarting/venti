@@ -12,9 +12,9 @@
   <link rel="stylesheet" href="{% static 'fonts/fonts.css' %}">
   <link rel="stylesheet" href="{% static 'app.css' %}">
   <script src="{% static 'app.js' %}" defer></script>
-  <script src="{% static 'saved.js' %}" defer></script>
-  <script src="{% static 'catalogue.js' %}" defer></script>
-  {% if ga4_measurement_id %}<script src="{% static 'analytics.js' %}" defer></script>{% endif %}
+  <script src="{% static 'saved.js' %}?v=2" defer></script>
+  <script src="{% static 'catalogue.js' %}?v=2" defer></script>
+  {% if ga4_measurement_id %}<script src="{% static 'analytics.js' %}?v=2" defer></script>{% endif %}
   {% if show_presence %}{% include 'events/presence_assets.html' %}{% endif %}
 </head>
 <body{% block body_class %}{% endblock %} data-catalog-url="{% url 'public_catalog' %}"{% if static_site %} data-static-site{% endif %}{% if ga4_measurement_id %} data-ga4-id="{{ ga4_measurement_id }}"{% endif %}>

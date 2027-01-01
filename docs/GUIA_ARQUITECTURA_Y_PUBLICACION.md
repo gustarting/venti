@@ -131,7 +131,8 @@ Debes ver cambios en `data/public_events.json` (y quizá `static/event-images/`)
 
 ```bash
 git add data/public_events.json data/public_site.json data/event_image_assets.json static/event-images/
-.venv/bin/python scripts/verificar_github.py      # debe pasar: confirma que no subes nada privado
+python3 scripts/verificar_github.py              # comprueba rutas y datos preparados
+bash scripts/verificar_secretos.sh               # revisa el historial y el índice
 git diff --cached --stat                          # revisa exactamente qué va en el commit
 git commit -m "chore(data): update published events"
 ```
@@ -165,7 +166,8 @@ No hace falta rastrear ni exportar:
 
 ```bash
 git add templates/... static/app.css
-.venv/bin/python scripts/verificar_github.py
+python3 scripts/verificar_github.py
+bash scripts/verificar_secretos.sh
 git commit -m "feat(ui): ..."
 git push
 ```

@@ -17,6 +17,7 @@ from django.views.decorators.http import require_POST
 from events.locations import CITIES
 from events.forms import FilterForm, SignupForm, ReminderForm, ReportForm
 from events.services.public_catalog import long_duration_filter, search_index
+from events.services.public_schema import public_href
 from events.models import (
     Event,
     Topic,
@@ -184,9 +185,17 @@ def home(request):
     return render(request, "events/home.html", ctx)
 
 
+def visible_events():
+    # An old slug may redirect, but only to a published, canonical event.
+    return Event.objects.select_related("superseded_by").filter(
+        Q(is_published=True, superseded_by__isnull=True)
+        | Q(superseded_by__is_published=True, superseded_by__superseded_by__isnull=True)
+    )
+
+
 def detail(request, slug):
     event = get_object_or_404(
-        Event.objects.with_related().prefetch_related("sponsors"), slug=slug
+        visible_events().with_related().prefetch_related("sponsors"), slug=slug
     )
     if event.superseded_by_id:
         return redirect(event.superseded_by.get_absolute_url(), permanent=True)
@@ -395,7 +404,10 @@ def sources(request):
 
 
 def ical(request, slug):
-    event = get_object_or_404(Event, slug=slug)
+    event = get_object_or_404(visible_events(), slug=slug)
+    if event.superseded_by_id:
+        return redirect("ical", slug=event.superseded_by.slug, permanent=True)
+    registration_url = public_href(event.registration_url)
 
     def escape(s):
         return (
@@ -439,10 +451,9 @@ def ical(request, slug):
     lines.extend(
         [
             "SUMMARY:" + escape(event.title),
-            "DESCRIPTION:"
-            + escape("Convocatoria publicada. " + event.registration_url),
+            "DESCRIPTION:" + escape("Convocatoria publicada. " + registration_url),
             "LOCATION:" + escape(event.location),
-            "URL:" + event.registration_url,
+            *(["URL:" + registration_url] if registration_url else []),
             "STATUS:"
             + (
                 "CANCELLED"

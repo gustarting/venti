@@ -4,7 +4,7 @@ set -eu
 cd "$(dirname "$0")/.."
 VENTI_ROOT=$(pwd)
 VENTI_CACHE="$VENTI_ROOT/.runtime/uv-cache"
-if command -v uv >/dev/null 2>&1; then VENTI_UV=uv; else VENTI_UV=/home/gustarting/.local/bin/uv; fi
+if command -v uv >/dev/null 2>&1; then VENTI_UV=uv; else VENTI_UV="$HOME/.local/bin/uv"; fi
 if [ ! -d .runtime/searxng/.git ]; then
   git clone --no-checkout https://github.com/searxng/searxng.git .runtime/searxng
   git -C .runtime/searxng checkout --detach "$(cat searxng/REVISION)"

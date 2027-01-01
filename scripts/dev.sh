@@ -2,7 +2,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 if ! command -v uv >/dev/null 2>&1; then
-  if [ -x /home/gustarting/.local/bin/uv ]; then VENTI_UV=/home/gustarting/.local/bin/uv; else echo "Instala uv: https://docs.astral.sh/uv/"; exit 1; fi
+  if [ -x "$HOME/.local/bin/uv" ]; then VENTI_UV="$HOME/.local/bin/uv"; else echo "Instala uv: https://docs.astral.sh/uv/"; exit 1; fi
 else VENTI_UV=uv; fi
 "$VENTI_UV" sync --frozen --extra ocr
 if [ ! -f .env ]; then echo "Copia .env.example a .env y configura DATABASE_URL y DJANGO_SECRET_KEY."; exit 1; fi
@@ -22,4 +22,4 @@ fi
 .venv/bin/python manage.py import_discovery
 .venv/bin/python manage.py import_discovery --path data/luma_map_review.json --refresh-existing
 .venv/bin/python manage.py import_enrichment
-exec .venv/bin/python manage.py runserver 0.0.0.0:8000
+exec .venv/bin/python manage.py runserver 127.0.0.1:8000

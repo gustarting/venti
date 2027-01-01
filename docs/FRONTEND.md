@@ -2,7 +2,7 @@
 
 Actualización posterior: la agenda muestra todos los resultados sin paginación, con tarjetas compactas y acceso directo a inscripción. El comportamiento y la verificación actuales están en [Luma y tarjetas](LUMA_Y_TARJETAS.md). Las cifras y pruebas siguientes describen la versión del 15 de octubre.
 
-Se trabajó sobre la aplicación real en `/home/gustarting/venti/peru_eventos`.
+Se trabajó sobre la aplicación real en `~/venti/peru_eventos`.
 Frontend: plantillas Django en `templates/`, estilos `static/app.css`, mejora
 progresiva `static/app.js` y SVG locales. PostgreSQL y las rutas existentes se
 conservan. No hubo despliegue público; la vista previa local usa el puerto 8000.

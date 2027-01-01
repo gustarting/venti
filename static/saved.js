@@ -2,6 +2,7 @@
   'use strict';
   const key = 'venti.saved.v1';
   const limit = 1000;
+  const validId = id => typeof id === 'string' && /^[1-9]\d{0,14}$/.test(id);
   let ids = [];
   let available = true;
   const toast = document.querySelector('[data-save-feedback]');
@@ -54,7 +55,7 @@
       const raw = localStorage.getItem(key);
       const stored = raw === null ? { version: 1, ids: [] } : JSON.parse(raw);
       if (stored?.version !== 1 || !Array.isArray(stored.ids) || stored.ids.length > limit ||
-          !stored.ids.every(id => typeof id === 'string' && /^[1-9]\d{0,14}$/.test(id))) throw new Error('Invalid agenda');
+          !stored.ids.every(validId)) throw new Error('Invalid agenda');
       ids = [...new Set(stored.ids)];
       available = true;
     } catch {
@@ -92,7 +93,7 @@
   const remap = aliases => {
     const current = read();
     if (!available) return;
-    const next = [...new Set(current.map(id => aliases?.[id] || id))];
+    const next = [...new Set(current.map(id => validId(aliases?.[id]) ? aliases[id] : id))];
     if (JSON.stringify(current) === JSON.stringify(next)) return;
     try { localStorage.setItem(key, JSON.stringify({ version: 1, ids: next })); ids = next; }
     catch { tell('No pudimos actualizar tu agenda en este navegador.', { error: true }); }
@@ -106,7 +107,7 @@
     read();
     if (!available) return sync();
     const id = button.dataset.saveEvent;
-    if (!/^[1-9]\d{0,14}$/.test(id)) return;
+    if (!validId(id)) return;
     const wasSaved = ids.includes(id);
     if (!wasSaved && ids.length >= limit) return tell('Tu agenda está llena. Quita algún evento para guardar otro.', { error: true });
     if (!write(wasSaved ? ids.filter(value => value !== id) : [...ids, id])) return;

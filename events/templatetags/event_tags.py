@@ -2,7 +2,10 @@ from django import template
 from django.utils import timezone
 from django.utils.formats import date_format
 
+from events.services.public_schema import public_href
+
 register = template.Library()
+register.filter("public_href", public_href)
 
 
 @register.simple_tag(takes_context=True)

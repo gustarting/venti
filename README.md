@@ -1,15 +1,19 @@
 # Venti · Radar tecnológico del Perú
 
-Aplicación independiente con **Django 5.2 LTS, plantillas, HTML semántico, CSS oscuro carbón/salvia y PostgreSQL real**. No utiliza SQLite ni un frontend simulado. Todos los archivos del proyecto están en esta carpeta; el directorio original de venti permanece intacto.
+Agenda de eventos tecnológicos del Perú construida con **Django 5.2 LTS y PostgreSQL**. Consulta la [web en Cloudflare Pages](https://conectame.pages.dev/).
 
-## Abrir la aplicación preparada en WSL
+El repositorio incluye el código, los eventos aprobados y las miniaturas públicas. Para probar una copia nueva, sigue la [guía de generación desde el catálogo público](docs/GITHUB_PRIVADO_Y_PUBLICACION.md). La base editorial, las credenciales y los archivos de investigación se conservan fuera de Git.
+
+Antes de enviar cambios, revisa la [política de seguridad](SECURITY.md). Para avisar de una posible filtración usa el canal privado que se indica allí.
+
+## Abrir una instalación editorial ya preparada en WSL
 
 La vista previa usa **http://localhost:8000**. PostgreSQL local escucha únicamente en `127.0.0.1:55432`. Los datos y binarios locales están en `.runtime/`, excluidos de Git y Docker.
 
 Para volver a arrancar desde esta copia:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/dev.sh
 ```
 
@@ -17,11 +21,11 @@ La guía con los pasos y la explicación de cada comando está en [docs/GUIA_EJE
 
 La versión pública actual se prepara para **Cloudflare Pages**: agenda con filtros y guardados en el navegador, sin login, directorio público ni contador. La investigación queda local y el directorio se actualiza como HTML/Markdown privado. Consulta la [guía de publicación y analítica privada](docs/PUBLICACION_CLOUDFLARE_Y_ANALYTICS.md) y la [guía rápida por terminal](docs/GUIA_RAPIDA.md). Google Analytics 4 queda preparado y solo se activa al introducir el ID real del propietario.
 
-## Repositorio privado y publicación desde GitHub
+## Publicación desde GitHub
 
-La [guía de GitHub y Cloudflare](docs/GITHUB_PRIVADO_Y_PUBLICACION.md) contiene los comandos de primera subida y las actualizaciones posteriores. Ejecuta `./scripts/preparar_github.sh` para regenerar el archivo aprobado `data/public_events.json` y la vista previa. El flujo `.github/workflows/publicar.yml` prueba la reconstrucción, crea el ZIP y, cuando configures Cloudflare, publica tras cada push a `main`.
+Desde la instalación editorial, ejecuta `./scripts/preparar_github.sh` para regenerar el archivo aprobado `data/public_events.json` y la vista previa. El flujo [Preparar y publicar Venti](.github/workflows/publicar.yml) comprueba el historial y el catálogo, ejecuta las pruebas y reconstruye el sitio. La publicación en Cloudflare queda limitada a `main` del repositorio original. Las propuestas de cambios solo se verifican.
 
-GitHub usa un PostgreSQL temporal de construcción y cuatro dependencias de renderizado. No necesita la base local, el directorio privado, buscadores, OCR ni credenciales de Venti. El repositorio incluye solo los datos públicos aprobados; los archivos de investigación de `data/`, `.env` y `.runtime/` permanecen locales. Para editar el frontend basta cambiar el código y hacer commit/push. Para publicar cambios de eventos, regenera primero el snapshot.
+GitHub usa PostgreSQL temporal y los paquetes de `requirements-public.txt`. Para editar el frontend basta con cambiar el código y enviar los cambios. Para publicar cambios de eventos, regenera primero el catálogo aprobado.
 
 Una copia nueva del repositorio reconstruye la agenda pública; las instrucciones antiguas de importación/investigación que aparecen más abajo requieren los archivos editoriales locales excluidos de Git. Conserva tu base editorial en tu equipo.
 
@@ -43,7 +47,7 @@ uv run python manage.py cache_event_images --limit 100
 uv run python manage.py collectstatic --noinput
 ```
 
-Estos comandos son preparación fuera de las solicitudes de visitantes. `cache_event_images` genera WebP locales a dos tamaños sin ampliar los originales, con Pillow. Las imágenes de Luma se solicitan a su CDN en tamaños menores; otras fuentes que impiden descargar sus imágenes conservan la URL HTTPS original; la tarjeta recupera la fecha y tipo si falla. `static/event-images/`, `data/event_images.json` y `data/event_image_assets.json` deben viajar con el despliegue. Para nuevas imágenes extraídas en rastreos, vuelve a ejecutar la preparación de miniaturas y `collectstatic` antes de desplegar. No se añadieron tareas periódicas nuevas.
+Estos comandos son preparación fuera de las solicitudes de visitantes. `cache_event_images` genera WebP locales a dos tamaños sin ampliar los originales, con Pillow. Las imágenes de Luma se solicitan a su CDN en tamaños menores; otras fuentes que impiden descargar sus imágenes conservan la URL HTTPS original; la tarjeta recupera la fecha y tipo si falla. Para publicar las miniaturas, incluye `static/event-images/` y `data/event_image_assets.json`. `data/event_images.json` queda en el entorno editorial. Para nuevas imágenes extraídas en rastreos, vuelve a ejecutar la preparación de miniaturas y `collectstatic` antes de desplegar. No se añadieron tareas periódicas nuevas.
 
 Impeccable está instalado para este proyecto en `.agents/skills/impeccable`. El lanzador se ejecuta con `.agents/skills/impeccable/scripts/impeccable` (o con `sh` si pierde el permiso de ejecución al copiarlo). No se activaron hooks automáticos; se ejecutó el detector manual y se complementó con verificación real en navegador. Consulta [docs/FRONTEND.md](docs/FRONTEND.md) para resultados y límites.
 
@@ -64,13 +68,13 @@ Impeccable está instalado para este proyecto en `.agents/skills/impeccable`. El
 - Directorio privado de comunidades/fuentes con evidencia y resultados de rastreo; se exporta fuera de la carpeta pública.
 - La administración web queda suspendida en el modo público; la gestión y la investigación permanecen locales.
 
-## Instalación reproducible en otra máquina
+## Instalación editorial en otra máquina con los archivos de investigación
 
 Necesitas Python 3.12+, uv y PostgreSQL 14+. Docker Compose incluye PostgreSQL 16 y Redis.
 
 ```bash
 cp .env.example .env
-# Editar DATABASE_URL, DJANGO_SECRET_KEY, POSTGRES_PASSWORD y hosts.
+# Sustituye los valores de ejemplo y configura los hosts antes de iniciar el servidor.
 uv sync --frozen --extra ocr
 uv run python manage.py migrate
 uv run python manage.py import_directory

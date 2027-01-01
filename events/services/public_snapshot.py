@@ -15,55 +15,17 @@ from django.utils.dateparse import parse_datetime
 
 from events.models import Community, CrawlRun, Event, Evidence, Source, Sponsor, Topic
 from events.services.private_directory import atomic_private_file
-
-TOPIC_FIELDS = ("id", "name", "slug", "order")
-COMMUNITY_FIELDS = ("id", "name", "slug")
-SOURCE_FIELDS = ("id", "name", "url", "community_id")
-EVENT_FIELDS = (
-    "id",
-    "slug",
-    "community_id",
-    "title",
-    "organizer",
-    "description",
-    "start_date",
-    "end_date",
-    "starts_at",
-    "ends_at",
-    "timezone_name",
-    "image_url",
-    "location",
-    "city",
-    "mode",
-    "status",
-    "registration",
-    "registration_url",
-    "registration_deadline",
-    "published_date",
-    "audience",
-    "price",
-    "price_amount",
-    "price_currency",
-    "price_note",
-    "kind",
-    "level",
-    "language",
-    "format",
-    "requirements",
-    "notes",
-    "verified_at",
+from events.services.public_schema import (
+    COMMUNITY_FIELDS,
+    EVENT_FIELDS,
+    EVIDENCE_FIELDS,
+    SECTIONS,
+    SPONSOR_FIELDS,
+    TOPIC_FIELDS,
+    remove_luma_tracking,
+    validate_public_fields,
 )
-EVIDENCE_FIELDS = ("event_id", "source_id", "url", "checked_at", "live")
-SPONSOR_FIELDS = ("event_id", "name", "url", "evidence_url")
-SECTIONS = {
-    "topics": TOPIC_FIELDS,
-    "communities": COMMUNITY_FIELDS,
-    "sources": SOURCE_FIELDS,
-    "events": (*EVENT_FIELDS, "topics"),
-    "evidence": EVIDENCE_FIELDS,
-    "sponsors": SPONSOR_FIELDS,
-    "aliases": ("id", "slug", "target"),
-}
+
 SNAPSHOT_PATH = settings.BASE_DIR / "data/public_events.json"
 
 
@@ -135,6 +97,7 @@ def publication_data():
         ),
         "aliases": aliases,
     }
+    remove_luma_tracking(payload)
     return json.loads(json.dumps(payload, cls=DjangoJSONEncoder))
 
 
@@ -151,23 +114,11 @@ def export_public_snapshot(path=SNAPSHOT_PATH):
 
 
 def validate_snapshot(data):
-    expected = {"kind", "version", "generated_at", "last_scan_at", *SECTIONS}
-    if (
-        not isinstance(data, dict)
-        or set(data) != expected
-        or data.get("kind") != "venti-public-snapshot"
-        or data.get("version") != 1
-    ):
-        raise ValueError("El archivo no es una exportación pública de Venti versión 1.")
+    validate_public_fields(data)
     ids = {}
     for name, fields in SECTIONS.items():
-        rows = data[name]
-        if not isinstance(rows, list):
-            raise TypeError(f"La sección {name} debe ser una lista.")
         ids[name] = set()
-        for row in rows:
-            if not isinstance(row, dict) or set(row) != set(fields):
-                raise ValueError(f"Campos no permitidos o incompletos en {name}.")
+        for row in data[name]:
             if "id" in fields:
                 pk = row["id"]
                 if type(pk) is not int or pk <= 0 or pk in ids[name]:

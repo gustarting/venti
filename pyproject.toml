@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Radar de eventos tecnológicos del Perú con Django y PostgreSQL"
 requires-python = ">=3.12"
 dependencies = [
- "Django>=5.2,<5.3",
+ "Django>=5.2.20,<5.3",
  "psycopg[binary]>=3.2,<4",
  "requests>=2.32,<3",
  "beautifulsoup4>=4.13,<5",
@@ -13,9 +13,9 @@ dependencies = [
  "whitenoise>=6.9,<7",
  "dj-database-url>=3,<4",
  "gunicorn>=23,<27",
- "pillow>=12,<13",
+ "pillow>=13,<14",
  "scrapling[fetchers]>=0.4.6,<0.5",
- "pypdf>=6,<7",
+ "pypdf>=7.2,<8",
 ]
 [project.optional-dependencies]
 ocr = ["paddleocr>=3.3,<4", "paddlepaddle>=3.2,<4", "pypdfium2>=4.30,<6"]

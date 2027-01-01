@@ -9,6 +9,7 @@ from django.utils.cache import patch_vary_headers
 from django.utils.crypto import salted_hmac
 
 from events.models import RateLimitBucket
+from events.services.browser_security import browser_headers
 from events.services.presence import COOKIE_AGE, COOKIE_NAME, COOKIE_SALT, visitor_id
 
 
@@ -85,11 +86,8 @@ class SecurityHeadersMiddleware:
                     )
         response = self.get_response(request)
         if not request.path.startswith("/admin/"):
-            response["Content-Security-Policy"] = (
-                "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
-            )
-        response["Referrer-Policy"] = "strict-origin-when-cross-origin"
-        response["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+            for name, value in browser_headers().items():
+                response[name] = value
         if request.user.is_authenticated:
             response["Cache-Control"] = "private, no-store"
         return response

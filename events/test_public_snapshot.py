@@ -11,6 +11,7 @@ from django.test import SimpleTestCase, TestCase, override_settings
 from django.utils import timezone
 
 from events.models import Community, CrawlRun, Event, Evidence, Source, Sponsor, Topic
+from events.services.browser_security import browser_headers
 from events.services.public_catalog import catalog
 from events.services.public_snapshot import (
     publication_data,
@@ -18,9 +19,9 @@ from events.services.public_snapshot import (
     restore_public_snapshot,
     validate_snapshot,
 )
-from events.services.static_site import build_static_site
+from events.services.static_site import build_static_site, public_assets
 from scripts.cloudflare_target import production_branch
-from scripts.verificar_github import forbidden
+from scripts.verificar_github import check_public_data, forbidden, has_credential
 
 
 @override_settings(PUBLIC_ACCOUNTS_ENABLED=False, PRESENCE_ENABLED=False)
@@ -120,6 +121,116 @@ class PublicSnapshotTests(TestCase):
             data["aliases"], [{"id": 210, "slug": "python-anterior", "target": 325}]
         )
 
+    def test_public_luma_links_keep_the_event_and_leave_local_evidence_alone(self):
+        link = "https://luma.com/demo?tk=sample&lang=es%2DPE#agenda"
+        Event.objects.filter(pk=self.event.pk).update(registration_url=link)
+        Source.objects.filter(pk=self.source.pk).update(url=link)
+        Evidence.objects.filter(event=self.event).update(url=link)
+        data = publication_data()
+        validate_snapshot(data)
+        for section, field in (
+            ("events", "registration_url"),
+            ("sources", "url"),
+            ("evidence", "url"),
+        ):
+            self.assertEqual(
+                data[section][0][field], "https://luma.com/demo?lang=es%2DPE#agenda"
+            )
+        self.assertEqual(Evidence.objects.get(event=self.event).url, link)
+
+    def test_unsafe_links_are_blocked_without_echoing_their_contents(self):
+        data = publication_data()
+        for section, field, link in (
+            ("events", "registration_url", "javascript:PRIVATE"),
+            ("events", "image_url", "https://user:PRIVATE@example.org/"),
+            ("events", "registration_url", "https://luma.com/demo?tk=PRIVATE"),
+            ("sources", "url", "https://example.org/?access%5Ftoken=PRIVATE"),
+            ("evidence", "url", "http://127.0.0.1/PRIVATE"),
+            ("sponsors", "url", "//example.org/PRIVATE"),
+            ("sponsors", "evidence_url", "https://example.org/#api-key=PRIVATE"),
+        ):
+            with self.subTest(section=section, field=field):
+                changed = copy.deepcopy(data)
+                changed[section][0][field] = link
+                with self.assertRaisesMessage(ValueError, "Enlace público") as error:
+                    validate_snapshot(changed)
+                self.assertNotIn("PRIVATE", str(error.exception))
+                with self.assertRaises(ValueError):
+                    check_public_data("data/public_events.json", json.dumps(changed))
+
+    def test_detail_and_calendar_only_expose_published_targets(self):
+        for suffix in ("", "calendario.ics"):
+            response = self.client.get("/eventos/borrador/" + suffix)
+            self.assertEqual(response.status_code, 404)
+            self.assertNotIn(b"PRIVATE_DRAFT", response.content)
+            self.assertRedirects(
+                self.client.get(self.alias.get_absolute_url() + suffix),
+                self.event.get_absolute_url() + suffix,
+                status_code=301,
+            )
+        Event.objects.filter(pk=self.event.pk).update(is_published=False)
+        for event in (self.alias, self.event):
+            for suffix in ("", "calendario.ics"):
+                self.assertEqual(
+                    self.client.get(event.get_absolute_url() + suffix).status_code, 404
+                )
+        self.assertEqual(catalog()["aliases"], {})
+
+    def test_catalogue_sends_fields_and_keeps_markup_in_the_template(self):
+        title = 'Taller <em>datos</em> & "análisis"'
+        Event.objects.filter(pk=self.event.pk).update(title=title)
+        data = self.client.get("/eventos.json").json()
+        self.assertEqual(data["version"], 2)
+        [row] = data["events"]
+        self.assertEqual(row["title"], title)
+        self.assertEqual(row["url"], self.event.get_absolute_url())
+        self.assertNotIn("card", row)
+        self.assertEqual(row["display"]["tags"], ["Software"])
+        self.assertTrue(row["display"]["can_register"])
+        self.assertContains(
+            self.client.get("/guardados/"), '<template id="catalogue-card">'
+        )
+        detail = self.client.get(row["url"])
+        self.assertContains(detail, "&lt;em&gt;datos&lt;/em&gt;")
+        self.assertNotContains(detail, "<em>datos</em>")
+
+    def test_local_html_calendar_and_catalogue_omit_unapproved_urls(self):
+        invalid = "https://example.org/event?token=PRIVATE_VALUE"
+        Event.objects.filter(pk=self.event.pk).update(registration_url=invalid)
+        Evidence.objects.filter(event=self.event).update(url=invalid)
+        Sponsor.objects.filter(event=self.event).update(evidence_url=invalid)
+        for path in (
+            "/",
+            self.event.get_absolute_url(),
+            self.event.get_absolute_url() + "calendario.ics",
+            "/eventos.json",
+        ):
+            self.assertNotContains(self.client.get(path), "PRIVATE_VALUE")
+        self.assertEqual(catalog()["events"][0]["registration_url"], "")
+
+    def test_browser_controls_separate_local_and_public_origins(self):
+        local = self.client.get("/")
+        self.assertNotIn("Strict-Transport-Security", local.headers)
+        self.assertNotIn("googletagmanager", local["Content-Security-Policy"])
+        headers = browser_headers(
+            pages=True,
+            analytics=True,
+            images=["https://cdn.example.org/banner.png", "/static/example.webp"],
+        )
+        self.assertEqual(headers["Strict-Transport-Security"], "max-age=31536000")
+        self.assertIn("https://cdn.example.org", headers["Content-Security-Policy"])
+        for source in (headers, local.headers):
+            self.assertEqual(source["Referrer-Policy"], "no-referrer")
+            self.assertEqual(source["X-Frame-Options"], "DENY")
+            self.assertEqual(source["X-Content-Type-Options"], "nosniff")
+            for directive in (
+                "base-uri 'none'",
+                "script-src-attr 'none'",
+                "frame-ancestors 'none'",
+            ):
+                self.assertIn(directive, source["Content-Security-Policy"])
+            self.assertNotIn("unsafe-inline", source["Content-Security-Policy"])
+
     def test_search_suggestions_only_index_upcoming_public_events(self):
         response = self.client.get("/busqueda.json")
         self.assertEqual(response.status_code, 200)
@@ -161,6 +272,20 @@ class PublicSnapshotTests(TestCase):
                 Path(root) / "site", refresh_private=False, persist_config=False
             )
             directory = Path(result["directory"])
+            self.assertIn(
+                '<template id="catalogue-card">', (directory / "index.html").read_text()
+            )
+            headers = (directory / "_headers").read_text()
+            self.assertIn("/static/*\n  Cache-Control: public, max-age=3600", headers)
+            self.assertNotIn("Cache-Control", headers.split("/static/*")[0])
+            self.assertIn("Strict-Transport-Security: max-age=31536000", headers)
+            self.assertIn("frame-ancestors 'none'", headers)
+            self.assertTrue(
+                all(len(line.encode()) <= 2000 for line in headers.splitlines())
+            )
+            self.assertNotIn(
+                "innerHTML", (directory / "static/catalogue.js").read_text()
+            )
             self.assertEqual(
                 json.loads((directory / "busqueda.json").read_text()),
                 self.client.get("/busqueda.json").json(),
@@ -225,6 +350,10 @@ class PublicSnapshotTests(TestCase):
         with_private_field["communities"][0]["research_notes"] = ["PRIVATE"]
         with self.assertRaisesMessage(ValueError, "Campos no permitidos"):
             validate_snapshot(with_private_field)
+        nested = copy.deepcopy(data)
+        nested["events"][0]["notes"] = {"research": "PRIVATE"}
+        with self.assertRaisesMessage(ValueError, "Datos anidados"):
+            validate_snapshot(nested)
         data["events"][0]["community_id"] = 999999
         self.clear_editorial_fixture()
         with (
@@ -237,6 +366,59 @@ class PublicSnapshotTests(TestCase):
 
 
 class GitIndexPrivacyTests(SimpleTestCase):
+    def test_only_reviewed_static_files_and_manifest_images_can_ship(self):
+        with (
+            tempfile.TemporaryDirectory() as root,
+            override_settings(BASE_DIR=Path(root)),
+        ):
+            (Path(root) / "data").mkdir()
+            image = "b" * 20
+            (Path(root) / "data/event_image_assets.json").write_text(
+                json.dumps({image: [{"width": 480, "height": 230, "bytes": 123}]})
+            )
+            assets = public_assets()
+            self.assertIn(f"event-images/{image}-480.webp", assets)
+            self.assertIn("catalogue.js", assets)
+            for unexpected in (
+                "debug.json",
+                "test.png",
+                "presence.js",
+                f"event-images/{image}-960.webp",
+            ):
+                self.assertNotIn(unexpected, assets)
+
+    def test_literal_credentials_and_private_manifest_fields_are_rejected(self):
+        for key in (
+            b"CLOUDFLARE_API_TOKEN",
+            b"POSTGRES_PASSWORD",
+            b"DJANGO_SECRET_KEY",
+        ):
+            self.assertTrue(has_credential(key + b"='sample-value'"))
+        self.assertTrue(
+            has_credential(b"DATABASE_URL=postgresql://user:example@localhost/db")
+        )
+        self.assertFalse(
+            has_credential(
+                b"  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}"
+            )
+        )
+        self.assertFalse(
+            has_credential(b"DJANGO_SECRET_KEY=replace-with-a-long-random-secret")
+        )
+        with self.assertRaises(ValueError):
+            check_public_data(
+                "data/public_site.json",
+                json.dumps(
+                    {
+                        "site_url": "https://example.org",
+                        "ga4_measurement_id": "",
+                        "secret": "PRIVATE",
+                    }
+                ),
+            )
+        with self.assertRaises(ValueError):
+            check_public_data("data/event_image_assets.json", '{"private": []}')
+
     def test_public_code_and_approved_data_are_allowed(self):
         for name in (
             ".env.example",
@@ -255,6 +437,18 @@ class GitIndexPrivacyTests(SimpleTestCase):
         for name in (
             ".env",
             ".env.local",
+            "app/.env.example",
+            ".dev.vars",
+            "cloudflare/.dev.vars.production",
+            ".ssh/id_ed25519",
+            "private-key.p12",
+            "docs/INVESTIGACION_LOCAL.md",
+            "docs/preview-communities.png",
+            "designs/preview.html",
+            "backup.sql.gz",
+            "db.sqlite3-wal",
+            "session.har",
+            "server.log",
             "private/comunidades.html",
             "private/comunidades.md",
             ".runtime/pgdata/postgresql.conf",

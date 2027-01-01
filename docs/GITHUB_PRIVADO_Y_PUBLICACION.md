@@ -1,153 +1,77 @@
-# Venti: GitHub privado y publicación automática en Cloudflare Pages
+# Venti en GitHub y Cloudflare Pages
 
-Actualizado el 7 de noviembre de 2026. Usaremos **Cloudflare Pages**, con una
-dirección corta `nombre.pages.dev`, según tu elección.
+La [agenda pública](https://conectame.pages.dev/) se reconstruye desde el catálogo
+versionado. La visibilidad del código en GitHub y el acceso a la web se controlan
+por separado. Las instrucciones sobre Pages de los apartados 5 y 6 son para
+el mantenimiento del despliegue original.
 
-Nombre propuesto: **`perueventos`**. La dirección sería
-`https://perueventos.pages.dev` si Cloudflare la asigna exactamente así. El nombre
-no está reservado ni su disponibilidad confirmada: guarda la dirección real que
-muestre Cloudflare, que puede incluir un sufijo si el nombre ya está ocupado.
+## 1. Generar una vista previa desde una copia pública
 
-Tu repositorio es [gustarting/venti](https://github.com/gustarting/venti).
-La publicación anterior en `wandering-bonus-d16a.lifelong-learning-why.workers.dev`
-es un Worker separado. Para obtener `pages.dev`, crearemos un proyecto **Pages**.
+Puedes construir el sitio en tu propio fork sin configurar secretos de Cloudflare
+ni descargar la investigación editorial.
 
-El recorrido de esta guía es:
-
-`Cambio local → commit → push a GitHub → pruebas y generación → Cloudflare Pages`
-
-GitHub conserva el código y ejecuta la automatización. Cloudflare sirve los
-archivos públicos. Tu base editorial, investigación, SearXNG, Scrapling y PaddleOCR
-siguen en tu equipo. La copia publicada funciona con tu computadora apagada.
-
-**Si ya subiste el repositorio, empieza en el paso 4. No repitas `git init` ni
-`gh repo create`.** Los pasos 1–3 quedan como referencia para una instalación nueva.
-
-El workflow existente, `.github/workflows/publicar.yml`, **ya publica en Pages**.
-Lo conectaremos mediante **Direct Upload + GitHub Actions**. Así aprovechamos la
-generación de Venti con PostgreSQL temporal que ya está preparada. No tienes que
-crear un programa Worker ni copiar el bloque de publicación Workers de la guía
-anterior. La actualización de este documento no crea el proyecto ni lo despliega.
-
-Orden para continuar: **4: revisar Actions → 5: crear Pages y guardar su URL →
-6: configurar credenciales y activar la publicación**. Los pasos 7–8 explican
-cómo publicar tus siguientes cambios de diseño y eventos.
-
-## 1. Una terminal: Ubuntu/WSL
-
-Todos los comandos de esta guía se ejecutan en Ubuntu/WSL. Puedes dejar abiertas
-las terminales de Venti y de búsquedas; usa otra terminal para Git. El primer paso
-requiere tu base de Venti iniciada, igual que la exportación anterior.
+1. Crea el fork en GitHub y habilita Actions en tu copia tras revisar el flujo.
+2. Selecciona **Actions → Preparar y publicar Venti → Run workflow** sobre `main`.
+3. Espera a que termine **Verificar y generar la web**. El trabajo de Cloudflare
+   está limitado a `gustarting/venti` y se omite en el fork.
+4. Descarga el artefacto `venti-web` y extrae el `dist.zip` que contiene.
+   Descomprime ese segundo ZIP en una carpeta vacía llamada `dist`.
+5. Desde la carpeta que contiene `dist` inicia un servidor local.
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+```
+
+Abre [la vista previa](http://localhost:8080/). Usa Ctrl+C para detenerla.
+Las rutas y encabezados específicos de Pages se aplican al desplegar en Cloudflare.
+
+## 2. Preparar datos desde la instalación editorial
+
+Solo la instalación editorial dispone de PostgreSQL local y de los archivos de
+investigación. Desde su raíz, con la base iniciada, ejecuta el siguiente comando.
+
+```bash
 ./scripts/preparar_github.sh
 ```
 
-Se actualizan tres salidas:
+El script actualiza `data/public_events.json` y la vista previa `dist/` y `dist.zip`.
+El directorio de comunidades queda en `private/`. Los IDs, los eventos históricos
+y las redirecciones de duplicados mantienen los enlaces de las agendas guardadas.
+Los borradores, los perfiles, las cuentas y los documentos de investigación se
+excluyen. Revisa los textos y los enlaces antes de enviarlos.
 
-- `data/public_events.json`: eventos aprobados y los datos que ya se muestran al público.
-- `dist/` y `dist.zip`: vista previa y paquete público.
-- `private/comunidades.html` y `.md`: directorio del propietario, fuera de Git y de la web.
+## 3. Comprobar la publicación
 
-El snapshot conserva los IDs y las rutas de eventos para mantener los guardados.
-Incluye eventos históricos para que las agendas guardadas puedan seguir leyéndolos.
-También conserva los alias de duplicados, los temas, patrocinadores y evidencias
-que aparecen en las fichas. Excluye borradores, cuentas, contactos privados,
-perfiles del directorio, investigación y texto original extraído.
-
-## 2. Iniciar Git solo en la carpeta de la aplicación
-
-```bash
-cd /home/gustarting/venti/peru_eventos
-git init -b main
-```
-
-Configura el nombre y correo que aparecerán en tus commits. Introduce tus datos
-cuando cada comando los solicite; puedes usar el correo privado de GitHub de
-Settings → Emails si lo prefieres.
+Lee [SECURITY.md](../SECURITY.md). Selecciona con `git add --` únicamente los
+archivos que corresponden al cambio. El siguiente control verifica el contenido
+preparado, incluidos los tres JSON permitidos. Si cambias un archivo después,
+vuelve a seleccionarlo.
 
 ```bash
-read -r -p "Nombre para tus commits: " VENTI_GIT_NOMBRE
-read -r -p "Correo para tus commits: " VENTI_GIT_CORREO
-git config --local user.name "$VENTI_GIT_NOMBRE"
-git config --local user.email "$VENTI_GIT_CORREO"
+python3 scripts/verificar_github.py
 ```
 
-Selecciona los archivos y comprueba qué vas a subir:
+En Ubuntu o WSL x86-64 revisa las reglas de Actions y después ejecuta el análisis de secretos.
 
 ```bash
-git add .
-.venv/bin/python scripts/verificar_github.py
-git status --short
+bash scripts/verificar_flujos.sh
 ```
-
-El comprobador debe terminar con `Índice revisado`. Si detecta archivos privados,
-se detiene y muestra únicamente sus nombres. `.gitignore` excluye `.env`, bases,
-`.runtime`, `private`, entornos, el ZIP generado y los archivos de investigación.
-Los datos permitidos en `data/` son únicamente `public_events.json`,
-`public_site.json` y el manifiesto público de miniaturas `event_image_assets.json`.
-
-Guarda la primera versión:
 
 ```bash
-git commit -m "Prepara Venti y publicación automática"
+bash scripts/verificar_secretos.sh
 ```
 
-## 3. Entrar a GitHub y crear el repositorio privado
-
-```bash
-gh auth login --hostname github.com --git-protocol https --web --scopes workflow
-gh auth setup-git
-```
-
-El programa mostrará un código e instrucciones para autorizarlo en el navegador.
-Completa ese proceso con tu cuenta. El permiso `workflow` permite subir el archivo
-de automatización incluido en `.github/workflows/`.
-
-Si el repositorio todavía no existe, ejecuta:
-
-```bash
-gh repo create venti --private --source=. --remote=origin --push
-gh repo view --json nameWithOwner,isPrivate,url
-```
-
-El último comando debe indicar `isPrivate: true`. Si ya tienes otro repositorio
-llamado `venti`, usa otro nombre en el comando de creación, por ejemplo
-`venti-eventos`. No actives GitHub Pages: el alojamiento estará en Cloudflare.
-
-Abre tu repositorio:
-
-```bash
-gh repo view --web
-```
-
-### Si ya creaste un repositorio vacío en la web de GitHub
-
-En lugar de `gh repo create`, usa este bloque. El repositorio debe estar vacío y
-ser privado; evita inicializarlo en GitHub con README o licencia porque ya tienes
-una primera versión local.
-
-```bash
-read -r -p "URL de tu repositorio privado: " VENTI_GITHUB_URL
-git remote add origin "$VENTI_GITHUB_URL"
-gh repo view --json nameWithOwner,isPrivate,url
-```
-
-Comprueba `isPrivate: true` antes de ejecutar:
-
-```bash
-git push -u origin main
-```
-
-Si ya existe `origin`, consulta `git remote -v` y usa el remoto correcto; no borres
-historial ni uses `--force` para resolver un repositorio que ya tenía contenido.
+Revisa `git diff --cached` antes del commit. Comprueba la rama y el destino con
+`git status -sb` y `git remote -v`. Las propuestas dirigidas a `main` solo ejecutan
+controles y pruebas. El flujo genera un artefacto en las ejecuciones manuales y
+los envíos a `main`. El repositorio original puede actualizar la web en esos dos
+casos cuando la publicación está configurada.
 
 ## 4. Revisar la generación en GitHub Actions
 
 **Dónde: navegador, en GitHub.** Ya tienes el repositorio: empieza aquí.
 
-  1. Abre [gustarting/venti](https://github.com/gustarting/venti).
+1. Abre [gustarting/venti](https://github.com/gustarting/venti).
 2. Pulsa **Actions** en la barra superior del repositorio.
 3. En la columna izquierda, elige **Preparar y publicar Venti**.
 4. Abre la ejecución más reciente.
@@ -183,12 +107,12 @@ Usa el ZIP de una ejecución correcta de `main`, para publicar la versión previ
 También puedes generarlo desde Ubuntu/WSL, con tu base local iniciada:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/preparar_github.sh
 ```
 
 El archivo que produce está en
-`/home/gustarting/venti/peru_eventos/dist.zip`.
+`~/venti/peru_eventos/dist.zip`.
 
 ## 5. Crear el proyecto Pages y guardar la dirección corta
 
@@ -258,7 +182,7 @@ URL HTTPS de producción cuando se solicite, por ejemplo
 `https://perueventos.pages.dev`. Usa la que recibiste realmente en el paso 5.2.
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 read -r -p "URL HTTPS de producción de tu proyecto Pages: " VENTI_PAGES_URL
 .venv/bin/python manage.py export_site --site-url "$VENTI_PAGES_URL"
 git diff -- data/public_site.json
@@ -274,7 +198,9 @@ Para subir la configuración y esta guía:
 
 ```bash
 git add data/public_site.json docs/GITHUB_PRIVADO_Y_PUBLICACION.md
-.venv/bin/python scripts/verificar_github.py
+python3 scripts/verificar_github.py
+bash scripts/verificar_flujos.sh
+bash scripts/verificar_secretos.sh
 git diff --cached --stat
 git commit -m "Documenta Cloudflare Pages y configura la URL pública"
 git push
@@ -310,7 +236,7 @@ activar la publicación. Cambiar solo los secretos no convierte un workflow Work
 3. Consérvalo para introducirlo en GitHub en el paso 6.3.
 
 **Por qué:** identifica la cuenta propietaria. No es el nombre del proyecto,
-`lifelong-learning-why`, tu dirección de correo ni un Zone ID. Para esta publicación
+tu dirección de correo ni un Zone ID. Para esta publicación
 no necesitas añadir un dominio a tu cuenta.
 
 Ayuda oficial: [encontrar el Account ID](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/).
@@ -329,7 +255,7 @@ Ayuda oficial: [encontrar el Account ID](https://developers.cloudflare.com/funda
 
 **Por qué:** autorizas a GitHub a actualizar Pages dentro de esa cuenta. Ese permiso
 no se limita a un único proyecto Pages; limita la cuenta elegida y conserva el
-repositorio accesible solo a personas de confianza. No hace falta usar la Global
+permiso de escritura en GitHub limitado a quienes mantienen el proyecto. No hace falta usar la Global
 API Key ni dar permisos de DNS o de administración de Workers.
 
 Si ya habías creado un token solo para Workers, crea este token de Pages o ajusta
@@ -337,28 +263,26 @@ su permiso. No añadas las credenciales al código, a `.env.example` ni al chat.
 
 Referencia: [credenciales para publicar Pages desde GitHub Actions](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
 
-### 6.3. Guardar dos secretos en tu repositorio privado
+### 6.3. Configurar el entorno de publicación
 
-**Dónde: navegador, GitHub.**
-
-1. Abre [gustarting/venti](https://github.com/gustarting/venti).
-2. Pulsa **Settings** del repositorio, en su barra superior.
-3. En el menú izquierdo, abre **Secrets and variables → Actions**.
-4. En la pestaña **Secrets**, pulsa **New repository secret**.
-5. Introduce **Name** y **Secret** con los datos de la primera fila y pulsa **Add secret**.
-6. Repite para la segunda fila. Si ya existen, actualiza sus valores.
+En GitHub abre **Settings → Environments → production**. Si aún no existe,
+créalo con ese nombre. En **Deployment branches and tags** elige ramas y etiquetas
+seleccionadas y autoriza únicamente la **rama** `main`. Añade los dos secretos
+en **Environment secrets**.
 
 | Name: nombre exacto | Secret: valor |
 | --- | --- |
 | `CLOUDFLARE_ACCOUNT_ID` | Account ID de 32 caracteres, copiado en 6.1 |
 | `CLOUDFLARE_API_TOKEN` | Valor del token de Pages creado en 6.2 |
 
-Estos son los ajustes **del repositorio**, no los de tu perfil personal de GitHub.
-Los secretos quedan fuera de los archivos y el workflow los recibe al publicar.
+Si migras desde secretos de repositorio, verifica un despliegue con los valores
+del entorno y después retira los duplicados de ámbito general. Conserva la variable
+del proyecto en el repositorio para que GitHub pueda evaluar la condición del trabajo.
+Consulta la [guía oficial de entornos](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
 
 ### 6.4. Crear la variable con el nombre del proyecto
 
-En la misma pantalla **Secrets and variables → Actions**:
+En **Settings → Secrets and variables → Actions** del repositorio:
 
 1. Cambia a la pestaña **Variables**.
 2. Pulsa **New repository variable**.
@@ -390,7 +314,7 @@ GitHub comprueba y genera el sitio, pero omite la publicación.
 También puedes iniciar y consultar la ejecución en Ubuntu/WSL:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 gh workflow run publicar.yml --ref main
 gh run list --workflow publicar.yml --limit 5
 ```
@@ -435,15 +359,17 @@ almacenamiento del navegador de un dominio a otro.
 
 **Dónde: tu editor y una terminal Ubuntu/WSL.** Una vez completado el paso 6:
 
-1. Modifica, por ejemplo, `/home/gustarting/venti/peru_eventos/templates/events/home.html`.
+1. Modifica, por ejemplo, `~/venti/peru_eventos/templates/events/home.html`.
 2. Revisa el cambio en tu aplicación local.
 3. Ejecuta:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 git diff -- templates/events/home.html
 git add templates/events/home.html
-.venv/bin/python scripts/verificar_github.py
+python3 scripts/verificar_github.py
+bash scripts/verificar_flujos.sh
+bash scripts/verificar_secretos.sh
 git diff --cached --stat
 git commit -m "Mejora la portada de Venti"
 git push
@@ -451,7 +377,7 @@ git push
 
 4. Comprueba Actions y abre la dirección Pages cuando ambas tareas estén verdes.
 
-Si también cambiaste `/home/gustarting/venti/peru_eventos/static/app.css`, inclúyelo
+Si también cambiaste `~/venti/peru_eventos/static/app.css`, inclúyelo
 en `git add`. Selecciona solo los archivos de ese cambio y revisa el contenido
 preparado con `git diff --cached` antes de guardar el commit.
 
@@ -471,10 +397,12 @@ locales, revísalos y guárdalos primero; no uses `--force` ni borres trabajo pa
 Después de importar o modificar eventos en tu base:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/preparar_github.sh
 git add data/public_events.json data/public_site.json data/event_image_assets.json static/event-images/
-.venv/bin/python scripts/verificar_github.py
+python3 scripts/verificar_github.py
+bash scripts/verificar_flujos.sh
+bash scripts/verificar_secretos.sh
 git diff --cached --stat
 git commit -m "Actualiza los eventos publicados"
 git push
@@ -518,11 +446,13 @@ Cuando tengas tu ID real `G-…`, configura la URL Pages como dirección del flu
 en Google Analytics. En Ubuntu/WSL:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 read -r -p "ID real de medición de Google Analytics, G-…: " VENTI_GA4_ID
 .venv/bin/python manage.py export_site --ga4-id "$VENTI_GA4_ID"
 git add data/public_site.json
-.venv/bin/python scripts/verificar_github.py
+python3 scripts/verificar_github.py
+bash scripts/verificar_flujos.sh
+bash scripts/verificar_secretos.sh
 git commit -m "Conecta Google Analytics 4"
 git push
 ```
@@ -532,15 +462,15 @@ se controla con tu cuenta de Google. Configura la medición preparada por Venti
 una sola vez; no añadas además otro código de GA4 o Tag Manager para la misma
 propiedad sin revisar qué se está enviando.
 
-### Código privado frente a web pública
+### Información editorial y archivos públicos
 
-GitHub puede mantener el repositorio privado y Cloudflare entregar la web al público.
+La historia de Git y los registros de Actions quedan visibles cuando el repositorio es público.
 Los visitantes pueden ver los archivos y datos públicos que recibe su navegador.
 Por eso la exportación excluye `.env`, cuentas, investigación y el directorio privado.
 
 Las comunidades del propietario siguen en
-`/home/gustarting/venti/peru_eventos/private/comunidades.html` y
-`/home/gustarting/venti/peru_eventos/private/comunidades.md`, fuera de Git y de la
+`~/venti/peru_eventos/private/comunidades.html` y
+`~/venti/peru_eventos/private/comunidades.md`, fuera de Git y de la
 exportación. Se actualizan mediante tus comandos locales. Ocultar un enlace o
 poner una regla en `robots.txt` no convertiría un archivo publicado en privado.
 
@@ -570,7 +500,7 @@ GitHub Actions tiene una cuota independiente en repositorios privados: revisa
 ### Consultar el resultado
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 gh run list --workflow publicar.yml --limit 5
 ```
 

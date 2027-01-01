@@ -6,7 +6,7 @@ La guía completa para publicar y ver estadísticas privadas está en
 ## Terminal 1 · gestionar el catálogo en Ubuntu/WSL
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/dev.sh
 ```
 
@@ -17,7 +17,7 @@ La comunidad y sus fuentes se conservan en la base local, con exportación priva
 ## Terminal 2 · buscador para tus actualizaciones
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/search.sh
 ```
 
@@ -30,7 +30,7 @@ publicar eventos sin fecha o datos suficientes.
 Buscar, revisar y preparar el ZIP:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 ./scripts/preparar_publicacion.sh --actualizar
 ```
 
@@ -56,7 +56,7 @@ versión publicada, aunque tu computadora esté apagada.
 En otra terminal:
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 

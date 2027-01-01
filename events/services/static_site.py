@@ -18,6 +18,7 @@ from django.utils import timezone
 
 from events import views
 from events.models import CrawlRun, Event
+from events.services.browser_security import pages_headers
 from events.services.private_directory import (
     atomic_private_file,
     export_private_directory,
@@ -25,6 +26,39 @@ from events.services.private_directory import (
 from events.services.public_catalog import catalog
 
 MARKER = "venti-build.json"
+PUBLIC_ASSETS = {
+    "analytics.js",
+    "app.css",
+    "app.js",
+    "brand.svg",
+    "catalogue.js",
+    "icons.svg",
+    "saved.js",
+    "fonts/fonts.css",
+    "fonts/sora-OFL.txt",
+    "fonts/sora-latin-ext.woff2",
+    "fonts/sora-latin.woff2",
+    "fonts/source-sans-3-latin-ext.woff2",
+    "fonts/source-sans-3-latin.woff2",
+    "fonts/sources.json",
+    "fonts/sourcesans3-OFL.txt",
+}
+
+
+def public_assets():
+    # A diagnostic JSON file or screenshot left in static/ must never ship by accident.
+    manifest = settings.BASE_DIR / "data/event_image_assets.json"
+    assets = PUBLIC_ASSETS.copy()
+    if manifest.exists():
+        for key, sizes in json.loads(manifest.read_text()).items():
+            if not re.fullmatch(r"[a-f0-9]{20}", key):
+                raise ValueError("Identificador de miniatura no válido.")
+            for size in sizes:
+                width = size["width"]
+                if type(width) is not int or width < 1:
+                    raise ValueError("Ancho de miniatura no válido.")
+                assets.add(f"event-images/{key}-{width}.webp")
+    return assets
 
 
 def public_config(site_url=None, ga4_id=None, persist=True):
@@ -136,7 +170,10 @@ def build_static_site(
             STORAGES=storage,
         ):
             write("index.html", views.home(request("/")).content.decode())
-            write("busqueda.json", views.search_suggestions(request("/busqueda.json")).content.decode())
+            write(
+                "busqueda.json",
+                views.search_suggestions(request("/busqueda.json")).content.decode(),
+            )
             write(
                 "guardados/index.html",
                 views.saved(request("/guardados/")).content.decode(),
@@ -166,41 +203,16 @@ def build_static_site(
                 )
                 routes.append(path)
             source_static = settings.BASE_DIR / "static"
+            assets = public_assets()
             for file in source_static.rglob("*"):
                 if file.is_symlink():
                     raise ValueError("No se publican enlaces simbólicos desde static.")
-                if file.is_file() and file.suffix.lower() in {
-                    ".js",
-                    ".css",
-                    ".woff2",
-                    ".woff",
-                    ".svg",
-                    ".png",
-                    ".jpg",
-                    ".jpeg",
-                    ".webp",
-                    ".ico",
-                    ".txt",
-                    ".json",
-                }:
-                    relative = file.relative_to(source_static)
-                    # Presence is paused; there is no backend or identity cookie.
-                    if relative.name in {"presence.js", "presence.css"}:
-                        continue
+                relative = file.relative_to(source_static)
+                if file.is_file() and relative.as_posix() in assets:
                     destination = temporary / "static" / relative
                     destination.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(file, destination)
-            directives = "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com"
-            if config["ga4_measurement_id"]:
-                directives += " https://www.googletagmanager.com"
-            directives += "; style-src 'self'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com"
-            if config["ga4_measurement_id"]:
-                directives += " https://*.google-analytics.com https://*.google.com https://www.googletagmanager.com"
-            directives += "; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
-            write(
-                "_headers",
-                f"/*\n  Content-Security-Policy: {directives}\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Cache-Control: public, max-age=0, must-revalidate\n/static/*\n  Cache-Control: public, max-age=3600\n/eventos.json\n  Cache-Control: public, max-age=0, must-revalidate\n",
-            )
+            write("_headers", pages_headers(data, bool(config["ga4_measurement_id"])))
             redirects = [
                 f"{event.get_absolute_url()} {event.superseded_by.get_absolute_url()} 301"
                 for event in Event.objects.filter(

@@ -20,6 +20,23 @@
   };
   const dateNumber = value => Date.parse(`${value}T00:00:00Z`) / 86400000;
   const dayString = number => new Date(number * 86400000).toISOString().slice(0, 10);
+  const eventPath = value => typeof value === 'string' && /^\/eventos\/[a-zA-Z0-9_-]+\/$/.test(value);
+  const httpsLink = value => {
+    if (typeof value !== 'string' || !/^https:\/\//i.test(value) || /[\s\\]/.test(value)) return false;
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && !url.username && !url.password && !url.port;
+    } catch { return false; }
+  };
+  const imageLink = value => typeof value === 'string' &&
+    (/^\/static\/event-images\/[\da-f]+-\d+(?:\.[\da-f]+)?\.webp$/.test(value) || httpsLink(value));
+  const fetchJSON = async path => {
+    const response = await fetch(path, { mode: 'same-origin', redirect: 'error', credentials: 'omit' });
+    if (!response.ok || !/^application\/json\b/i.test(response.headers.get('Content-Type') || '')) {
+      throw new Error('Respuesta de catálogo inválida');
+    }
+    return response.json();
+  };
   const today = () => {
     const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Lima', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
     const get = type => parts.find(part => part.type === type).value;
@@ -140,13 +157,9 @@
       input.setAttribute('aria-expanded', 'true');
     };
     // Fetch once, independently of the much larger catalogue of event cards.
-    fetch(list.dataset.url)
-      .then(response => {
-        if (!response.ok) throw new Error('suggestions');
-        return response.json();
-      })
+    fetchJSON(list.dataset.url)
       .then(items => {
-        index = items.map((item, i) => {
+        index = items.filter(item => eventPath(item?.url)).map((item, i) => {
           const link = element('a', 'suggestion');
           link.href = item.url;
           link.id = `suggestion-${i}`;
@@ -205,39 +218,87 @@
   let pending;
   const load = () => {
     if (dataset) return Promise.resolve(dataset);
-    if (!pending) pending = fetch(document.body.dataset.catalogUrl, { credentials: 'same-origin' })
-      .then(response => { if (!response.ok) throw new Error('catalog'); return response.json(); })
+    if (!pending) pending = fetchJSON(document.body.dataset.catalogUrl)
       .then(data => {
-        if (data.version !== 1 || !Array.isArray(data.events)) throw new Error('catalog');
+        if (data.version !== 2 || !Array.isArray(data.events)) throw new Error('catalog');
+        data.events = data.events.filter(item => eventPath(item?.url) &&
+          /^[1-9]\d{0,14}$/.test(item.id) && Array.isArray(item.display?.tags));
         dataset = data;
         return data;
       }).catch(error => { pending = undefined; throw error; });
     return pending;
   };
   const decorate = (item, agenda = false) => {
-    const template = document.createElement('template');
-    // This HTML is escaped by Django and comes from our same-origin public
-    // catalogue. Query strings and browser storage never supply markup.
-    template.innerHTML = item.card;
-    const card = template.content.querySelector('.event-card');
+    // Clone the same template Django uses for the server-rendered agenda.
+    const card = document.getElementById('catalogue-card').content.firstElementChild.cloneNode(true);
+    const display = item.display;
+    card.dataset.eventId = item.id;
+    const media = card.querySelector('.event-media');
+    media.dataset.kind = item.kind;
+    const icon = media.querySelector('.media-fallback use');
+    const symbol = item.kind === 'other' || !/^[a-z_]+$/.test(item.kind) ? 'calendar' : 'kind-' + item.kind;
+    icon.setAttribute('href', icon.getAttribute('href').split('#')[0] + '#' + symbol);
+    const kind = media.querySelector('.poster-kind');
+    if (item.kind === 'other') kind.remove();
+    else kind.textContent = display.kind;
+    const image = media.querySelector('img');
+    if (imageLink(display.image)) {
+      media.classList.add('has-image');
+      if (display.srcset && display.srcset.split(/,\s+/).every(candidate => {
+        const match = candidate.match(/^(\S+) (\d+)w$/);
+        return match && imageLink(match[1]);
+      })) {
+        image.sizes = '(max-width: 560px) calc(100vw - 40px), (max-width: 900px) calc((100vw - 72px) / 2), 400px';
+        image.srcset = display.srcset;
+      }
+      image.src = display.image;
+    } else image.remove();
+    const mode = media.querySelector('.media-mode');
+    const [pin, globe] = mode.querySelectorAll('svg');
+    if (item.mode === 'online') pin.remove();
+    else if (item.mode !== 'hybrid') globe.remove();
+    mode.append(display.mode);
+    const time = card.querySelector('time');
+    time.dateTime = item.start;
+    time.textContent = display.date;
+    const bookmark = card.querySelector('[data-save-event]');
+    bookmark.dataset.saveEvent = item.id;
+    bookmark.dataset.eventTitle = item.title;
+    bookmark.setAttribute('aria-label', `Guardar ${item.title} en mi agenda`);
+    const title = card.querySelector('.card-title-link');
+    title.href = item.url;
+    title.textContent = item.title;
+    card.querySelector('.organizer').textContent = display.organizer;
+    if (item.mode === 'online') card.querySelector('.card-meta').remove();
+    else card.querySelector('.card-meta span').textContent = display.location;
+    card.querySelector('.card-tags').replaceChildren(...display.tags.map(tag => element('span', 'tag', tag)));
+    const price = card.querySelector('.price');
+    price.textContent = display.price;
+    price.classList.toggle('free', item.price === 'free');
+    const register = card.querySelector('.card-register');
+    if (display.can_register && httpsLink(item.registration_url)) {
+      register.href = item.registration_url;
+      const label = display.open ? 'Inscribirme' : 'Ver convocatoria';
+      register.replaceChildren(label + ' ', register.querySelector('svg'));
+      register.setAttribute('aria-label', `${label} ${display.open ? 'en' : 'de'} ${item.title} (abre el sitio del organizador)`);
+    } else register.remove();
     const day = today();
     const status = card.querySelector('.card-status');
     const live = card.querySelector('[data-live-day]');
     const happening = !['cancelled', 'postponed'].includes(item.status) && item.start <= day && item.end >= day;
     if (live) { live.hidden = !happening; live.textContent = item.start < day ? 'En curso' : 'Hoy'; }
     if (status) {
+      if (display.range) {
+        const range = element('span', 'pill event-date-range', display.range);
+        range.title = display.range_hint;
+        status.prepend(range);
+      }
+      if (item.status === 'tentative') status.append(element('span', 'pill yellow', 'Fecha tentativa'));
+      if (display.registration) status.append(element('span', 'pill yellow', display.registration));
       if (item.status === 'cancelled') status.append(element('span', 'pill red', 'Cancelado'));
       else if (item.status === 'postponed') status.append(element('span', 'pill yellow', 'Reprogramado / por confirmar'));
       else if (agenda && item.end < day) status.append(element('span', 'pill neutral', 'Finalizado'));
       status.hidden = [...status.children].every(child => child.hidden);
-    }
-    if (agenda) {
-      const heading = card.querySelector('h4');
-      if (heading) {
-        const replacement = element('h2');
-        replacement.append(...heading.childNodes);
-        heading.replaceWith(replacement);
-      }
     }
     return card;
   };
@@ -362,7 +423,7 @@
       }
       results.replaceChildren();
       const now = Date.now();
-      const closing = matches.filter(item => item.registration_deadline && Date.parse(item.registration_deadline) >= now && Date.parse(item.registration_deadline) < now + 7 * 86400000)
+      const closing = matches.filter(item => httpsLink(item.registration_url) && item.registration_deadline && Date.parse(item.registration_deadline) >= now && Date.parse(item.registration_deadline) < now + 7 * 86400000)
         .sort((a, b) => a.registration_deadline.localeCompare(b.registration_deadline)).slice(0, 3);
       if (closing.length) {
         const panel = element('div', 'closing-panel');

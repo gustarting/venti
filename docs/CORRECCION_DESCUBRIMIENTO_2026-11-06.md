@@ -36,7 +36,7 @@ La fecha de la última sesión y el cierre de inscripción permanecen vacíos. E
 ## Validación y uso
 
 ```bash
-cd /home/gustarting/venti/peru_eventos
+cd ~/venti/peru_eventos
 .venv/bin/python manage.py refresh_events
 ```
 
